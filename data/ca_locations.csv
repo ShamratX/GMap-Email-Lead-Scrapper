@@ -1,0 +1,1319 @@
+location,city,state,population,tier
+"Toronto, ON",Toronto,ON,2794356,large
+"Montreal, QC",Montreal,QC,1762949,large
+"Calgary, AB",Calgary,AB,1306784,large
+"Ottawa, ON",Ottawa,ON,1017449,large
+"Edmonton, AB",Edmonton,AB,1010899,large
+"Winnipeg, MB",Winnipeg,MB,749607,large
+"Mississauga, ON",Mississauga,ON,717961,large
+"Vancouver, BC",Vancouver,BC,662248,large
+"Brampton, ON",Brampton,ON,656480,large
+"Hamilton, ON",Hamilton,ON,569353,large
+"Surrey, BC",Surrey,BC,568322,large
+"Quebec, QC",Quebec,QC,531902,large
+"Halifax, NS",Halifax,NS,471559,large
+"Laval, QC",Laval,QC,438366,large
+"London, ON",London,ON,422324,large
+"Etobicoke, ON",Etobicoke,ON,365000,large
+"Markham, ON",Markham,ON,338503,large
+"Vaughan, ON",Vaughan,ON,323103,large
+"Gatineau, QC",Gatineau,QC,300045,large
+"Victoria, BC",Victoria,BC,289625,large
+"Saskatoon, SK",Saskatoon,SK,266141,large
+"Kitchener, ON",Kitchener,ON,256885,large
+"Burnaby, BC",Burnaby,BC,249125,medium
+"Windsor, ON",Windsor,ON,229660,medium
+"Longueuil, QC",Longueuil,QC,229330,medium
+"Regina, SK",Regina,SK,226404,medium
+"Oakville, ON",Oakville,ON,213759,medium
+"Richmond, BC",Richmond,BC,209937,medium
+"Richmond Hill, ON",Richmond Hill,ON,202022,medium
+"Burlington, ON",Burlington,ON,186948,medium
+"Nepean, ON",Nepean,ON,180000,medium
+"Oshawa, ON",Oshawa,ON,175383,medium
+"Greater Sudbury, ON",Greater Sudbury,ON,166004,medium
+"Newton, BC",Newton,BC,159390,medium
+"Gloucester, ON",Gloucester,ON,150012,medium
+"Saguenay, QC",Saguenay,QC,148886,medium
+"Coquitlam, BC",Coquitlam,BC,148625,medium
+"Barrie, ON",Barrie,ON,147829,medium
+"Rosemont-La Petite-Patrie, QC",Rosemont-La Petite-Patrie,QC,146501,medium
+"Villeray-Saint-Michel-Parc-Extension, QC",Villeray-Saint-Michel-Parc-Extension,QC,144814,medium
+"Kelowna, BC",Kelowna,BC,144576,medium
+"Trois-Rivieres, QC",Trois-Rivieres,QC,144472,medium
+"Guelph, ON",Guelph,ON,143740,medium
+"Levis, QC",Levis,QC,143414,medium
+"Mercier-Hochelaga-Maisonneuve, QC",Mercier-Hochelaga-Maisonneuve,QC,142753,medium
+"Abbotsford, BC",Abbotsford,BC,141397,medium
+"Whitby, ON",Whitby,ON,138501,medium
+"St. Catharines, ON",St. Catharines,ON,136803,medium
+"Ahuntsic-Cartierville, QC",Ahuntsic-Cartierville,QC,135336,medium
+"Le Vieux-Longueuil, QC",Le Vieux-Longueuil,QC,135218,medium
+"Milton, ON",Milton,ON,132979,medium
+"Langley, BC",Langley,BC,132603,medium
+"Kingston, ON",Kingston,ON,132485,medium
+"Cambridge, ON",Cambridge,ON,129920,medium
+"Sherbrooke, QC",Sherbrooke,QC,129447,medium
+"Orleans, ON",Orleans,ON,125937,medium
+"Ottawa South, ON",Ottawa South,ON,125090,medium
+"Saint-Louis-de-Terrebonne, QC",Saint-Louis-de-Terrebonne,QC,119944,medium
+"Ajax, ON",Ajax,ON,119677,medium
+"Saanich, BC",Saanich,BC,117735,medium
+"Thornhill, ON",Thornhill,ON,115292,medium
+"Riviere-des-Prairies-Pointe-aux-Trembles, QC",Riviere-des-Prairies-Pointe-aux-Trembles,QC,113868,medium
+"Terrebonne, QC",Terrebonne,QC,111575,medium
+"Sainte-Foy, QC",Sainte-Foy,QC,111300,medium
+"St. John's, NL",St. John's,NL,110525,medium
+"Thunder Bay, ON",Thunder Bay,ON,108843,medium
+"La Cite-Limoilou, QC",La Cite-Limoilou,QC,108415,medium
+"Sydney, NS",Sydney,NS,105968,medium
+"Le Plateau-Mont-Royal, QC",Le Plateau-Mont-Royal,QC,105813,medium
+"Waterloo, ON",Waterloo,ON,104986,medium
+"Ville-Marie, QC",Ville-Marie,QC,104944,medium
+"Brantford, ON",Brantford,ON,104688,medium
+"Kamloops, BC",Kamloops,BC,104460,medium
+"Lethbridge, AB",Lethbridge,AB,103197,medium
+"Whalley, BC",Whalley,BC,102555,medium
+"Delta, BC",Delta,BC,101668,medium
+"Chilliwack, BC",Chilliwack,BC,101491,medium
+"Dartmouth, NS",Dartmouth,NS,101343,medium
+"Red Deer, AB",Red Deer,AB,100844,medium
+"Niagara Falls, ON",Niagara Falls,ON,99818,medium
+"Saint-Laurent, QC",Saint-Laurent,QC,98828,medium
+"Saint-Jean-sur-Richelieu, QC",Saint-Jean-sur-Richelieu,QC,98036,medium
+"Chomedey, QC",Chomedey,QC,94030,medium
+"Pickering, ON",Pickering,ON,91771,medium
+"Newmarket, ON",Newmarket,ON,91034,medium
+"Nanaimo, BC",Nanaimo,BC,90504,medium
+"Airdrie, AB",Airdrie,AB,90044,medium
+"Kanata, ON",Kanata,ON,90000,medium
+"La Haute-Saint-Charles, QC",La Haute-Saint-Charles,QC,88460,medium
+"North Vancouver, BC",North Vancouver,BC,88168,medium
+"Montreal-Nord, QC",Montreal-Nord,QC,86857,medium
+"Le Sud-Ouest, QC",Le Sud-Ouest,QC,86347,medium
+"Moncton, NB",Moncton,NB,86106,medium
+"Peterborough, ON",Peterborough,ON,85807,medium
+"Repentigny, QC",Repentigny,QC,84965,medium
+"Charlesbourg, QC",Charlesbourg,QC,82870,medium
+"Saint-Hubert, QC",Saint-Hubert,QC,82548,medium
+"Maple Ridge, BC",Maple Ridge,BC,82256,medium
+"Beauport, QC",Beauport,QC,81425,medium
+"East Hastings, BC",East Hastings,BC,80740,medium
+"Saint-Leonard, QC",Saint-Leonard,QC,79495,medium
+"Willowdale, ON",Willowdale,ON,79440,medium
+"Prince George, BC",Prince George,BC,78943,medium
+"New Westminster, BC",New Westminster,BC,78916,medium
+"South Surrey, BC",South Surrey,BC,77170,medium
+"Les Rivieres, QC",Les Rivieres,QC,77000,medium
+"Caledon, ON",Caledon,ON,76581,medium
+"Stoney Creek, ON",Stoney Creek,ON,76382,medium
+"Cloverdale, BC",Cloverdale,BC,73355,medium
+"Pierrefonds-Roxboro, QC",Pierrefonds-Roxboro,QC,73194,medium
+"Nutana Sector, SK",Nutana Sector,SK,72564,medium
+"Sarnia, ON",Sarnia,ON,72125,medium
+"Sault Ste. Marie, ON",Sault Ste. Marie,ON,72051,medium
+"Saint John, NB",Saint John,NB,71808,medium
+"Sherwood Park, AB",Sherwood Park,AB,70618,medium
+"Grande Prairie, AB",Grande Prairie,AB,70385,medium
+"Confederation, SK",Confederation,SK,70192,medium
+"Brossard, QC",Brossard,QC,69575,medium
+"Verdun, QC",Verdun,QC,69229,medium
+"Chicoutimi, QC",Chicoutimi,QC,69004,medium
+"Notre-Dame-de-Grace, QC",Notre-Dame-de-Grace,QC,68152,medium
+"Fort McMurray, AB",Fort McMurray,AB,66573,medium
+"Granby, QC",Granby,QC,66222,medium
+"Waterfront Communities-The Island, ON",Waterfront Communities-The Island,ON,65913,medium
+"Fleetwood, BC",Fleetwood,BC,65565,medium
+"Fort Garry South, MB",Fort Garry South,MB,65420,medium
+"Guildford, BC",Guildford,BC,64985,medium
+"Hull, QC",Hull,QC,63702,medium
+"Medicine Hat, AB",Medicine Hat,AB,63138,medium
+"Fredericton, NB",Fredericton,NB,63116,medium
+"Halton Hills, ON",Halton Hills,ON,62951,medium
+"Brighouse-City Centre, BC",Brighouse-City Centre,BC,62855,medium
+"Downtown Vancouver, BC",Downtown Vancouver,BC,62030,medium
+"Norfolk County, ON",Norfolk County,ON,60847,medium
+"North Delta, BC",North Delta,BC,60769,medium
+"Drummondville, QC",Drummondville,QC,59489,medium
+"Pierrefonds, QC",Pierrefonds,QC,59093,medium
+"Port Coquitlam, BC",Port Coquitlam,BC,58000,medium
+"St. Albert, AB",St. Albert,AB,57719,medium
+"Aylmer, QC",Aylmer,QC,56542,medium
+"Saint-Michel, QC",Saint-Michel,QC,56420,medium
+"Aurora, ON",Aurora,ON,55445,medium
+"Saint-Jerome, QC",Saint-Jerome,QC,54948,medium
+"Jonquiere, QC",Jonquiere,QC,54842,medium
+"Woburn, ON",Woburn,ON,53485,medium
+"Metrotown, BC",Metrotown,BC,52355,medium
+"Welland, ON",Welland,ON,52293,medium
+"University Heights, SK",University Heights,SK,51957,medium
+"Lower Sackville, NS",Lower Sackville,NS,51749,medium
+"Renfrew-Collingwood, BC",Renfrew-Collingwood,BC,51530,medium
+"Lakewood, SK",Lakewood,SK,51237,medium
+"Belleville, ON",Belleville,ON,50716,medium
+"Willowdale East, ON",Willowdale East,ON,50434,medium
+"North Bay, ON",North Bay,ON,50396,medium
+"Saint-Hyacinthe, QC",Saint-Hyacinthe,QC,50326,medium
+"Whitchurch-Stouffville, ON",Whitchurch-Stouffville,ON,49864,small
+"Kensington-Cedar Cottage, BC",Kensington-Cedar Cottage,BC,49235,small
+"Dollard-Des Ormeaux, QC",Dollard-Des Ormeaux,QC,48930,small
+"Brandon, MB",Brandon,MB,48859,small
+"Cornwall, ON",Cornwall,ON,48821,small
+"West End, BC",West End,BC,47200,small
+"Langford, BC",Langford,BC,46584,small
+"Rouge, ON",Rouge,ON,46496,small
+"Blainville, QC",Blainville,QC,46493,small
+"Victoria-Downtown, BC",Victoria-Downtown,BC,46309,small
+"West Vancouver, BC",West Vancouver,BC,45487,small
+"Georgetown, ON",Georgetown,ON,44058,small
+"L'Amoreaux, ON",L'Amoreaux,ON,43993,small
+"Islington-City Centre West, ON",Islington-City Centre West,ON,43965,small
+"Malvern, ON",Malvern,ON,43794,small
+"Quinte West, ON",Quinte West,ON,43577,small
+"Chatham, ON",Chatham,ON,43550,small
+"Innisfil, ON",Innisfil,ON,43326,small
+"Kitsilano, BC",Kitsilano,BC,43045,small
+"Salaberry-de-Valleyfield, QC",Salaberry-de-Valleyfield,QC,42787,small
+"Chateauguay, QC",Chateauguay,QC,42786,small
+"Rimouski, QC",Rimouski,QC,42240,small
+"Saint-Eustache, QC",Saint-Eustache,QC,42062,small
+"Timmins, ON",Timmins,ON,41788,small
+"Sorel-Tracy, QC",Sorel-Tracy,QC,41629,small
+"Mission, BC",Mission,BC,41519,small
+"Centre City, AB",Centre City,AB,41000,small
+"Strawberry Hill, BC",Strawberry Hill,BC,41000,small
+"Val-des-Arbres, QC",Val-des-Arbres,QC,40974,small
+"Stittsville, ON",Stittsville,ON,40889,small
+"Ancaster, ON",Ancaster,ON,40557,small
+"Woodstock, ON",Woodstock,ON,40404,small
+"Vernon, BC",Vernon,BC,40116,small
+"Bowmanville, ON",Bowmanville,ON,39371,small
+"Boucherville, QC",Boucherville,QC,39062,small
+"Spruce Grove, AB",Spruce Grove,AB,38985,small
+"St. Thomas, ON",St. Thomas,ON,38909,small
+"Charlottetown, PE",Charlottetown,PE,38809,small
+"Okanagan Mission, BC",Okanagan Mission,BC,38374,small
+"Shawinigan, QC",Shawinigan,QC,38211,small
+"Neufchatel-Est-Lebourgneuf, QC",Neufchatel-Est-Lebourgneuf,QC,37540,small
+"Duvernay, QC",Duvernay,QC,37460,small
+"Laval-des-Rapides, QC",Laval-des-Rapides,QC,36933,small
+"Stouffville, ON",Stouffville,ON,36753,small
+"Dovercourt-Wallace Emerson-Junction, ON",Dovercourt-Wallace Emerson-Junction,ON,36625,small
+"Sunset, BC",Sunset,BC,36500,small
+"Core Neighbourhoods, SK",Core Neighbourhoods,SK,36088,small
+"Leamington, ON",Leamington,ON,35730,small
+"Rock Forest, QC",Rock Forest,QC,35500,small
+"Prince Albert, SK",Prince Albert,SK,35102,small
+"Downsview-Roding-CFB, ON",Downsview-Roding-CFB,ON,35052,small
+"Parkwoods-Donalda, ON",Parkwoods-Donalda,ON,34805,small
+"Rutland, BC",Rutland,BC,34800,small
+"Joliette, QC",Joliette,QC,34772,small
+"Cartierville, QC",Cartierville,QC,34667,small
+"Mascouche, QC",Mascouche,QC,34626,small
+"Mirabel, QC",Mirabel,QC,34626,small
+"Lawson, SK",Lawson,SK,34620,small
+"Hastings-Sunrise, BC",Hastings-Sunrise,BC,34575,small
+"Victoriaville, QC",Victoriaville,QC,34426,small
+"Brant, ON",Brant,ON,34415,small
+"Mimico, ON",Mimico,ON,33964,small
+"Moose Jaw, SK",Moose Jaw,SK,33890,small
+"Parc-Extension, QC",Parc-Extension,QC,33800,small
+"Penticton, BC",Penticton,BC,33761,small
+"Arcola East, SK",Arcola East,SK,33725,small
+"Fairview, BC",Fairview,BC,33620,small
+"Surrey City Centre, BC",Surrey City Centre,BC,33520,small
+"Campbell River, BC",Campbell River,BC,33430,small
+"West Humber-Clairville, ON",West Humber-Clairville,ON,33312,small
+"Mount Pleasant, BC",Mount Pleasant,BC,33000,small
+"Mt Pleasant, BC",Mt Pleasant,BC,32955,small
+"Mount Olive-Silverstone-Jamestown, ON",Mount Olive-Silverstone-Jamestown,ON,32954,small
+"LaSalle, ON",LaSalle,ON,32721,small
+"Chestermere, AB",Chestermere,AB,32255,small
+"Cochrane, AB",Cochrane,AB,32199,small
+"Snowdon, QC",Snowdon,QC,32160,small
+"Lloydminster, AB",Lloydminster,AB,31582,small
+"Stratford, ON",Stratford,ON,31465,small
+"Chilliwack-Downtown, BC",Chilliwack-Downtown,BC,31410,small
+"Cote-Saint-Luc, QC",Cote-Saint-Luc,QC,31395,small
+"Church-Yonge Corridor, ON",Church-Yonge Corridor,ON,31340,small
+"Willoughby, BC",Willoughby,BC,31305,small
+"Niagara, ON",Niagara,ON,31180,small
+"Saint-Georges, QC",Saint-Georges,QC,31173,small
+"Orillia, ON",Orillia,ON,31166,small
+"Victoria-Fraserview, BC",Victoria-Fraserview,BC,31065,small
+"Orangeville, ON",Orangeville,ON,30734,small
+"Fort Erie, ON",Fort Erie,ON,30710,small
+"Annex, ON",Annex,ON,30526,small
+"Glenfield-Jane Heights, ON",Glenfield-Jane Heights,ON,30491,small
+"Ville-Emard, QC",Ville-Emard,QC,30440,small
+"Okotoks, AB",Okotoks,AB,30214,small
+"Pointe-Claire, QC",Pointe-Claire,QC,30161,small
+"Bendale, ON",Bendale,ON,29960,small
+"Desmarchais-Crawford, QC",Desmarchais-Crawford,QC,29688,small
+"North Cowichan, BC",North Cowichan,BC,29676,small
+"Mount Pleasant West, ON",Mount Pleasant West,ON,29658,small
+"Alma, QC",Alma,QC,29526,small
+"Killarney, BC",Killarney,BC,29325,small
+"Grandview-Woodlands, BC",Grandview-Woodlands,BC,29175,small
+"Agincourt North, ON",Agincourt North,ON,29113,small
+"Sainte-Julie, QC",Sainte-Julie,QC,29019,small
+"West Kelowna, BC",West Kelowna,BC,28793,small
+"Sept-Iles, QC",Sept-Iles,QC,28534,small
+"Courtenay, BC",Courtenay,BC,28420,small
+"Whitehorse, YT",Whitehorse,YT,28201,small
+"Fredericton Northside, NB",Fredericton Northside,NB,28167,small
+"Wexford/Maryvale, ON",Wexford/Maryvale,ON,27917,small
+"South Riverdale, ON",South Riverdale,ON,27876,small
+"Marpole, BC",Marpole,BC,27843,small
+"St. James-Assiniboia East, MB",St. James-Assiniboia East,MB,27755,small
+"Banbury-Don Mills, ON",Banbury-Don Mills,ON,27695,small
+"York University Heights, ON",York University Heights,ON,27593,small
+"Port Moody, BC",Port Moody,BC,27512,small
+"Tam O'Shanter-Sullivan, ON",Tam O'Shanter-Sullivan,ON,27446,small
+"West Hill, ON",West Hill,ON,27392,small
+"Saint-Constant, QC",Saint-Constant,QC,27359,small
+"Grimsby, ON",Grimsby,ON,27314,small
+"Dieppe, NB",Dieppe,NB,27304,small
+"Conception Bay South, NL",Conception Bay South,NL,27168,small
+"Don Valley Village, ON",Don Valley Village,ON,27051,small
+"Clairlea-Birchmount, ON",Clairlea-Birchmount,ON,26984,small
+"Bolton, ON",Bolton,ON,26795,small
+"Milliken, ON",Milliken,ON,26572,small
+"Boisbriand, QC",Boisbriand,QC,26483,small
+"Westminster-Branson, ON",Westminster-Branson,ON,26274,small
+"Beltline, AB",Beltline,AB,25880,small
+"Bay Street Corridor, ON",Bay Street Corridor,ON,25797,small
+"Vaudreuil-Dorion, QC",Vaudreuil-Dorion,QC,25789,small
+"Thetford-Mines, QC",Thetford-Mines,QC,25704,small
+"Centretown, ON",Centretown,ON,25687,small
+"Walnut Grove, BC",Walnut Grove,BC,25683,small
+"Coquitlam West, BC",Coquitlam West,BC,25656,small
+"Downtown Halifax, NS",Downtown Halifax,NS,25555,small
+"Val-d'Or, QC",Val-d'Or,QC,25541,small
+"Panorama Hills, AB",Panorama Hills,AB,25535,small
+"Prince Edward, ON",Prince Edward,ON,25496,small
+"Sainte-Therese, QC",Sainte-Therese,QC,25224,small
+"Steveston, BC",Steveston,BC,25220,small
+"Stonegate-Queensway, ON",Stonegate-Queensway,ON,25051,small
+"Dorset Park, ON",Dorset Park,ON,25003,small
+"Brooklin, ON",Brooklin,ON,25000,small
+"Fallingbrook, ON",Fallingbrook,ON,25000,small
+"Fraser Heights, BC",Fraser Heights,BC,25000,small
+"South Granville, BC",South Granville,BC,24820,small
+"Alta Vista, ON",Alta Vista,ON,24726,small
+"Steeles, ON",Steeles,ON,24623,small
+"Bridlewood, ON",Bridlewood,ON,24400,small
+"Waterdown, ON",Waterdown,ON,24400,small
+"Saint-Bruno-de-Montarville, QC",Saint-Bruno-de-Montarville,QC,24388,small
+"Saddle Ridge, AB",Saddle Ridge,AB,24365,small
+"Midland, ON",Midland,ON,24353,small
+"Coquitlam Town Centre, BC",Coquitlam Town Centre,BC,24282,small
+"Chinatown, BC",Chinatown,BC,24000,small
+"East Gwillimbury, ON",East Gwillimbury,ON,23991,small
+"Mile End, QC",Mile End,QC,23977,small
+"Outremont, QC",Outremont,QC,23954,small
+"High Park-Swansea, ON",High Park-Swansea,ON,23925,small
+"Brockville, ON",Brockville,ON,23886,small
+"Strathroy, ON",Strathroy,ON,23871,small
+"Newtonbrook West, ON",Newtonbrook West,ON,23831,small
+"Squamish, BC",Squamish,BC,23819,small
+"Agincourt South-Malvern West, ON",Agincourt South-Malvern West,ON,23757,small
+"White Rock, BC",White Rock,BC,23670,small
+"Rouyn-Noranda, QC",Rouyn-Noranda,QC,23504,small
+"La Prairie, QC",La Prairie,QC,23357,small
+"Bedford Park-Nortown, ON",Bedford Park-Nortown,ON,23236,small
+"Tecumseh, ON",Tecumseh,ON,23229,small
+"Broadmoor, BC",Broadmoor,BC,23050,small
+"Ladner, BC",Ladner,BC,23016,small
+"Paradise, NL",Paradise,NL,22957,small
+"Cariboo, BC",Cariboo,BC,22780,small
+"Eglinton East, ON",Eglinton East,ON,22776,small
+"Halifax West End, NS",Halifax West End,NS,22664,small
+"Vedder Crossing, BC",Vedder Crossing,BC,22620,small
+"Chambly, QC",Chambly,QC,22608,small
+"Riley Park, BC",Riley Park,BC,22555,small
+"Mount Pearl, NL",Mount Pearl,NL,22477,small
+"Englemount-Lawrence, ON",Englemount-Lawrence,ON,22372,small
+"Edmonds, BC",Edmonds,BC,22318,small
+"Birchcliffe-Cliffside, ON",Birchcliffe-Cliffside,ON,22291,small
+"Rockcliffe-Smythe, ON",Rockcliffe-Smythe,ON,22246,small
+"Duncan, BC",Duncan,BC,22199,small
+"High Park North, ON",High Park North,ON,22162,small
+"Willowridge-Martingrove-Richview, ON",Willowridge-Martingrove-Richview,ON,22156,small
+"Kingsville, ON",Kingsville,ON,22119,small
+"Kingsview Village-The Westway, ON",Kingsview Village-The Westway,ON,22000,small
+"Flemingdon Park, ON",Flemingdon Park,ON,21933,small
+"South Parkdale, ON",South Parkdale,ON,21849,small
+"Collingwood, ON",Collingwood,ON,21793,small
+"Black Creek, ON",Black Creek,ON,21737,small
+"Tsawwassen, BC",Tsawwassen,BC,21588,small
+"The Beaches, ON",The Beaches,ON,21567,small
+"Baie-Comeau, QC",Baie-Comeau,QC,21536,small
+"Bedford, NS",Bedford,NS,21474,small
+"Fort St. John, BC",Fort St. John,BC,21465,small
+"Bayview Village, ON",Bayview Village,ON,21396,small
+"East End-Danforth, ON",East End-Danforth,ON,21381,small
+"Owen Sound, ON",Owen Sound,ON,21341,small
+"Gordon Head, BC",Gordon Head,BC,21270,small
+"Dunbar-Southlands, BC",Dunbar-Southlands,BC,21245,small
+"Oakwood Village, ON",Oakwood Village,ON,21210,small
+"Uxbridge, ON",Uxbridge,ON,21176,small
+"Thorncliffe Park, ON",Thorncliffe Park,ON,21108,small
+"Townline, BC",Townline,BC,21095,small
+"Haney, BC",Haney,BC,21041,small
+"Keswick, ON",Keswick,ON,21000,small
+"Varennes, QC",Varennes,QC,20994,small
+"Rosedale-Moore Park, ON",Rosedale-Moore Park,ON,20923,small
+"Cranston, AB",Cranston,AB,20850,small
+"Clarence-Rockland, ON",Clarence-Rockland,ON,20790,small
+"Evergreen, AB",Evergreen,AB,20780,small
+"Fergus, ON",Fergus,ON,20767,small
+"Port Alberni, BC",Port Alberni,BC,20712,small
+"Wasaga Beach, ON",Wasaga Beach,ON,20675,small
+"Riverview, NB",Riverview,NB,20584,small
+"Renfrew Heights, BC",Renfrew Heights,BC,20570,small
+"Moss Park, ON",Moss Park,ON,20506,small
+"Westmount, QC",Westmount,QC,20494,small
+"Kirkland, QC",Kirkland,QC,20491,small
+"Ile-des-Soeurs, QC",Ile-des-Soeurs,QC,20461,small
+"Camrose, AB",Camrose,AB,20405,small
+"Lindsay, ON",Lindsay,ON,20354,small
+"Yellowknife, NT",Yellowknife,NT,20340,small
+"Cranbrook, BC",Cranbrook,BC,20047,small
+"Templeton-Est, QC",Templeton-Est,QC,20000,small
+"Woodlawn, NS",Woodlawn,NS,20000,small
+"Halifax South End, NS",Halifax South End,NS,19922,small
+"Saint-Lazare, QC",Saint-Lazare,QC,19889,small
+"L'Ile-Bizard-Sainte-Genevieve, QC",L'Ile-Bizard-Sainte-Genevieve,QC,19857,small
+"Huntsville, ON",Huntsville,ON,19816,small
+"Westwood Plateau, BC",Westwood Plateau,BC,19776,small
+"Lower Lonsdale, BC",Lower Lonsdale,BC,19718,small
+"Tuscany, AB",Tuscany,AB,19700,small
+"Maywood, BC",Maywood,BC,19650,small
+"Terrace, BC",Terrace,BC,19443,small
+"North Battleford, SK",North Battleford,SK,19440,small
+"Salmon Arm, BC",Salmon Arm,BC,19432,small
+"Corner Brook, NL",Corner Brook,NL,19316,small
+"Beaconsfield, QC",Beaconsfield,QC,19194,small
+"Cole Harbour, NS",Cole Harbour,NS,19096,small
+"Dorval, QC",Dorval,QC,18980,small
+"Mont-Royal, QC",Mont-Royal,QC,18933,small
+"Beloeil, QC",Beloeil,QC,18927,small
+"Alliston, ON",Alliston,ON,18809,small
+"Thorold, ON",Thorold,ON,18801,small
+"Quispamsis, NB",Quispamsis,NB,18768,small
+"Dewdney East, SK",Dewdney East,SK,18715,small
+"Evanston, AB",Evanston,AB,18710,small
+"O'Connor-Parkview, ON",O'Connor-Parkview,ON,18675,small
+"New Glasgow, NS",New Glasgow,NS,18665,small
+"North St.James Town, ON",North St.James Town,ON,18615,small
+"Tillsonburg, ON",Tillsonburg,ON,18615,small
+"Eringate-Centennial-West Deane, ON",Eringate-Centennial-West Deane,ON,18588,small
+"Riviere-du-Loup, QC",Riviere-du-Loup,QC,18586,small
+"Pitt Meadows, BC",Pitt Meadows,BC,18573,small
+"Central Lonsdale, BC",Central Lonsdale,BC,18485,small
+"Downtown Eastside, BC",Downtown Eastside,BC,18477,small
+"Hespeler, ON",Hespeler,ON,18445,small
+"Carey, BC",Carey,BC,18405,small
+"Port Colborne, ON",Port Colborne,ON,18306,small
+"Wihkwentowin, AB",Wihkwentowin,AB,18180,small
+"Cobourg, ON",Cobourg,ON,18099,small
+"Auburn Bay, AB",Auburn Bay,AB,18090,small
+"Blundell, BC",Blundell,BC,18065,small
+"La Baie, QC",La Baie,QC,18036,small
+"Oak Bay, BC",Oak Bay,BC,18015,small
+"Stony Plain, AB",Stony Plain,AB,17993,small
+"Weston, ON",Weston,ON,17992,small
+"Kensington-Chinatown, ON",Kensington-Chinatown,ON,17945,small
+"Amos, QC",Amos,QC,17918,small
+"St. Andrew-Windfields, ON",St. Andrew-Windfields,ON,17812,small
+"Brookhaven-Amesbury, ON",Brookhaven-Amesbury,ON,17757,small
+"Esquimalt, BC",Esquimalt,BC,17655,small
+"Taradale, AB",Taradale,AB,17630,small
+"Fiddlesticks, ON",Fiddlesticks,ON,17576,small
+"Miramichi, NB",Miramichi,NB,17537,small
+"Niagara-on-the-Lake, ON",Niagara-on-the-Lake,ON,17511,small
+"Victoria Village, ON",Victoria Village,ON,17510,small
+"McKenzie Towne, AB",McKenzie Towne,AB,17505,small
+"Lafleche, QC",Lafleche,QC,17499,small
+"Sylvan Lake, AB",Sylvan Lake,AB,17477,small
+"Saint-Lin-Laurentides, QC",Saint-Lin-Laurentides,QC,17463,small
+"Morningside, ON",Morningside,ON,17455,small
+"Valley East, ON",Valley East,ON,17451,small
+"Deux-Montagnes, QC",Deux-Montagnes,QC,17402,small
+"Les Coteaux, QC",Les Coteaux,QC,17396,small
+"Central Saanich, BC",Central Saanich,BC,17385,small
+"Coventry Hills, AB",Coventry Hills,AB,17350,small
+"Saint-Augustin-de-Desmaures, QC",Saint-Augustin-de-Desmaures,QC,17281,small
+"Petawawa, ON",Petawawa,ON,17187,small
+"Danforth East York, ON",Danforth East York,ON,17180,small
+"Kennedy Park, ON",Kennedy Park,ON,17123,small
+"Vanier, ON",Vanier,ON,17000,small
+"Willowdale West, ON",Willowdale West,ON,16936,small
+"Hillcrest Village, ON",Hillcrest Village,ON,16934,small
+"University Endowment Lands, BC",University Endowment Lands,BC,16920,small
+"Glace Bay, NS",Glace Bay,NS,16915,small
+"Colwood, BC",Colwood,BC,16859,small
+"Leaside-Bennington, ON",Leaside-Bennington,ON,16828,small
+"Mount Pleasant East, ON",Mount Pleasant East,ON,16775,small
+"Sainte-Catherine, QC",Sainte-Catherine,QC,16762,small
+"Greenfield Park, QC",Greenfield Park,QC,16733,small
+"Scarborough Village, ON",Scarborough Village,ON,16724,small
+"Brocklehurst, BC",Brocklehurst,BC,16713,small
+"Buckingham, QC",Buckingham,QC,16685,small
+"Swift Current, SK",Swift Current,SK,16604,small
+"Edmundston, NB",Edmundston,NB,16580,small
+"Trinity-Bellwoods, ON",Trinity-Bellwoods,ON,16556,small
+"Clayton Park West, NS",Clayton Park West,NS,16550,small
+"L'Ancienne-Lorette, QC",L'Ancienne-Lorette,QC,16516,small
+"Armdale, NS",Armdale,NS,16502,small
+"Clanton Park, ON",Clanton Park,ON,16472,small
+"Stonebridge, SK",Stonebridge,SK,16392,small
+"Yorkton, SK",Yorkton,SK,16343,small
+"Lutes Mountain, NB",Lutes Mountain,NB,16311,small
+"Lansing-Westgate, ON",Lansing-Westgate,ON,16164,small
+"Newtonbrook East, ON",Newtonbrook East,ON,16097,small
+"Seafair, BC",Seafair,BC,16070,small
+"Bracebridge, ON",Bracebridge,ON,16010,small
+"Candiac, QC",Candiac,QC,15947,small
+"Cliffcrest, ON",Cliffcrest,ON,15935,small
+"L'Assomption, QC",L'Assomption,QC,15906,small
+"Greater Napanee, ON",Greater Napanee,ON,15892,small
+"Bathurst Manor, ON",Bathurst Manor,ON,15873,small
+"Maillardville, BC",Maillardville,BC,15837,small
+"Steinbach, MB",Steinbach,MB,15829,small
+"Pleasant View, ON",Pleasant View,ON,15818,small
+"Lake Country, BC",Lake Country,BC,15817,small
+"Saint-Henri, QC",Saint-Henri,QC,15800,small
+"Henry Farm, ON",Henry Farm,ON,15723,small
+"Mont-Saint-Hilaire, QC",Mont-Saint-Hilaire,QC,15720,small
+"Taylor-Massey, ON",Taylor-Massey,ON,15683,small
+"Saint-Basile-le-Grand, QC",Saint-Basile-le-Grand,QC,15605,small
+"Forest Heights, ON",Forest Heights,ON,15581,small
+"Leduc, AB",Leduc,AB,15561,small
+"Little Portugal, ON",Little Portugal,ON,15559,small
+"Magog, QC",Magog,QC,15550,small
+"Humbermede, ON",Humbermede,ON,15545,small
+"Edenbridge-Humber Valley, ON",Edenbridge-Humber Valley,ON,15535,small
+"Central Coquitlam, BC",Central Coquitlam,BC,15480,small
+"Christopher-Champlain, ON",Christopher-Champlain,ON,15372,small
+"Lougheed, BC",Lougheed,BC,15300,small
+"Arbutus Ridge, BC",Arbutus Ridge,BC,15295,small
+"Saint-Charles-Borromee, QC",Saint-Charles-Borromee,QC,15285,small
+"Saint John West, NB",Saint John West,NB,15255,small
+"Edgemont, AB",Edgemont,AB,15225,small
+"Saint-Vincent-de-Paul, QC",Saint-Vincent-de-Paul,QC,15194,small
+"Lawrence Park South, ON",Lawrence Park South,ON,15179,small
+"Kenora, ON",Kenora,ON,15096,small
+"Sooke, BC",Sooke,BC,15086,small
+"East Clayton, BC",East Clayton,BC,15000,small
+"Le Plateau, QC",Le Plateau,QC,15000,small
+"Roncesvalles, ON",Roncesvalles,ON,14974,small
+"Fort Saskatchewan, AB",Fort Saskatchewan,AB,14957,small
+"Thompson, BC",Thompson,BC,14955,small
+"Burquitlam, BC",Burquitlam,BC,14896,small
+"Halifax North End, NS",Halifax North End,NS,14893,small
+"Summerside, PE",Summerside,PE,14829,small
+"Gaspe, QC",Gaspe,QC,14819,small
+"Matane, QC",Matane,QC,14812,small
+"Comox, BC",Comox,BC,14806,small
+"Yorkdale-Glen Park, ON",Yorkdale-Glen Park,ON,14804,small
+"Mississippi Mills, ON",Mississippi Mills,ON,14740,small
+"Prince Rupert, BC",Prince Rupert,BC,14708,small
+"Lawrence Park North, ON",Lawrence Park North,ON,14607,small
+"West Nipissing, ON",West Nipissing,ON,14583,small
+"Yaletown, BC",Yaletown,BC,14583,small
+"Saint John East, NB",Saint John East,NB,14579,small
+"Rayside-Balfour, ON",Rayside-Balfour,ON,14557,small
+"Tantramar, NB",Tantramar,NB,14545,small
+"Martindale, AB",Martindale,AB,14540,small
+"Brooks, AB",Brooks,AB,14451,small
+"Greenwood-Coxwell, ON",Greenwood-Coxwell,ON,14417,small
+"Harbour Landing, SK",Harbour Landing,SK,14375,small
+"Junction Area, ON",Junction Area,ON,14366,small
+"Humewood-Cedarvale, ON",Humewood-Cedarvale,ON,14365,small
+"Wychwood, ON",Wychwood,ON,14349,small
+"Belle-Baie, NB",Belle-Baie,NB,14335,small
+"High River, AB",High River,AB,14324,small
+"Lacombe, AB",Lacombe,AB,14258,small
+"Briar Hill-Belgravia, ON",Briar Hill-Belgravia,ON,14257,small
+"English Bay, BC",English Bay,BC,14225,small
+"Blossom Park, ON",Blossom Park,ON,14190,small
+"Pont-Viau, QC",Pont-Viau,QC,14187,small
+"Rosemere, QC",Rosemere,QC,14173,small
+"Marlborough, BC",Marlborough,BC,14169,small
+"Williams Lake, BC",Williams Lake,BC,14168,small
+"Sainte-Monique, QC",Sainte-Monique,QC,14150,small
+"Greenway-Chaplin, ON",Greenway-Chaplin,ON,14146,small
+"Corso Italia-Davenport, ON",Corso Italia-Davenport,ON,14133,small
+"Copperfield, AB",Copperfield,AB,14095,small
+"Northwood, ON",Northwood,ON,14017,small
+"Duvernay-Est, QC",Duvernay-Est,QC,14000,small
+"Canmore, AB",Canmore,AB,13992,small
+"Kerrisdale, BC",Kerrisdale,BC,13975,small
+"Simcoe, ON",Simcoe,ON,13922,small
+"Amherstburg, ON",Amherstburg,ON,13910,small
+"Pembroke, ON",Pembroke,ON,13882,small
+"Mahogany, AB",Mahogany,AB,13860,small
+"Grand Falls-Windsor, NL",Grand Falls-Windsor,NL,13853,small
+"Oakridge, ON",Oakridge,ON,13845,small
+"Palmerston-Little Italy, ON",Palmerston-Little Italy,ON,13826,small
+"Davie Village, BC",Davie Village,BC,13768,small
+"Parkton, NB",Parkton,NB,13745,small
+"Pointe-Saint-Charles, QC",Pointe-Saint-Charles,QC,13731,small
+"Ingersoll, ON",Ingersoll,ON,13693,small
+"Thompson, MB",Thompson,MB,13678,small
+"Ionview, ON",Ionview,ON,13641,small
+"Columbia, ON",Columbia,ON,13635,small
+"New Hamburg, ON",New Hamburg,ON,13595,small
+"Mount Dennis, ON",Mount Dennis,ON,13593,small
+"Strathmore, AB",Strathmore,AB,13592,small
+"Sainte-Marie, QC",Sainte-Marie,QC,13565,small
+"Sahali, BC",Sahali,BC,13493,small
+"Mont-Laurier, QC",Mont-Laurier,QC,13405,small
+"Centennial Scarborough, ON",Centennial Scarborough,ON,13362,small
+"Brookswood, BC",Brookswood,BC,13336,small
+"Portage la Prairie, MB",Portage la Prairie,MB,13304,small
+"McKenzie Lake, AB",McKenzie Lake,AB,13290,small
+"Powell River, BC",Powell River,BC,13157,small
+"Bayview Woods-Steeles, ON",Bayview Woods-Steeles,ON,13154,small
+"North Perth, ON",North Perth,ON,13130,small
+"Huntington Hills, AB",Huntington Hills,AB,13120,small
+"West Clayton, BC",West Clayton,BC,13102,small
+"Highland West, ON",Highland West,ON,13066,small
+"West Point Grey, BC",West Point Grey,BC,13065,small
+"James Bay, BC",James Bay,BC,13055,small
+"The Glebe, ON",The Glebe,ON,13055,small
+"Walsh Acres-Lakeridge-Garden Ridge, SK",Walsh Acres-Lakeridge-Garden Ridge,SK,13055,small
+"Oakridge, BC",Oakridge,BC,13030,small
+"Signal Hill, AB",Signal Hill,AB,13000,small
+"Truro, NS",Truro,NS,12954,small
+"Douglasdale, AB",Douglasdale,AB,12920,small
+"Dolbeau-Mistassini, QC",Dolbeau-Mistassini,QC,12916,small
+"New Brighton, AB",New Brighton,AB,12885,small
+"Skyview Ranch, AB",Skyview Ranch,AB,12870,small
+"Lowertown, ON",Lowertown,ON,12824,small
+"Forest Hill North, ON",Forest Hill North,ON,12806,small
+"South Slope, BC",South Slope,BC,12782,small
+"Laurentides, QC",Laurentides,QC,12710,small
+"Hammond, BC",Hammond,BC,12709,small
+"Cape Horn, BC",Cape Horn,BC,12680,small
+"Kanata-Lakes, ON",Kanata-Lakes,ON,12668,small
+"Winkler, MB",Winkler,MB,12660,small
+"Central, ON",Central,ON,12650,small
+"Kentville, NS",Kentville,NS,12636,small
+"Wetaskiwin, AB",Wetaskiwin,AB,12594,small
+"Port Hope, ON",Port Hope,ON,12587,small
+"Strathcona, BC",Strathcona,BC,12585,small
+"Bridlewood, AB",Bridlewood,AB,12545,small
+"Woodbine Corridor, ON",Woodbine Corridor,ON,12541,small
+"Yonge-St.Clair, ON",Yonge-St.Clair,ON,12528,small
+"Shelbourne, BC",Shelbourne,BC,12525,small
+"Elliot Lake, ON",Elliot Lake,ON,12508,small
+"Chaparral, AB",Chaparral,AB,12500,small
+"Highland Creek, ON",Highland Creek,ON,12494,small
+"Sandy Hill, ON",Sandy Hill,ON,12490,small
+"Albert Park, SK",Albert Park,SK,12475,small
+"Willingdon Heights, BC",Willingdon Heights,BC,12443,small
+"Aberdeen, BC",Aberdeen,BC,12437,small
+"Albion, BC",Albion,BC,12424,small
+"Downtown, AB",Downtown,AB,12423,small
+"Humber Summit, ON",Humber Summit,ON,12416,small
+"Aldergrove, BC",Aldergrove,BC,12363,small
+"Sydney Mines, NS",Sydney Mines,NS,12353,small
+"Dawson Creek, BC",Dawson Creek,BC,12323,small
+"Sidney, BC",Sidney,BC,12318,small
+"Gravenhurst, ON",Gravenhurst,ON,12312,small
+"Paris, ON",Paris,ON,12310,small
+"Fort Richmond, MB",Fort Richmond,MB,12290,small
+"West Cambie, BC",West Cambie,BC,12255,small
+"Cap-aux-Meules, QC",Cap-aux-Meules,QC,12190,small
+"Central Business District, SK",Central Business District,SK,12101,small
+"Burke Mountain, BC",Burke Mountain,BC,12100,small
+"Alderwood, ON",Alderwood,ON,12054,small
+"Varsity, AB",Varsity,AB,12040,small
+"Parksville, BC",Parksville,BC,12000,small
+"Queenswood Heights, ON",Queenswood Heights,ON,12000,small
+"Ambleside, BC",Ambleside,BC,11998,small
+"Erin, ON",Erin,ON,11981,small
+"Rothesay, NB",Rothesay,NB,11977,small
+"Champlain Heights, BC",Champlain Heights,BC,11958,small
+"Beauharnois, QC",Beauharnois,QC,11918,small
+"North Riverdale, ON",North Riverdale,ON,11916,small
+"Carleton Place, ON",Carleton Place,ON,11901,small
+"Bathurst, NB",Bathurst,NB,11897,small
+"Gander, NL",Gander,NL,11880,small
+"Etobicoke West Mall, ON",Etobicoke West Mall,ON,11848,small
+"Cameron, BC",Cameron,BC,11844,small
+"Glen Cairn, ON",Glen Cairn,ON,11836,small
+"Promontory, BC",Promontory,BC,11820,small
+"Yonge-Eglinton, ON",Yonge-Eglinton,ON,11817,small
+"Dufferin Grove, ON",Dufferin Grove,ON,11785,small
+"Clayburn, BC",Clayburn,BC,11755,small
+"Fairfield, BC",Fairfield,BC,11740,small
+"Eastern Passage, NS",Eastern Passage,NS,11738,small
+"Montmagny, QC",Montmagny,QC,11724,small
+"Cabbagetown-South St.James Town, ON",Cabbagetown-South St.James Town,ON,11669,small
+"Saint Romuald, QC",Saint Romuald,QC,11663,small
+"Summerland, BC",Summerland,BC,11615,small
+"Cold Lake, AB",Cold Lake,AB,11595,small
+"Royal Oak, AB",Royal Oak,AB,11580,small
+"View Royal, BC",View Royal,BC,11575,small
+"West Springs, AB",West Springs,AB,11560,small
+"Hauterive, QC",Hauterive,QC,11549,small
+"Hidden Valley, AB",Hidden Valley,AB,11540,small
+"Fall River, NS",Fall River,NS,11526,small
+"Doon South, ON",Doon South,ON,11524,small
+"Broadview North, ON",Broadview North,ON,11499,small
+"New Toronto, ON",New Toronto,ON,11463,small
+"Glenwood, BC",Glenwood,BC,11437,small
+"Murrayville, BC",Murrayville,BC,11420,small
+"Shellmont, BC",Shellmont,BC,11420,small
+"Surrey Centre, BC",Surrey Centre,BC,11370,small
+"Sainte-Marthe-sur-le-Lac, QC",Sainte-Marthe-sur-le-Lac,QC,11311,small
+"Beddington Heights, AB",Beddington Heights,AB,11295,small
+"Estevan, SK",Estevan,SK,11258,small
+"Farnham, QC",Farnham,QC,11228,small
+"Pincourt, QC",Pincourt,QC,11197,small
+"Coldstream, BC",Coldstream,BC,11171,small
+"Becancour, QC",Becancour,QC,11134,small
+"Saint-Raymond, QC",Saint-Raymond,QC,11108,small
+"Weston-Pellam Park, ON",Weston-Pellam Park,ON,11098,small
+"North Saanich, BC",North Saanich,BC,11089,small
+"Whitehorn, AB",Whitehorn,AB,11085,small
+"Keelesdale-Eglinton West, ON",Keelesdale-Eglinton West,ON,11058,small
+"Princess-Rosethorn, ON",Princess-Rosethorn,ON,11051,small
+"Blackfalds, AB",Blackfalds,AB,11015,small
+"Eagle Ridge, BC",Eagle Ridge,BC,11004,small
+"La Tuque, QC",La Tuque,QC,11001,small
+"Queensborough, BC",Queensborough,BC,11000,small
+"North Kamloops, BC",North Kamloops,BC,10995,small
+"Casa Loma, ON",Casa Loma,ON,10968,small
+"Milton-Parc, QC",Milton-Parc,QC,10961,small
+"Warman, SK",Warman,SK,10961,small
+"Humber Heights-Westmount, ON",Humber Heights-Westmount,ON,10948,small
+"Stratford, PE",Stratford,PE,10927,small
+"Cowansville, QC",Cowansville,QC,10887,small
+"Weyburn, SK",Weyburn,SK,10870,small
+"Regent Park, ON",Regent Park,ON,10803,small
+"Dover, AB",Dover,AB,10795,small
+"Elmira, ON",Elmira,ON,10790,small
+"East Cambie, BC",East Cambie,BC,10780,small
+"Bowness, AB",Bowness,AB,10770,small
+"Forest Hill South, ON",Forest Hill South,ON,10732,small
+"Pelmo Park-Humberlea, ON",Pelmo Park-Humberlea,ON,10722,small
+"Silverwood Heights, SK",Silverwood Heights,SK,10716,small
+"Westsyde, BC",Westsyde,BC,10713,small
+"Sainte-Anne-des-Plaines, QC",Sainte-Anne-des-Plaines,QC,10680,small
+"Nelson, BC",Nelson,BC,10664,small
+"Saint-Canut, QC",Saint-Canut,QC,10643,small
+"Sainte-Adele, QC",Sainte-Adele,QC,10634,small
+"Brow of the Hill, BC",Brow of the Hill,BC,10631,small
+"Lambton Shores, ON",Lambton Shores,ON,10631,small
+"Laurentian Hills, ON",Laurentian Hills,ON,10609,small
+"Markland Wood, ON",Markland Wood,ON,10554,small
+"Rundle, AB",Rundle,AB,10545,small
+"Victoria Hills, ON",Victoria Hills,ON,10533,small
+"Rexdale-Kipling, ON",Rexdale-Kipling,ON,10529,small
+"Temple, AB",Temple,AB,10525,small
+"Brentwood Park, BC",Brentwood Park,BC,10500,small
+"Evergreen, SK",Evergreen,SK,10495,small
+"Monterey Park, AB",Monterey Park,AB,10475,small
+"Temiskaming Shores, ON",Temiskaming Shores,ON,10442,small
+"Coal Harbour, BC",Coal Harbour,BC,10441,small
+"Preston Centre, ON",Preston Centre,ON,10441,small
+"Centreville Chicopee, ON",Centreville Chicopee,ON,10434,small
+"Cantley, QC",Cantley,QC,10412,small
+"Hockaday, BC",Hockaday,BC,10373,small
+"Thistletown-Beaumond Heights, ON",Thistletown-Beaumond Heights,ON,10360,small
+"Arbour Lake, AB",Arbour Lake,AB,10335,small
+"Falconridge, AB",Falconridge,AB,10325,small
+"Wallaceburg, ON",Wallaceburg,ON,10323,small
+"Saint-Felicien, QC",Saint-Felicien,QC,10278,small
+"Selkirk, MB",Selkirk,MB,10278,small
+"Whatcom, BC",Whatcom,BC,10270,small
+"Angus, ON",Angus,ON,10269,small
+"Hawkesbury, ON",Hawkesbury,ON,10263,small
+"Douglas-Gilpin, BC",Douglas-Gilpin,BC,10234,small
+"Roberval, QC",Roberval,QC,10227,small
+"Sainte-Agathe-des-Monts, QC",Sainte-Agathe-des-Monts,QC,10223,small
+"Fernwood, BC",Fernwood,BC,10200,small
+"Gastown, BC",Gastown,BC,10187,small
+"Citadel, AB",Citadel,AB,10180,small
+"Lake Bonavista, AB",Lake Bonavista,AB,10145,small
+"Prevost, QC",Prevost,QC,10132,small
+"Mercier, QC",Mercier,QC,10121,small
+"South Clearbrook, BC",South Clearbrook,BC,10120,small
+"Shuniah, ON",Shuniah,ON,10118,small
+"Spryfield, NS",Spryfield,NS,10118,small
+"Maple Leaf, ON",Maple Leaf,ON,10111,small
+"Garden Village, BC",Garden Village,BC,10087,small
+"Long Branch, ON",Long Branch,ON,10084,small
+"Tillicum, BC",Tillicum,BC,10080,small
+"Rockingham, NS",Rockingham,NS,10079,small
+"Penetanguishene, ON",Penetanguishene,ON,10077,small
+"Runnymede-Bloor West Village, ON",Runnymede-Bloor West Village,ON,10070,small
+"Marshall-McCallum, BC",Marshall-McCallum,BC,10055,small
+"Sardis, BC",Sardis,BC,10010,small
+"Hanceville, BC",Hanceville,BC,10000,small
+"Petite-Bourgogne, QC",Petite-Bourgogne,QC,10000,small
+"South Huron, ON",South Huron,ON,9982,small
+"Caledonia-Fairbank, ON",Caledonia-Fairbank,ON,9955,small
+"Rustic, ON",Rustic,ON,9941,small
+"L'Ile-Perrot, QC",L'Ile-Perrot,QC,9927,small
+"Guildwood, ON",Guildwood,ON,9917,small
+"Acadia, AB",Acadia,AB,9915,small
+"Historic Downtown, BC",Historic Downtown,BC,9910,small
+"Sunshine Hills, BC",Sunshine Hills,BC,9900,small
+"Hinton, AB",Hinton,AB,9889,small
+"Notre-Dame-de-l'Ile-Perrot, QC",Notre-Dame-de-l'Ile-Perrot,QC,9885,small
+"Quesnel, BC",Quesnel,BC,9879,small
+"Pineridge, AB",Pineridge,AB,9850,small
+"Morinville, AB",Morinville,AB,9848,small
+"Springbank Hill, AB",Springbank Hill,AB,9840,small
+"Nashwaaksis, NB",Nashwaaksis,NB,9831,small
+"Cataraqui Westbrook, ON",Cataraqui Westbrook,ON,9795,small
+"Plantagenet, ON",Plantagenet,ON,9680,small
+"Danforth, ON",Danforth,ON,9666,small
+"Belle River, ON",Belle River,ON,9650,small
+"Overbrook, ON",Overbrook,ON,9650,small
+"Grand River South, ON",Grand River South,ON,9649,small
+"Martensville, SK",Martensville,SK,9645,small
+"Lorraine, QC",Lorraine,QC,9613,small
+"Sundance, AB",Sundance,AB,9590,small
+"Lachute, QC",Lachute,QC,9562,small
+"Port Perry, ON",Port Perry,ON,9553,small
+"Maple Hills, NB",Maple Hills,NB,9547,small
+"Val-des-Monts, QC",Val-des-Monts,QC,9539,small
+"Saint-Amable, QC",Saint-Amable,QC,9486,small
+"Garneau, AB",Garneau,AB,9480,small
+"Gunningsville, NB",Gunningsville,NB,9479,small
+"Elms-Old Rexdale, ON",Elms-Old Rexdale,ON,9456,small
+"Aspen Woods, AB",Aspen Woods,AB,9435,small
+"Downtown St. John's, NL",Downtown St. John's,NL,9431,small
+"Olympic Village, BC",Olympic Village,BC,9423,small
+"Little's Corners, ON",Little's Corners,ON,9413,small
+"The Hamptons, AB",The Hamptons,AB,9405,small
+"Amherst, NS",Amherst,NS,9404,small
+"The Blue Mountains, ON",The Blue Mountains,ON,9390,small
+"Acton, ON",Acton,ON,9377,small
+"Sage Hill, AB",Sage Hill,AB,9345,small
+"Dorchester, ON",Dorchester,ON,9329,small
+"Qualicum Beach, BC",Qualicum Beach,BC,9303,small
+"Blair Road, ON",Blair Road,ON,9289,small
+"Hampton Village, SK",Hampton Village,SK,9288,small
+"Uptown, BC",Uptown,BC,9273,small
+"Bells Corners, ON",Bells Corners,ON,9272,small
+"Kingsway South, ON",Kingsway South,ON,9271,small
+"Bridle Path-Sunnybrook-York Mills, ON",Bridle Path-Sunnybrook-York Mills,ON,9266,small
+"Huron East, ON",Huron East,ON,9264,small
+"Blairmore, SK",Blairmore,SK,9253,small
+"McMillan, BC",McMillan,BC,9250,small
+"Old East York, ON",Old East York,ON,9233,small
+"Olds, AB",Olds,AB,9209,small
+"Riverbend, AB",Riverbend,AB,9205,small
+"Saint-Sauveur, QC",Saint-Sauveur,QC,9191,small
+"Millview, NS",Millview,NS,9189,small
+"Carleton North, NB",Carleton North,NB,9170,small
+"Cap-Acadie, NB",Cap-Acadie,NB,9165,small
+"Hawkwood, AB",Hawkwood,AB,9115,small
+"Pioneer Park, ON",Pioneer Park,ON,9108,small
+"North Central, SK",North Central,SK,9085,small
+"Lewisville, NB",Lewisville,NB,9060,small
+"Shawnessy, AB",Shawnessy,AB,9055,small
+"Redstone, AB",Redstone,AB,9050,small
+"Greely, ON",Greely,ON,9049,small
+"Riverwood, BC",Riverwood,BC,9008,small
+"Willowgrove, SK",Willowgrove,SK,9003,small
+"Kitimat, BC",Kitimat,BC,8987,small
+"Strathcona, AB",Strathcona,AB,8984,small
+"Glen Cairn, NB",Glen Cairn,NB,8960,small
+"La Malbaie, QC",La Malbaie,QC,8959,small
+"Beechwood, ON",Beechwood,ON,8925,small
+"Marlborough, AB",Marlborough,AB,8910,small
+"Mont-Tremblant, QC",Mont-Tremblant,QC,8892,small
+"Smiths Falls, ON",Smiths Falls,ON,8885,small
+"Royal Oak, BC",Royal Oak,BC,8855,small
+"Sechelt, BC",Sechelt,BC,8832,small
+"Forest Hills, NS",Forest Hills,NS,8822,small
+"Oromocto, NB",Oromocto,NB,8805,small
+"Binbrook, ON",Binbrook,ON,8796,small
+"Arnprior, ON",Arnprior,ON,8795,small
+"Bridgewater, NS",Bridgewater,NS,8790,small
+"Harewood, BC",Harewood,BC,8769,small
+"Lincoln, ON",Lincoln,ON,8765,small
+"Whitecourt, AB",Whitecourt,AB,8763,small
+"Lavaltrie, QC",Lavaltrie,QC,8762,small
+"Rosemont-Mount Royal, SK",Rosemont-Mount Royal,SK,8760,small
+"Nolan Hill, AB",Nolan Hill,AB,8755,small
+"Woodbine, AB",Woodbine,AB,8745,small
+"Pont-Rouge, QC",Pont-Rouge,QC,8723,small
+"Whistler, BC",Whistler,BC,8713,small
+"Thorncliffe, AB",Thorncliffe,AB,8695,small
+"Embrun, ON",Embrun,ON,8680,small
+"Morden, MB",Morden,MB,8668,small
+"Beausoleil, NB",Beausoleil,NB,8620,small
+"Fairview, NS",Fairview,NS,8618,small
+"Silver Springs, AB",Silver Springs,AB,8570,small
+"Ladysmith, BC",Ladysmith,BC,8537,small
+"Lochdale, BC",Lochdale,BC,8535,small
+"Dalhousie, AB",Dalhousie,AB,8530,small
+"Albro Lake, NS",Albro Lake,NS,8503,small
+"Holmwood, SK",Holmwood,SK,8495,small
+"New Horizons, BC",New Horizons,BC,8495,small
+"Prairie View, SK",Prairie View,SK,8465,small
+"Otterburn Park, QC",Otterburn Park,QC,8464,small
+"Dauphin, MB",Dauphin,MB,8457,small
+"Drumheller, AB",Drumheller,AB,8430,small
+"Shaughnessy, BC",Shaughnessy,BC,8430,small
+"Clinton-Glenwood, BC",Clinton-Glenwood,BC,8422,small
+"Rutherford, AB",Rutherford,AB,8407,small
+"King City, ON",King City,ON,8396,small
+"Bois-des-Filion, QC",Bois-des-Filion,QC,8383,small
+"Victoria West, BC",Victoria West,BC,8365,small
+"Woodside, NS",Woodside,NS,8348,small
+"Castlegar, BC",Castlegar,BC,8338,small
+"Wildwood, SK",Wildwood,SK,8337,small
+"Somerset, AB",Somerset,AB,8320,small
+"Ogden, AB",Ogden,AB,8315,small
+"Banff, AB",Banff,AB,8305,small
+"Kapuskasing, ON",Kapuskasing,ON,8292,small
+"Marlborough Park, AB",Marlborough Park,AB,8290,small
+"Burnaby Heights, BC",Burnaby Heights,BC,8280,small
+"Westfort, ON",Westfort,ON,8256,small
+"Concord, ON",Concord,ON,8255,small
+"Penbrooke Meadows, AB",Penbrooke Meadows,AB,8235,small
+"Silver Heights, ON",Silver Heights,ON,8235,small
+"Essex, ON",Essex,ON,8233,small
+"Boischatel, QC",Boischatel,QC,8231,small
+"Notre-Dame-des-Prairies, QC",Notre-Dame-des-Prairies,QC,8230,small
+"Downtown Commercial Core, AB",Downtown Commercial Core,AB,8225,small
+"Renfrew, ON",Renfrew,ON,8223,small
+"Uptown Saint John, NB",Uptown Saint John,NB,8221,small
+"Coaldale, AB",Coaldale,AB,8215,small
+"Dryden, ON",Dryden,ON,8195,small
+"Humphrey, NB",Humphrey,NB,8195,small
+"Rocky Ridge, AB",Rocky Ridge,AB,8195,small
+"Richmond West, MB",Richmond West,MB,8190,small
+"Blackburn Hamlet, ON",Blackburn Hamlet,ON,8173,small
+"Colonial Acres, ON",Colonial Acres,ON,8163,small
+"Taber, AB",Taber,AB,8163,small
+"Shelburne, ON",Shelburne,ON,8126,small
+"Cordova Bay, BC",Cordova Bay,BC,8100,small
+"Silver Berry, AB",Silver Berry,AB,8089,small
+"Saint-Hippolyte, QC",Saint-Hippolyte,QC,8083,small
+"Cedar Valley, BC",Cedar Valley,BC,8080,small
+"Woodwards, BC",Woodwards,BC,8055,small
+"Wild Rose, AB",Wild Rose,AB,8031,small
+"Central Moncton, NB",Central Moncton,NB,8023,small
+"Chelsea, QC",Chelsea,QC,8000,small
+"Legacy, AB",Legacy,AB,8000,small
+"Lakeview, SK",Lakeview,SK,7996,small
+"Lambton Baby Point, ON",Lambton Baby Point,ON,7985,small
+"Summerside, AB",Summerside,AB,7976,small
+"Edson, AB",Edson,AB,7975,small
+"Silverado, AB",Silverado,AB,7975,small
+"South Cambie, BC",South Cambie,BC,7970,small
+"Saint-Apollinaire, QC",Saint-Apollinaire,QC,7968,small
+"Kahnawake, QC",Kahnawake,QC,7965,small
+"Amherstview, ON",Amherstview,ON,7959,small
+"Ranch Park, BC",Ranch Park,BC,7925,small
+"Trail, BC",Trail,BC,7920,small
+"Chandler, QC",Chandler,QC,7914,small
+"Al Ritchie, SK",Al Ritchie,SK,7890,small
+"Popcorn House, ON",Popcorn House,ON,7889,small
+"Three Rivers, PE",Three Rivers,PE,7883,small
+"East Newton South, BC",East Newton South,BC,7881,small
+"Douglas, BC",Douglas,BC,7867,small
+"Woodbine-Lumsden, ON",Woodbine-Lumsden,ON,7865,small
+"Port Elgin, ON",Port Elgin,ON,7862,small
+"Hillside-Quadra, BC",Hillside-Quadra,BC,7860,small
+"Membertou, NS",Membertou,NS,7859,small
+"Torbay, NL",Torbay,NL,7852,small
+"Scenic Acres, AB",Scenic Acres,AB,7850,small
+"Saint-Sauveur-des-Monts, QC",Saint-Sauveur-des-Monts,QC,7849,small
+"Hintonburg, ON",Hintonburg,ON,7844,small
+"Downtown Moncton, NB",Downtown Moncton,NB,7837,small
+"Harvest Hills, AB",Harvest Hills,AB,7805,small
+"Playter Estates-Danforth, ON",Playter Estates-Danforth,ON,7804,small
+"Elora, ON",Elora,ON,7800,small
+"Kirkland Lake, ON",Kirkland Lake,ON,7775,small
+"Fort Frances, ON",Fort Frances,ON,7739,small
+"Blake-Jones, ON",Blake-Jones,ON,7727,small
+"La Sarre, QC",La Sarre,QC,7719,small
+"Manor Park, NS",Manor Park,NS,7716,small
+"Centennial Place, NB",Centennial Place,NB,7698,small
+"Hanover, ON",Hanover,ON,7688,small
+"Innisfail, AB",Innisfail,AB,7672,small
+"Acton Vale, QC",Acton Vale,QC,7656,small
+"Walden, AB",Walden,AB,7650,small
+"Goderich, ON",Goderich,ON,7628,small
+"University, ON",University,ON,7607,small
+"Inner Harbour, ON",Inner Harbour,ON,7600,small
+"Saint-Philippe, QC",Saint-Philippe,QC,7597,small
+"Oaklands, BC",Oaklands,BC,7585,small
+"Brentwood Bay, BC",Brentwood Bay,BC,7581,small
+"Rosewood, SK",Rosewood,SK,7575,small
+"Happy Valley-Goose Bay, NL",Happy Valley-Goose Bay,NL,7572,small
+"Confederation Park, SK",Confederation Park,SK,7571,small
+"Chibougamau, QC",Chibougamau,QC,7563,small
+"Ct 0014, QC",Ct 0014,QC,7550,small
+"Revelstoke, BC",Revelstoke,BC,7547,small
+"Shediac, NB",Shediac,NB,7535,small
+"South Pointe, MB",South Pointe,MB,7535,small
+"South Terwillegar, AB",South Terwillegar,AB,7532,small
+"Listowel, ON",Listowel,ON,7530,small
+"Canyon Springs, BC",Canyon Springs,BC,7528,small
+"Pont Rouge, QC",Pont Rouge,QC,7518,small
+"Burnside, NS",Burnside,NS,7506,small
+"Camlachie, ON",Camlachie,ON,7506,small
+"South Arm, BC",South Arm,BC,7503,small
+"Aylmer, ON",Aylmer,ON,7492,small
+"Ranchlands, AB",Ranchlands,AB,7490,small
+"Sunbury-York South, NB",Sunbury-York South,NB,7455,small
+"Cascade Heights, BC",Cascade Heights,BC,7449,small
+"Napanee, ON",Napanee,ON,7439,small
+"Canyon Meadows, AB",Canyon Meadows,AB,7435,small
+"Iqaluit, NU",Iqaluit,NU,7429,small
+"Carignan, QC",Carignan,QC,7426,small
+"Kimberley, BC",Kimberley,BC,7425,small
+"Brentwood, AB",Brentwood,AB,7410,small
+"Sherwood, PE",Sherwood,PE,7404,small
+"College Park, BC",College Park,BC,7396,small
+"St. Marys, ON",St. Marys,ON,7386,small
+"Kingsway-Beresford, BC",Kingsway-Beresford,BC,7376,small
+"Beaumont, AB",Beaumont,AB,7366,small
+"Queen Mary Park, AB",Queen Mary Park,AB,7365,small
+"Hamptons, AB",Hamptons,AB,7360,small
+"East Newton North, BC",East Newton North,BC,7336,small
+"Lexington, ON",Lexington,ON,7330,small
+"Eastern Charlotte, NB",Eastern Charlotte,NB,7325,small
+"Delson, QC",Delson,QC,7322,small
+"East Hespeler, ON",East Hespeler,ON,7321,small
+"Altadore, AB",Altadore,AB,7290,small
+"Twin Lakes, SK",Twin Lakes,SK,7280,small
+"Heritage Park, ON",Heritage Park,ON,7263,small
+"Northeast Regina, SK",Northeast Regina,SK,7260,small
+"Grand Centre, AB",Grand Centre,AB,7256,small
+"Cathedral, SK",Cathedral,SK,7250,small
+"Glenbrook, AB",Glenbrook,AB,7240,small
+"Coronation Park, SK",Coronation Park,SK,7235,small
+"Inlet Centre, BC",Inlet Centre,BC,7232,small
+"Forest Lawn, AB",Forest Lawn,AB,7230,small
+"Quinpool District, NS",Quinpool District,NS,7228,small
+"Labrador City, NL",Labrador City,NL,7220,small
+"Donnacona, QC",Donnacona,QC,7200,small
+"Mill Bay, BC",Mill Bay,BC,7200,small
+"United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde, ON","United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde",ON,7182,small
+"Stanley Park, ON",Stanley Park,ON,7181,small
+"Cougar Ridge, AB",Cougar Ridge,AB,7150,small
+"Marpole South, BC",Marpole South,BC,7150,small
+"Baie-Saint-Paul, QC",Baie-Saint-Paul,QC,7146,small
+"Merritt, BC",Merritt,BC,7139,small
+"Columbia Hills, ON",Columbia Hills,ON,7125,small
+"Gardiners/Meadowbrook, ON",Gardiners/Meadowbrook,ON,7125,small
+"Yennadon, BC",Yennadon,BC,7116,small
+"Pointe-du-Lac, QC",Pointe-du-Lac,QC,7104,small
+"Val-des-Sources, QC",Val-des-Sources,QC,7088,small
+"Bluewater, ON",Bluewater,ON,7044,small
+"Coteau-du-Lac, QC",Coteau-du-Lac,QC,7044,small
+"Kincora, AB",Kincora,AB,7030,small
+"Coaticook, QC",Coaticook,QC,7021,small
+"Hampstead, QC",Hampstead,QC,6996,small
+"Beechwood West, ON",Beechwood West,ON,6990,small
+"King, ON",King,ON,6970,small
+"Port Wallace, NS",Port Wallace,NS,6963,small
+"Haysboro, AB",Haysboro,AB,6960,small
+"Boyle Street, AB",Boyle Street,AB,6947,small
+"Sturgeon Falls, ON",Sturgeon Falls,ON,6939,small
+"Central York, NB",Central York,NB,6930,small
+"Saint-Remi, QC",Saint-Remi,QC,6891,small
+"Campbellton, NB",Campbellton,NB,6883,small
+"Burnside-Gorge, BC",Burnside-Gorge,BC,6875,small
+"Allard, AB",Allard,AB,6847,small
+"Peace River, AB",Peace River,AB,6842,small
+"Eastbridge, ON",Eastbridge,ON,6840,small
+"Slave Lake, AB",Slave Lake,AB,6836,small
+"Applewood Park, AB",Applewood Park,AB,6830,small
+"Yarmouth, NS",Yarmouth,NS,6829,small
+"Gibsons, BC",Gibsons,BC,6821,small
+"Erin Woods, AB",Erin Woods,AB,6790,small
+"Saint-Zotique, QC",Saint-Zotique,QC,6773,small
+"Hillsdale, SK",Hillsdale,SK,6745,small
+"Albert Park/Radisson Heights, AB",Albert Park/Radisson Heights,AB,6740,small
+"Saint-Anselme, NB",Saint-Anselme,NB,6740,small
+"Westvale, ON",Westvale,ON,6730,small
+"Kincardine, ON",Kincardine,ON,6725,small
+"New Waterford, NS",New Waterford,NS,6723,small
+"Beaubassin East, NB",Beaubassin East,NB,6718,small
+"Ct 0012, QC",Ct 0012,QC,6710,small
+"Clarenville, NL",Clarenville,NL,6704,small
+"Downtown Dieppe, NB",Downtown Dieppe,NB,6690,small
+"Hope, BC",Hope,BC,6686,small
+"West St. Paul, MB",West St. Paul,MB,6682,small
+"Plessisville, QC",Plessisville,QC,6677,small
+"Brownsburg-Chatham, QC",Brownsburg-Chatham,QC,6664,small
+"Harbourview, NS",Harbourview,NS,6656,small
+"Ponoka, AB",Ponoka,AB,6656,small
+"Millrise, AB",Millrise,AB,6655,small
+"Kiniski Gardens, AB",Kiniski Gardens,AB,6637,small
+"West Hillhurst, AB",West Hillhurst,AB,6635,small
+"Port Haney, BC",Port Haney,BC,6630,small
+"Terwillegar Towne, AB",Terwillegar Towne,AB,6627,small
+"Lakeshore Village, ON",Lakeshore Village,ON,6620,small
+"Country Hills West, ON",Country Hills West,ON,6615,small
+"Ct 0003, QC",Ct 0003,QC,6600,small
+"Whitmore Park, SK",Whitmore Park,SK,6600,small
+"Enfield, NS",Enfield,NS,6583,small
+"Alberta Avenue, AB",Alberta Avenue,AB,6581,small
+"Renfrew, AB",Renfrew,AB,6580,small
+"Huron Park, ON",Huron Park,ON,6579,small
+"Beechborough-Greenbrook, ON",Beechborough-Greenbrook,ON,6577,small
+"Glamorgan, AB",Glamorgan,AB,6575,small
+"Cornwall, PE",Cornwall,PE,6574,small
+"Mont-Joli, QC",Mont-Joli,QC,6568,small
+"Pearlgate, NL",Pearlgate,NL,6555,small
+"Rideau Heights, ON",Rideau Heights,ON,6555,small
+"Devon, AB",Devon,AB,6545,small
+"Greenwood/St. Lawrence South, ON",Greenwood/St. Lawrence South,ON,6545,small
+"Departure Bay, BC",Departure Bay,BC,6540,small
+"Nanoose Bay, BC",Nanoose Bay,BC,6540,small
+"Stephenville, NL",Stephenville,NL,6540,small
+"Millidgeville, NB",Millidgeville,NB,6527,small
+"Rocky Mountain House, AB",Rocky Mountain House,AB,6527,small
+"Sherwood, AB",Sherwood,AB,6520,small
+"Port-Cartier, QC",Port-Cartier,QC,6516,small
+"Punjabi Market, BC",Punjabi Market,BC,6510,small
+"Midnapore, AB",Midnapore,AB,6480,small
+"Mundy Pond, NL",Mundy Pond,NL,6448,small
+"Ct 0011, QC",Ct 0011,QC,6439,small
+"Twin Brooks, AB",Twin Brooks,AB,6435,small
+"Cumberland, AB",Cumberland,AB,6411,small
+"Pointe-Calumet, QC",Pointe-Calumet,QC,6396,small
+"Westmount, NS",Westmount,NS,6388,small
+"Saint-Honore, QC",Saint-Honore,QC,6376,small
+"Beauceville, QC",Beauceville,QC,6354,small
+"Dunluce, AB",Dunluce,AB,6341,small
+"Capitol Hill, BC",Capitol Hill,BC,6330,small
+"Sapperton, BC",Sapperton,BC,6327,small
+"Mount Pleasant, AB",Mount Pleasant,AB,6325,small
+"Parry Sound, ON",Parry Sound,ON,6321,small
+"Agassiz, BC",Agassiz,BC,6300,small
+"Downtown Dartmouth, NS",Downtown Dartmouth,NS,6300,small
+"Nutana, SK",Nutana,SK,6294,small
+"Wainwright, AB",Wainwright,AB,6270,small
+"Williams Lake, NS",Williams Lake,NS,6268,small
+"Amqui, QC",Amqui,QC,6261,small
+"Inglewood, AB",Inglewood,AB,6255,small
+"Hammonds Plains, NS",Hammonds Plains,NS,6242,small
+"Crescent Heights, AB",Crescent Heights,AB,6240,small
+"Forest Hills, ON",Forest Hills,ON,6238,small
+"Ironwood, BC",Ironwood,BC,6236,small
+"College Park, SK",College Park,SK,6208,small
+"Saint-Joseph-du-Lac, QC",Saint-Joseph-du-Lac,QC,6195,small
+"King Edward, MB",King Edward,MB,6190,small
+"Ambleside, AB",Ambleside,AB,6173,small
+"Beaurivage, NB",Beaurivage,NB,6160,small
+"Oxford Heights, BC",Oxford Heights,BC,6156,small
+"Clair Hills, ON",Clair Hills,ON,6145,small
+"Hautes-Terres, NB",Hautes-Terres,NB,6140,small
+"Russell, ON",Russell,ON,6135,small
+"Castleridge, AB",Castleridge,AB,6130,small
+"Town Plat, NB",Town Plat,NB,6104,small
+"Fundy Albert, NB",Fundy Albert,NB,6100,small
+"Drayton Valley, AB",Drayton Valley,AB,6099,small
+"Argyle Park, SK",Argyle Park,SK,6095,small
+"Southwood, AB",Southwood,AB,6095,small
+"Chippawa, ON",Chippawa,ON,6077,small
+"Mount Cashel, NL",Mount Cashel,NL,6047,small
+"Glenrosa, BC",Glenrosa,BC,6039,small
+"Saint-Felix-de-Valois, QC",Saint-Felix-de-Valois,QC,6029,small
+"Stride Hill, BC",Stride Hill,BC,6019,small
+"Bay Roberts, NL",Bay Roberts,NL,6012,small
+"Beaver Bank, NS",Beaver Bank,NS,6000,small
+"Cedar Cove, BC",Cedar Cove,BC,6000,small
+"Ganges, BC",Ganges,BC,6000,small
+"Glastonbury, AB",Glastonbury,AB,5991,small
+"Dundonald, SK",Dundonald,SK,5988,small
+"Forest Heights, AB",Forest Heights,AB,5985,small
+"Bonnyville, AB",Bonnyville,AB,5975,small
+"Saint-Cesaire, QC",Saint-Cesaire,QC,5972,small
+"Forest Grove, SK",Forest Grove,SK,5957,small
+"Roxboro, QC",Roxboro,QC,5948,small
+"McMasterville, QC",McMasterville,QC,5936,small
+"Cedarbrae, AB",Cedarbrae,AB,5935,small
+"Douglas, NB",Douglas,NB,5935,small
+"Abbeydale, AB",Abbeydale,AB,5925,small
+"Mayland Heights, AB",Mayland Heights,AB,5925,small
+"Lymburn, AB",Lymburn,AB,5914,small
+"Dunnville, ON",Dunnville,ON,5907,small
+"Bridgeport, ON",Bridgeport,ON,5902,small
+"Kilbride, NL",Kilbride,NL,5901,small
+"Westmount, AB",Westmount,AB,5900,small
+"Garden City, BC",Garden City,BC,5885,small
+"Flin Flon, MB",Flin Flon,MB,5865,small
+"Ottewell, AB",Ottewell,AB,5848,small
+"Sioux Lookout, ON",Sioux Lookout,ON,5839,small
+"Woodlands, AB",Woodlands,AB,5830,small
+"Louiseville, QC",Louiseville,QC,5819,small
+"Sandstone Valley, AB",Sandstone Valley,AB,5795,small
+"Melfort, SK",Melfort,SK,5778,small
+"Norway House, MB",Norway House,MB,5753,small
+"Lac-Megantic, QC",Lac-Megantic,QC,5747,small
+"Sutherland, SK",Sutherland,SK,5746,small
+"St. Paul, AB",St. Paul,AB,5728,small
+"Grand Lake, NB",Grand Lake,NB,5725,small
+"Vegreville, AB",Vegreville,AB,5708,small
+"Braeside, AB",Braeside,AB,5700,small
+"Rosedale, BC",Rosedale,BC,5700,small
+"Kilkenny, AB",Kilkenny,AB,5699,small
+"North Sydney, NS",North Sydney,NS,5699,small
+"Ct 0013, QC",Ct 0013,QC,5694,small
+"Princeville, QC",Princeville,QC,5693,small
+"Quilchena, BC",Quilchena,BC,5692,small
+"Corunna, ON",Corunna,ON,5686,small
+"La Ronge, SK",La Ronge,SK,5671,small
+"Nicolet, QC",Nicolet,QC,5669,small
+"Second Street, BC",Second Street,BC,5666,small
+"Sunnyside, ON",Sunnyside,ON,5665,small
+"Booth, MB",Booth,MB,5660,small
+"Sherwood-McCarthy, SK",Sherwood-McCarthy,SK,5660,small
+"Ct 0007, QC",Ct 0007,QC,5655,small
+"Evansdale, AB",Evansdale,AB,5645,small
+"Lakeview, AB",Lakeview,AB,5640,small
+"Cataraqui North, ON",Cataraqui North,ON,5635,small
+"Petrolia, ON",Petrolia,ON,5632,small
+"Lac-Brome, QC",Lac-Brome,QC,5629,small
+"Ile-de-Lameque, NB",Ile-de-Lameque,NB,5627,small
+"Timberlea, NS",Timberlea,NS,5627,small
+"Oakridge, AB",Oakridge,AB,5620,small
+"MacEwan, AB",MacEwan,AB,5618,small
+"Coral Springs, AB",Coral Springs,AB,5610,small
+"Rosemount, ON",Rosemount,ON,5610,small
+"Lively, ON",Lively,ON,5608,small
+"Sainte-Anne-des-Monts, QC",Sainte-Anne-des-Monts,QC,5602,small
+"Chartersville, NB",Chartersville,NB,5600,small
+"Marieville, QC",Marieville,QC,5600,small
+"Charlemagne, QC",Charlemagne,QC,5594,small
+"Creston, BC",Creston,BC,5583,small
+"Callingwood South, AB",Callingwood South,AB,5581,small
+"Convoy Place, NS",Convoy Place,NS,5581,small
+"Redcliff, AB",Redcliff,AB,5581,small
+"Perth, ON",Perth,ON,5573,small
+"Princeville, NS",Princeville,NS,5571,small
+"Bearspaw, AB",Bearspaw,AB,5567,small
+"Idlewood, ON",Idlewood,ON,5560,small
+"Osoyoos, BC",Osoyoos,BC,5556,small
+"Woodstock, NB",Woodstock,NB,5553,small
+"Ellerslie, AB",Ellerslie,AB,5552,small
+"Vieux-Montreal, QC",Vieux-Montreal,QC,5549,small
+"Kensington, SK",Kensington,SK,5545,small
+"Willowdale, NS",Willowdale,NS,5543,small
+"Fairhaven, SK",Fairhaven,SK,5542,small
+"Heron Bay, NB",Heron Bay,NB,5536,small
+"Montcalm, MB",Montcalm,MB,5520,small
+"Downtown Charlottetown, PE",Downtown Charlottetown,PE,5517,small
+"The Pas, MB",The Pas,MB,5513,small
+"Hamilton, BC",Hamilton,BC,5505,small
+"Highway 11, BC",Highway 11,BC,5500,small
+"Stettler, AB",Stettler,AB,5494,small
+"College Heights, ON",College Heights,ON,5476,small
+"Hillhurst, AB",Hillhurst,AB,5475,small
+"Saanich Core, BC",Saanich Core,BC,5470,small
+"Gananoque, ON",Gananoque,ON,5458,small
+"Saint-Roch-de-l'Achigan, QC",Saint-Roch-de-l'Achigan,QC,5453,small
+"Terra Nova, BC",Terra Nova,BC,5447,small
+"Saint-Pie, QC",Saint-Pie,QC,5438,small
+"Butternut Valley, NB",Butternut Valley,NB,5435,small
+"Parkridge, SK",Parkridge,SK,5430,small
+"Viscount Alexander Park, ON",Viscount Alexander Park,ON,5430,small
+"Windsor, QC",Windsor,QC,5408,small
+"Silver Heights, MB",Silver Heights,MB,5405,small
+"Chisasibi, QC",Chisasibi,QC,5397,small
+"Cochrane, ON",Cochrane,ON,5390,small
+"North End, NB",North End,NB,5389,small
+"Ayr, ON",Ayr,ON,5383,small
+"Lyndhurst, BC",Lyndhurst,BC,5370,small
+"Greenwood, NS",Greenwood,NS,5369,small
+"Rabbittown, NL",Rabbittown,NL,5368,small
+"Valley Ridge, AB",Valley Ridge,AB,5365,small
+"Smithers, BC",Smithers,BC,5351,small
+"Dundarave, BC",Dundarave,BC,5350,small
+"Lang's Farm, ON",Lang's Farm,ON,5347,small
+"Cookshire-Eaton, QC",Cookshire-Eaton,QC,5344,small
+"Delhi, ON",Delhi,ON,5344,small
+"Southlands, NL",Southlands,NL,5340,small
+"Hildegarde, NB",Hildegarde,NB,5327,small
+"Armstrong, BC",Armstrong,BC,5323,small
+"Deer Lake, NL",Deer Lake,NL,5319,small
+"Ormsby Place, AB",Ormsby Place,AB,5314,small
+"Mount Royal, SK",Mount Royal,SK,5305,small
+"Aldergrove, AB",Aldergrove,AB,5304,small
+"Donovans, NL",Donovans,NL,5302,small
+"Sussex, NB",Sussex,NB,5298,small
+"Briarwood, SK",Briarwood,SK,5297,small
+"Bridgwater Forest, MB",Bridgwater Forest,MB,5295,small
+"Jubilee, BC",Jubilee,BC,5290,small
+"Lawson Heights, SK",Lawson Heights,SK,5285,small
+"Uplands, SK",Uplands,SK,5270,small
+"Baturyn, AB",Baturyn,AB,5267,small
+"Southdale, ON",Southdale,ON,5267,small
+"Meadow Lake, SK",Meadow Lake,SK,5266,small
+"Richmond, AB",Richmond,AB,5250,small
+"Fernie, BC",Fernie,BC,5249,small
+"Auden Park, ON",Auden Park,ON,5240,small
+"Arbor Creek, SK",Arbor Creek,SK,5226,small
+"Fundy-St. Martins, NB",Fundy-St. Martins,NB,5225,small
+"Grand Falls, NB",Grand Falls,NB,5220,small
+"Val-David, QC",Val-David,QC,5209,small
+"Richelieu, QC",Richelieu,QC,5208,small
+"Marystown, NL",Marystown,NL,5204,small
+"Clayton Park, NS",Clayton Park,NS,5201,small
+"Belmont, AB",Belmont,AB,5198,small
+"Sainte-Anne-de-Bellevue, QC",Sainte-Anne-de-Bellevue,QC,5197,small
+"Silverspring, SK",Silverspring,SK,5195,small
+"Downtown Fredericton, NB",Downtown Fredericton,NB,5193,small
+"Lakeshore North-Conservation, ON",Lakeshore North-Conservation,ON,5190,small
+"Hollick-Kenyon, AB",Hollick-Kenyon,AB,5189,small
+"Rawdon, QC",Rawdon,QC,5188,small
+"Montreal-Ouest, QC",Montreal-Ouest,QC,5184,small
+"Beaverbrook, ON",Beaverbrook,ON,5182,small
+"Brintnell, AB",Brintnell,AB,5178,small
+"Empire Park, AB",Empire Park,AB,5176,small
+"Pleasant Hill, SK",Pleasant Hill,SK,5169,small
+"Tuxedo Park, AB",Tuxedo Park,AB,5165,small
+"Grand Bay-Westfield, NB",Grand Bay-Westfield,NB,5162,small
+"Laurelwood, ON",Laurelwood,ON,5150,small
+"Waverley Heights, MB",Waverley Heights,MB,5150,small
+"Tottenham, ON",Tottenham,ON,5143,small
+"Bankview, AB",Bankview,AB,5125,small
+"Champdore, NB",Champdore,NB,5115,small
+"Hanwell, NB",Hanwell,NB,5108,small
+"Imperoyal, NS",Imperoyal,NS,5102,small
+"La Perle, AB",La Perle,AB,5099,small
+"Oliver, BC",Oliver,BC,5094,small
+"Hudson, QC",Hudson,QC,5088,small
+"Churchill Park, NL",Churchill Park,NL,5086,small
+"Shannon, QC",Shannon,QC,5086,small
+"Bridgeview, BC",Bridgeview,BC,5082,small
+"Bible Hill, NS",Bible Hill,NS,5076,small
+"Fairvale, NB",Fairvale,NB,5075,small
+"Metchosin, BC",Metchosin,BC,5067,small
+"Spallumcheen, BC",Spallumcheen,BC,5055,small
+"Breslau, ON",Breslau,ON,5053,small
+"Willow Park, AB",Willow Park,AB,5050,small
+"Ermineskin, AB",Ermineskin,AB,5045,small
+"Mount Forest, ON",Mount Forest,ON,5040,small
+"Almonte, ON",Almonte,ON,5039,small
+"Mount Hope Huron Park, ON",Mount Hope Huron Park,ON,5030,small
+"Memramcook, NB",Memramcook,NB,5029,small
+"Rural Saanich, BC",Rural Saanich,BC,5025,small
+"Sainte Catherine de la Jacques Cartier, QC",Sainte Catherine de la Jacques Cartier,QC,5021,small
+"Belvedere, AB",Belvedere,AB,5018,small
+"Lakeburn, NB",Lakeburn,NB,5014,small
+"Saint-Joseph-de-Beauce, QC",Saint-Joseph-de-Beauce,QC,5014,small
+"Peachland, BC",Peachland,BC,5006,small
+"Kingscourt, ON",Kingscourt,ON,5005,small
+"Antigonish, NS",Antigonish,NS,5003,small
+"Breakeyville, QC",Breakeyville,QC,5000,small
+"Univercity, BC",Univercity,BC,5000,small

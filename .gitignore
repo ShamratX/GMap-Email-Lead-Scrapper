@@ -1,0 +1,14 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+*.log
+logs/
+screenshots/
+google_maps_leads.csv
+google_maps_leads.xlsx
+debug-*.png

@@ -1,0 +1,80 @@
+{
+  "keywords": [
+    "Pressure washing",
+    "Car detailing",
+    "Landscaping",
+    "Cleaning service",
+    "Roofing contractor",
+    "HVAC contractor",
+    "Pest control",
+    "Painting contractor",
+    "Lawn care",
+    "Junk removal",
+    "Plumber",
+    "Electrician",
+    "Moving company",
+    "Auto repair",
+    "Window cleaning",
+    "Carpet cleaning",
+    "Mobile car wash",
+    "Barber shop"
+  ],
+  "countries": [
+    "US",
+    "CA"
+  ],
+  "location_files": {
+    "US": "data/us_locations.csv",
+    "CA": "data/ca_locations.csv"
+  },
+  "location_tier_order": {
+    "US": [
+      "small",
+      "medium",
+      "large"
+    ],
+    "CA": [
+      "small",
+      "medium",
+      "large"
+    ]
+  },
+  "location_tier_rules": {
+    "min_population": 5000,
+    "small_max_population": 49999,
+    "medium_max_population": 249999
+  },
+  "filters": {
+    "require_no_website": true,
+    "min_reviews": 1,
+    "max_reviews": 200,
+    "min_rating": 0,
+    "max_rating": 5,
+    "require_phone": true,
+    "require_address": false,
+    "require_open": true,
+    "exclude_franchises": true,
+    "exclude_complex_web_needs": false
+  },
+  "country_filters": {
+    "CA": {
+      "min_reviews": 40,
+      "max_reviews": 200
+    }
+  },
+  "scraper": {
+    "max_workers": 2,
+    "max_results_per_search": 0,
+    "headless": false,
+    "min_delay_seconds": 0.6,
+    "max_delay_seconds": 1.2,
+    "max_retries": 3,
+    "navigation_timeout_ms": 25000,
+    "slow_mo_ms": 0
+  },
+  "output": {
+    "csv_path": "google_maps_leads.csv",
+    "xlsx_path": "google_maps_leads.xlsx",
+    "write_excel": true
+  }
+}
