@@ -3,14 +3,27 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from dataclasses import replace
 from pathlib import Path
 
-from gmaps_scraper.config import AppConfig, ConfigError, load_config
-from gmaps_scraper.exporter import LeadExporter
+from gmaps_scraper.config import AppConfig, ConfigError, SUPPORTED_COUNTRIES, load_config
+from gmaps_scraper.exporter import (
+    LeadExporter,
+    country_output_paths,
+    iter_country_output_paths,
+    request_empty_leads,
+)
 from gmaps_scraper.logging_setup import setup_logging
-from gmaps_scraper.scraper import build_jobs, run_scraper
+from gmaps_scraper.progress import ProgressTracker
+from gmaps_scraper.scraper import (
+    JobWindow,
+    apply_job_window,
+    build_jobs,
+    format_job,
+    run_scraper,
+)
 
 
 def parse_args() -> argparse.Namespace:
@@ -21,6 +34,39 @@ def parse_args() -> argparse.Namespace:
         "--config",
         default="config.json",
         help="Path to config.json (default: ./config.json)",
+    )
+    parser.add_argument(
+        "--country",
+        action="append",
+        dest="countries",
+        metavar="CODE",
+        help=(
+            "Run only this country without editing config.json "
+            "(US, CA, UK, AU). Repeatable or comma-separated: "
+            "--country US  or  --country US,CA"
+        ),
+    )
+    parser.add_argument(
+        "--start-from",
+        default="",
+        metavar="ANCHOR",
+        help=(
+            "Start at this keyword and/or city (inclusive). "
+            'Examples: --start-from "Cairns, QLD"  or  '
+            '--start-from "Pressure washing"  or  '
+            '--start-from "Pressure washing @ Cairns, QLD"'
+        ),
+    )
+    parser.add_argument(
+        "--stop-at",
+        default="",
+        metavar="ANCHOR",
+        help=(
+            "Stop after this keyword and/or city (inclusive). "
+            'Examples: --stop-at "Townsville, QLD"  or  '
+            '--stop-at "Car detailing"  or  '
+            '--stop-at "Car detailing @ Melbourne, VIC"'
+        ),
     )
     parser.add_argument(
         "--headless",
@@ -48,7 +94,8 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help=(
             "Full fresh start: clear progress, location stats, and lead sheets "
-            "(CSV/XLSX), then begin from the first keyword/city."
+            "(CSV/XLSX), then begin from the first keyword/city. "
+            "With --country, only that country's leads/progress are cleared."
         ),
     )
     parser.add_argument(
@@ -60,6 +107,41 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def _parse_country_args(raw_values: list[str] | None) -> list[str] | None:
+    if not raw_values:
+        return None
+    selected: list[str] = []
+    seen: set[str] = set()
+    for raw in raw_values:
+        for part in str(raw).replace(";", ",").split(","):
+            code = part.strip().upper()
+            if not code or code in seen:
+                continue
+            seen.add(code)
+            selected.append(code)
+    return selected
+
+
+def _apply_country_filter(config: AppConfig, selected: list[str] | None) -> AppConfig:
+    """Narrow active countries for this run only (config file unchanged)."""
+    if not selected:
+        return config
+    unknown = [c for c in selected if c not in SUPPORTED_COUNTRIES]
+    if unknown:
+        raise ConfigError(
+            f"Unsupported --country {unknown}. Allowed: {', '.join(SUPPORTED_COUNTRIES)}"
+        )
+    missing = [c for c in selected if c not in config.countries]
+    if missing:
+        configured = ", ".join(config.countries) or "(none)"
+        raise ConfigError(
+            f"--country {missing} not in config countries [{configured}]. "
+            "Add them under config.json 'countries' first (settings can stay)."
+        )
+    # Preserve the order from --country when provided.
+    return replace(config, countries=selected)
+
+
 def _try_unlink(path: Path) -> str:
     if not path.exists():
         return f"  skip (missing): {path}"
@@ -67,7 +149,7 @@ def _try_unlink(path: Path) -> str:
         path.unlink()
         return f"  deleted: {path}"
     except PermissionError:
-        return f"  locked (close Excel/other app): {path}"
+        return f"  locked (will ignore old data): {path}"
     except OSError as exc:
         return f"  failed ({exc}): {path}"
 
@@ -75,32 +157,149 @@ def _try_unlink(path: Path) -> str:
 def clean_start(config: AppConfig) -> list[str]:
     """Wipe resume state and lead outputs so the next run is fully fresh."""
     messages: list[str] = ["Clean start:"]
-    messages.append(_try_unlink(Path("logs") / "progress.json"))
-    messages.append(_try_unlink(Path("logs") / "location_stats.json"))
+    # Always force exporter to ignore old sheet rows, even if Excel locks the file.
+    request_empty_leads()
+    messages.append("  marked: lead sheets will start empty")
+
+    messages.append(_clear_progress_for_countries(config.countries))
+    messages.append(_clear_location_stats_for_countries(config.countries))
 
     csv_path = Path(config.output.csv_path)
     xlsx_path = Path(config.output.xlsx_path)
-    messages.append(_try_unlink(csv_path))
-    messages.append(_try_unlink(xlsx_path))
 
-    # Remove leftover timestamped CSVs from older lock-fallback runs.
-    stem = csv_path.stem
-    parent = csv_path.parent if str(csv_path.parent) != "." else Path(".")
-    for extra in sorted(parent.glob(f"{stem}_*.csv")):
-        messages.append(_try_unlink(extra))
+    for country, country_csv, country_xlsx in iter_country_output_paths(
+        csv_path, xlsx_path, config.countries
+    ):
+        messages.append(_try_unlink(country_csv))
+        messages.append(_try_unlink(country_xlsx))
 
+    # Only remove legacy combined files when wiping every configured market.
+    # (Avoid deleting shared legacy files during a single-country clean-start.)
     return messages
 
 
-def reset_progress_only() -> str:
+def _job_country(key: str) -> str:
+    parts = str(key).split("||")
+    return parts[1].upper() if len(parts) >= 2 else ""
+
+
+def _clear_progress_for_countries(countries: list[str]) -> str:
     progress_file = Path("logs") / "progress.json"
-    if progress_file.exists():
+    if not progress_file.exists():
+        return "  skip (missing): logs/progress.json"
+    target = {c.upper() for c in countries}
+    try:
+        raw = json.loads(progress_file.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError) as exc:
+        return f"  failed reading progress ({exc})"
+
+    completed = [
+        key for key in (raw.get("completed_jobs") or []) if _job_country(key) not in target
+    ]
+    visited = {
+        key: values
+        for key, values in (raw.get("visited") or {}).items()
+        if _job_country(key) not in target
+    }
+    removed = len(raw.get("completed_jobs") or []) - len(completed)
+    payload = {"completed_jobs": completed, "visited": visited}
+    try:
+        progress_file.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+    except OSError as exc:
+        return f"  failed writing progress ({exc})"
+    return f"  cleared progress for {', '.join(sorted(target))} ({removed} jobs)"
+
+
+def _clear_location_stats_for_countries(countries: list[str]) -> str:
+    stats_file = Path("logs") / "location_stats.json"
+    if not stats_file.exists():
+        return "  skip (missing): logs/location_stats.json"
+    target = {c.upper() for c in countries}
+    try:
+        raw = json.loads(stats_file.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError) as exc:
+        return f"  failed reading location stats ({exc})"
+
+    if isinstance(raw, dict) and isinstance(raw.get("locations"), list):
+        rows = raw["locations"]
+        kept = [
+            row
+            for row in rows
+            if str((row or {}).get("country") or "").upper() not in target
+        ]
+        removed = len(rows) - len(kept)
+        raw["locations"] = kept
+        payload = raw
+    elif isinstance(raw, list):
+        kept = [
+            row
+            for row in raw
+            if str((row or {}).get("country") or "").upper() not in target
+        ]
+        removed = len(raw) - len(kept)
+        payload = kept
+    else:
+        return "  skip (unknown location stats format)"
+
+    try:
+        stats_file.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+    except OSError as exc:
+        return f"  failed writing location stats ({exc})"
+    return f"  cleared location stats for {', '.join(sorted(target))} ({removed} rows)"
+
+
+def reset_progress_only(countries: list[str] | None = None) -> str:
+    progress_file = Path("logs") / "progress.json"
+    if not progress_file.exists():
+        return "No progress file found."
+    if countries:
+        return _clear_progress_for_countries(countries).lstrip("  ")
+    empty = '{"completed_jobs": [], "visited": {}}'
+    try:
+        progress_file.unlink()
+        return "Progress reset. Next run starts from the first search."
+    except PermissionError:
         try:
-            progress_file.unlink()
-            return "Progress reset. Next run starts from the first search."
-        except PermissionError:
-            return "Could not delete logs/progress.json (file locked)."
-    return "No progress file found."
+            progress_file.parent.mkdir(parents=True, exist_ok=True)
+            progress_file.write_text(empty, encoding="utf-8")
+            return "Progress reset (file was locked; cleared contents)."
+        except OSError as exc:
+            return f"Could not reset progress: {exc}"
+
+
+def _print_resume_status(jobs: list, countries: list[str]) -> None:
+    progress = ProgressTracker()
+    pending = [
+        job
+        for job in jobs
+        if not progress.is_job_done(job.keyword, job.country, job.location)
+    ]
+    done = len(jobs) - len(pending)
+    print(f"Progress in this run list: {done} finished, {len(pending)} remaining")
+    if not jobs:
+        return
+    print(f"Window first : {format_job(jobs[0])}")
+    print(f"Window last  : {format_job(jobs[-1])}")
+    if pending:
+        print(f"Next start   : {format_job(pending[0])}")
+    else:
+        print("Next start   : (all searches in this window already done)")
+
+    # Show last finished job for these countries from the global progress file.
+    country_set = {c.upper() for c in countries}
+    last_finished = ""
+    for key in progress.completed:
+        parts = str(key).split("||")
+        if len(parts) >= 3 and parts[1].upper() in country_set:
+            last_finished = f"{parts[0]} | {parts[1]} | {parts[2]}"
+    if last_finished:
+        print(f"Last saved   : {last_finished}")
 
 
 def main() -> int:
@@ -109,6 +308,7 @@ def main() -> int:
 
     try:
         config = load_config(args.config)
+        config = _apply_country_filter(config, _parse_country_args(args.countries))
     except ConfigError as exc:
         print(f"Config error: {exc}", file=sys.stderr)
         return 2
@@ -122,46 +322,61 @@ def main() -> int:
         config = replace(config, scraper=runtime)
 
     if args.clean_start:
-        lines = clean_start(config)
-        for line in lines:
+        for line in clean_start(config):
             print(line)
-        if any(("locked" in line) or ("failed" in line) for line in lines):
-            print(
-                "Clean start incomplete. Close locked files and run "
-                "python main.py --clean-start again.",
-                file=sys.stderr,
-            )
-            return 1
-        print("Fresh run: first keyword + first city, empty lead sheets.")
+        print(
+            "Fresh run for "
+            f"{', '.join(config.countries)}: first keyword + first city, empty lead sheets."
+        )
     elif args.reset_progress:
-        print(reset_progress_only())
+        print(reset_progress_only(config.countries if args.countries else None))
 
-    jobs = build_jobs(config)
-    print(f"Loaded {len(config.keywords)} keywords across {len(config.countries)} countries.")
+    window = JobWindow(
+        start_from=(args.start_from or "").strip(),
+        stop_at=(args.stop_at or "").strip(),
+    )
+    try:
+        jobs = build_jobs(config)
+        jobs = apply_job_window(jobs, window)
+    except ValueError as exc:
+        print(f"Start/stop error: {exc}", file=sys.stderr)
+        return 2
+
+    print(f"Running countries: {', '.join(config.countries)}")
     print(f"Generated {len(jobs)} search jobs. Workers: {config.scraper.max_workers}")
+    if window.start_from or window.stop_at:
+        print(
+            "Window: "
+            f"start-from={window.start_from or '(beginning)'} | "
+            f"stop-at={window.stop_at or '(end)'}"
+        )
     for country in config.countries:
         filters = config.filters_for(country)
+        keywords = config.keywords_for(country)
         print(
             f"Filters [{country}]: no website={filters.require_no_website}, reviews "
             f"{filters.min_reviews}-{filters.max_reviews}, rating "
-            f"{filters.min_rating}-{filters.max_rating}"
+            f"{filters.min_rating}-{filters.max_rating}, keywords={len(keywords)}"
         )
+    _print_resume_status(jobs, config.countries)
 
     if args.dry_run:
         for job in jobs:
-            print(f"  - [{job.tier}] {job.keyword} | {job.country} | {job.location}")
+            print(f"  - {format_job(job)}")
         return 0
 
     exporter = LeadExporter(
         csv_path=config.output.csv_path,
         xlsx_path=config.output.xlsx_path,
         write_excel=config.output.write_excel,
+        countries=config.countries,
     )
 
     try:
-        stats = run_scraper(config, exporter)
+        stats = run_scraper(config, exporter, jobs=jobs, window=None)
     except KeyboardInterrupt:
-        print("\nStopped. Progress saved. Run python main.py again to continue.")
+        print("\nStopped. Progress saved.")
+        print("Run the same command again to continue from the next unfinished search.")
         exporter.finalize_excel()
         return 130
     except Exception as exc:
@@ -174,9 +389,13 @@ def main() -> int:
     print(f"Qualified leads    : {stats['qualified']}")
     print(f"Skipped            : {stats['skipped']}")
     print(f"Errors             : {stats['errors']}")
-    print(f"CSV                : {Path(config.output.csv_path).resolve()}")
-    if config.output.write_excel:
-        print(f"Excel              : {Path(config.output.xlsx_path).resolve()}")
+    for country in config.countries:
+        csv_path, xlsx_path = country_output_paths(
+            config.output.csv_path, config.output.xlsx_path, country
+        )
+        print(f"CSV [{country}]         : {csv_path.resolve()}")
+        if config.output.write_excel:
+            print(f"Excel [{country}]       : {xlsx_path.resolve()}")
     return 0
 
 

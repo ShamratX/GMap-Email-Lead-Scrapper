@@ -1,0 +1,1494 @@
+location,city,state,population,tier
+"Sydney, NSW",Sydney,NSW,5638830,large
+"Melbourne, VIC",Melbourne,VIC,5435590,large
+"Brisbane, QLD",Brisbane,QLD,2780063,large
+"Perth, WA",Perth,WA,2384371,large
+"Adelaide, SA",Adelaide,SA,1469163,large
+"Gold Coast, QLD",Gold Coast,QLD,640778,large
+"Newcastle, NSW",Newcastle,NSW,508437,large
+"Sunshine Coast, QLD",Sunshine Coast,QLD,398840,large
+"Canberra, ACT",Canberra,ACT,367752,large
+"Central Coast, NSW",Central Coast,NSW,346596,large
+"Logan City, QLD",Logan City,QLD,345098,large
+"Geelong, VIC",Geelong,VIC,282809,large
+"Wollongong, NSW",Wollongong,NSW,280153,large
+"Hobart, TAS",Hobart,TAS,254930,large
+"Townsville, QLD",Townsville,QLD,201313,medium
+"Cairns, QLD",Cairns,QLD,153075,medium
+"Toowoomba, QLD",Toowoomba,QLD,142163,medium
+"Darwin, NT",Darwin,NT,139902,medium
+"City of Port Phillip, VIC",City of Port Phillip,VIC,112669,medium
+"Ballarat, VIC",Ballarat,VIC,111973,medium
+"Mandurah, WA",Mandurah,WA,107643,medium
+"Bendigo, VIC",Bendigo,VIC,103034,medium
+"Caloundra, QLD",Caloundra,QLD,96305,medium
+"Launceston, TAS",Launceston,TAS,90953,medium
+"Maitland, NSW",Maitland,NSW,89597,medium
+"Tuggeranong, ACT",Tuggeranong,ACT,89461,medium
+"Mackay, QLD",Mackay,QLD,84333,medium
+"Rockhampton, QLD",Rockhampton,QLD,81021,medium
+"Coffs Harbour, NSW",Coffs Harbour,NSW,78759,medium
+"Blue Mountains, NSW",Blue Mountains,NSW,78121,medium
+"Bunbury, WA",Bunbury,WA,76452,medium
+"Bundaberg, QLD",Bundaberg,QLD,73747,medium
+"Adelaide Hills, SA",Adelaide Hills,SA,72260,medium
+"Point Cook, VIC",Point Cook,VIC,66781,medium
+"Craigieburn, VIC",Craigieburn,VIC,65178,medium
+"Pittwater, NSW",Pittwater,NSW,63482,medium
+"Melbourne City Centre, VIC",Melbourne City Centre,VIC,60057,medium
+"Tarneit, VIC",Tarneit,VIC,56370,medium
+"Pakenham, VIC",Pakenham,VIC,54118,medium
+"Hervey Bay, QLD",Hervey Bay,QLD,52230,medium
+"Port Macquarie, NSW",Port Macquarie,NSW,51965,medium
+"Reservoir, VIC",Reservoir,VIC,51096,medium
+"Berwick, VIC",Berwick,VIC,50298,medium
+"Werribee, VIC",Werribee,VIC,50027,medium
+"Blacktown, NSW",Blacktown,NSW,46942,small
+"Gladstone, QLD",Gladstone,QLD,45185,small
+"Tamworth, NSW",Tamworth,NSW,43874,small
+"Dubbo, NSW",Dubbo,NSW,43516,small
+"Glen Waverley, VIC",Glen Waverley,VIC,42642,small
+"Orange, NSW",Orange,NSW,41920,small
+"Castle Hill, NSW",Castle Hill,NSW,39284,small
+"Wodonga, VIC",Wodonga,VIC,38949,small
+"Sunbury, VIC",Sunbury,VIC,38851,small
+"Geraldton, WA",Geraldton,WA,38595,small
+"Baldivis, WA",Baldivis,WA,37697,small
+"St Albans, VIC",St Albans,VIC,37629,small
+"Frankston, VIC",Frankston,VIC,37331,small
+"Auburn, NSW",Auburn,NSW,37245,small
+"Hoppers Crossing, VIC",Hoppers Crossing,VIC,37216,small
+"Baulkham Hills, NSW",Baulkham Hills,NSW,36792,small
+"Truganina, VIC",Truganina,VIC,36305,small
+"Bathurst, NSW",Bathurst,NSW,36230,small
+"Mount Waverley, VIC",Mount Waverley,VIC,35340,small
+"Saint Albans, VIC",Saint Albans,VIC,35091,small
+"Albany, WA",Albany,WA,35053,small
+"Bankstown, NSW",Bankstown,NSW,34933,small
+"Mildura, VIC",Mildura,VIC,34565,small
+"Canning Vale, WA",Canning Vale,WA,34504,small
+"Frankston East, VIC",Frankston East,VIC,34457,small
+"Preston, VIC",Preston,VIC,33790,small
+"Palmerston, NT",Palmerston,NT,33695,small
+"Rowville, VIC",Rowville,VIC,33571,small
+"Epping, VIC",Epping,VIC,33489,small
+"Southport, QLD",Southport,QLD,32965,small
+"Warrnambool, VIC",Warrnambool,VIC,32894,small
+"Shepparton, VIC",Shepparton,VIC,32067,small
+"Liverpool, NSW",Liverpool,NSW,31078,small
+"Surfers Paradise, QLD",Surfers Paradise,QLD,31073,small
+"Doncaster East, VIC",Doncaster East,VIC,30926,small
+"Noble Park, VIC",Noble Park,VIC,30921,small
+"Narre Warren South, VIC",Narre Warren South,VIC,30909,small
+"Kwinana, WA",Kwinana,WA,30433,small
+"Maroubra, NSW",Maroubra,NSW,30224,small
+"Parramatta, NSW",Parramatta,NSW,30211,small
+"Bentleigh East, VIC",Bentleigh East,VIC,30159,small
+"Dandenong, VIC",Dandenong,VIC,30127,small
+"Keysborough, VIC",Keysborough,VIC,30018,small
+"Wangaratta, VIC",Wangaratta,VIC,29808,small
+"Hurstville, NSW",Hurstville,NSW,29744,small
+"Merrylands, NSW",Merrylands,NSW,29508,small
+"Kalgoorlie, WA",Kalgoorlie,WA,29072,small
+"Randwick, NSW",Randwick,NSW,28943,small
+"Buderim, QLD",Buderim,QLD,28774,small
+"Mill Park, VIC",Mill Park,VIC,28712,small
+"Richmond, VIC",Richmond,VIC,28587,small
+"Bundoora, VIC",Bundoora,VIC,28068,small
+"Mosman, NSW",Mosman,NSW,27844,small
+"Narre Warren, VIC",Narre Warren,VIC,27689,small
+"Kellyville, NSW",Kellyville,NSW,27676,small
+"Maryborough, QLD",Maryborough,QLD,27489,small
+"Ferntree Gully, VIC",Ferntree Gully,VIC,27398,small
+"Busselton, WA",Busselton,WA,27233,small
+"Doreen, VIC",Doreen,VIC,27122,small
+"Traralgon, VIC",Traralgon,VIC,26907,small
+"Quakers Hill, NSW",Quakers Hill,NSW,26904,small
+"Coburg, VIC",Coburg,VIC,26574,small
+"Croydon, VIC",Croydon,VIC,26502,small
+"Ryde, NSW",Ryde,NSW,26385,small
+"Caboolture, QLD",Caboolture,QLD,26341,small
+"Devonport, TAS",Devonport,TAS,26150,small
+"Marrickville, NSW",Marrickville,NSW,26140,small
+"Glen Iris, VIC",Glen Iris,VIC,26131,small
+"Hampton Park, VIC",Hampton Park,VIC,26082,small
+"Alice Springs, NT",Alice Springs,NT,25912,small
+"Strathfield, NSW",Strathfield,NSW,25769,small
+"Mornington, VIC",Mornington,VIC,25759,small
+"Sydney Central Business District, NSW",Sydney Central Business District,NSW,25654,small
+"Mount Gambier, SA",Mount Gambier,SA,25591,small
+"Northcote, VIC",Northcote,VIC,25276,small
+"South Yarra, VIC",South Yarra,VIC,25237,small
+"Chatswood, NSW",Chatswood,NSW,25140,small
+"Doncaster, VIC",Doncaster,VIC,25020,small
+"South Morang, VIC",South Morang,VIC,24989,small
+"Upper Coomera, QLD",Upper Coomera,QLD,24956,small
+"Brunswick, VIC",Brunswick,VIC,24896,small
+"Bacchus Marsh, VIC",Bacchus Marsh,VIC,24717,small
+"Cranbourne North, VIC",Cranbourne North,VIC,24683,small
+"Cranbourne East, VIC",Cranbourne East,VIC,24679,small
+"Ellenbrook, WA",Ellenbrook,WA,24668,small
+"Goulburn, NSW",Goulburn,NSW,24565,small
+"Kew, VIC",Kew,VIC,24499,small
+"Caroline Springs, VIC",Caroline Springs,VIC,24488,small
+"Campsie, NSW",Campsie,NSW,24487,small
+"Endeavour Hills, VIC",Endeavour Hills,VIC,24455,small
+"Wollert, VIC",Wollert,VIC,24407,small
+"Greenacre, NSW",Greenacre,NSW,24361,small
+"Dianella, WA",Dianella,WA,24169,small
+"Carlingford, NSW",Carlingford,NSW,24131,small
+"Roxburgh Park, VIC",Roxburgh Park,VIC,24129,small
+"Morphett Vale, SA",Morphett Vale,SA,24002,small
+"Cheltenham, VIC",Cheltenham,VIC,23992,small
+"Glenroy, VIC",Glenroy,VIC,23792,small
+"Ashfield, NSW",Ashfield,NSW,23749,small
+"Thornlie, WA",Thornlie,WA,23665,small
+"Boronia, VIC",Boronia,VIC,23607,small
+"Greystanes, NSW",Greystanes,NSW,23511,small
+"Epping, NSW",Epping,NSW,23435,small
+"Mernda, VIC",Mernda,VIC,23369,small
+"Brighton, VIC",Brighton,VIC,23252,small
+"Lalor, VIC",Lalor,VIC,23219,small
+"Cessnock, NSW",Cessnock,NSW,23211,small
+"Robina, QLD",Robina,QLD,23140,small
+"Mooroolbark, VIC",Mooroolbark,VIC,23059,small
+"Glenmore Park, NSW",Glenmore Park,NSW,22863,small
+"Southbank, VIC",Southbank,VIC,22631,small
+"Forest Lake, QLD",Forest Lake,QLD,22581,small
+"Dandenong North, VIC",Dandenong North,VIC,22550,small
+"Morley, WA",Morley,WA,22539,small
+"Hornsby, NSW",Hornsby,NSW,22462,small
+"Gympie, QLD",Gympie,QLD,22424,small
+"Hawthorn, VIC",Hawthorn,VIC,22322,small
+"Malvern East, VIC",Malvern East,VIC,22296,small
+"Springvale, VIC",Springvale,VIC,22174,small
+"Langwarrin, VIC",Langwarrin,VIC,22146,small
+"Carrum Downs, VIC",Carrum Downs,VIC,21976,small
+"Camberwell, VIC",Camberwell,VIC,21965,small
+"Cabramatta, NSW",Cabramatta,NSW,21634,small
+"Mount Barker, SA",Mount Barker,SA,21554,small
+"Armidale, NSW",Armidale,NSW,21312,small
+"Balwyn North, VIC",Balwyn North,VIC,21302,small
+"Cranbourne, VIC",Cranbourne,VIC,21281,small
+"Greenvale, VIC",Greenvale,VIC,21274,small
+"North Lakes, QLD",North Lakes,QLD,21260,small
+"Essendon, VIC",Essendon,VIC,21240,small
+"Morayfield, QLD",Morayfield,QLD,21221,small
+"Glenferrie, VIC",Glenferrie,VIC,21177,small
+"Hawthorn South, VIC",Hawthorn South,VIC,21177,small
+"Gosnells, WA",Gosnells,WA,21149,small
+"Dee Why, NSW",Dee Why,NSW,21145,small
+"Greensborough, VIC",Greensborough,VIC,21070,small
+"Kirwan, QLD",Kirwan,QLD,21034,small
+"Narangba, QLD",Narangba,QLD,20910,small
+"Whyalla, SA",Whyalla,SA,20880,small
+"Wantirna South, VIC",Wantirna South,VIC,20754,small
+"Wheelers Hill, VIC",Wheelers Hill,VIC,20652,small
+"Griffith, NSW",Griffith,NSW,20569,small
+"Wyndham Vale, VIC",Wyndham Vale,VIC,20518,small
+"Burnie, TAS",Burnie,TAS,20417,small
+"Thomastown, VIC",Thomastown,VIC,20234,small
+"Kallangur, QLD",Kallangur,QLD,20222,small
+"Punchbowl, NSW",Punchbowl,NSW,20174,small
+"Gawler, SA",Gawler,SA,20006,small
+"Cranbourne West, VIC",Cranbourne West,VIC,19969,small
+"Mulgrave, VIC",Mulgrave,VIC,19889,small
+"St Clair, NSW",St Clair,NSW,19856,small
+"Warragul, VIC",Warragul,VIC,19856,small
+"Mount Martha, VIC",Mount Martha,VIC,19846,small
+"Adelaide city centre, SA",Adelaide city centre,SA,19820,small
+"Lidcombe, NSW",Lidcombe,NSW,19791,small
+"Bexley, NSW",Bexley,NSW,19664,small
+"Deception Bay, QLD",Deception Bay,QLD,19539,small
+"Saint Kilda, VIC",Saint Kilda,VIC,19490,small
+"Willetton, WA",Willetton,WA,19262,small
+"Grafton, NSW",Grafton,NSW,19255,small
+"Seven Hills, NSW",Seven Hills,NSW,19196,small
+"Ringwood, VIC",Ringwood,VIC,19144,small
+"Wollongong city centre, NSW",Wollongong city centre,NSW,19108,small
+"Redbank Plains, QLD",Redbank Plains,QLD,19094,small
+"Thornbury, VIC",Thornbury,VIC,19005,small
+"Clayton, VIC",Clayton,VIC,18988,small
+"Byford, WA",Byford,WA,18878,small
+"Eltham, VIC",Eltham,VIC,18847,small
+"Frankston South, VIC",Frankston South,VIC,18801,small
+"Mount Eliza, VIC",Mount Eliza,VIC,18734,small
+"Cherrybrook, NSW",Cherrybrook,NSW,18588,small
+"Sunshine West, VIC",Sunshine West,VIC,18552,small
+"Torquay, VIC",Torquay,VIC,18534,small
+"Officer, VIC",Officer,VIC,18503,small
+"Altona Meadows, VIC",Altona Meadows,VIC,18479,small
+"Ballajura, WA",Ballajura,WA,18459,small
+"Highton, VIC",Highton,VIC,18388,small
+"Saint Ives, NSW",Saint Ives,NSW,18384,small
+"Maroochydore, QLD",Maroochydore,QLD,18342,small
+"Labrador, QLD",Labrador,QLD,18326,small
+"Mount Isa, QLD",Mount Isa,QLD,18317,small
+"Burwood, NSW",Burwood,NSW,18224,small
+"Pascoe Vale, VIC",Pascoe Vale,VIC,18171,small
+"Deer Park, VIC",Deer Park,VIC,18145,small
+"Capalaba, QLD",Capalaba,QLD,18002,small
+"Fairfield, NSW",Fairfield,NSW,17932,small
+"Bentleigh, VIC",Bentleigh,VIC,17921,small
+"Carnegie, VIC",Carnegie,VIC,17909,small
+"Yagoona, NSW",Yagoona,NSW,17908,small
+"Sunnybank Hills, QLD",Sunnybank Hills,QLD,17842,small
+"Westmead, NSW",Westmead,NSW,17835,small
+"Eastwood, NSW",Eastwood,NSW,17792,small
+"Cronulla, NSW",Cronulla,NSW,17703,small
+"Bairnsdale, VIC",Bairnsdale,VIC,17666,small
+"Wahroonga, NSW",Wahroonga,NSW,17652,small
+"Port Melbourne, VIC",Port Melbourne,VIC,17633,small
+"Scarborough, WA",Scarborough,WA,17605,small
+"Earlwood, NSW",Earlwood,NSW,17592,small
+"Batemans Bay, NSW",Batemans Bay,NSW,17519,small
+"Broken Hill, NSW",Broken Hill,NSW,17456,small
+"Lilydale, VIC",Lilydale,VIC,17348,small
+"Hillside, VIC",Hillside,VIC,17331,small
+"Seaford, VIC",Seaford,VIC,17215,small
+"Engadine, NSW",Engadine,NSW,17141,small
+"Footscray, VIC",Footscray,VIC,17131,small
+"Karratha, WA",Karratha,WA,17013,small
+"Horsham, VIC",Horsham,VIC,16985,small
+"Templestowe, VIC",Templestowe,VIC,16966,small
+"Calamvale, QLD",Calamvale,QLD,16927,small
+"Lakemba, NSW",Lakemba,NSW,16921,small
+"Caulfield North, VIC",Caulfield North,VIC,16903,small
+"Parafield Gardens, SA",Parafield Gardens,SA,16872,small
+"Helensvale, QLD",Helensvale,QLD,16839,small
+"Mitcham, VIC",Mitcham,VIC,16795,small
+"Brighton East, VIC",Brighton East,VIC,16757,small
+"Nerang, QLD",Nerang,QLD,16739,small
+"Granville, NSW",Granville,NSW,16716,small
+"Bracken Ridge, QLD",Bracken Ridge,QLD,16701,small
+"Mount Druitt, NSW",Mount Druitt,NSW,16682,small
+"Pacific Pines, QLD",Pacific Pines,QLD,16605,small
+"Paralowie, SA",Paralowie,SA,16530,small
+"Kogarah, NSW",Kogarah,NSW,16416,small
+"Umina Beach, NSW",Umina Beach,NSW,16413,small
+"The Gap, QLD",The Gap,QLD,16371,small
+"Taree, NSW",Taree,NSW,16359,small
+"Moonee Ponds, VIC",Moonee Ponds,VIC,16224,small
+"Manly, NSW",Manly,NSW,16170,small
+"West Pennant Hills, NSW",West Pennant Hills,NSW,16162,small
+"Carlton, VIC",Carlton,VIC,16055,small
+"Alexandra Hills, QLD",Alexandra Hills,QLD,16043,small
+"Glenwood, NSW",Glenwood,NSW,16040,small
+"Muswellbrook, NSW",Muswellbrook,NSW,16000,small
+"Australind, WA",Australind,WA,15988,small
+"Mascot, NSW",Mascot,NSW,15985,small
+"Duncraig, WA",Duncraig,WA,15982,small
+"Coorparoo, QLD",Coorparoo,QLD,15965,small
+"Lara, VIC",Lara,VIC,15919,small
+"Banora Point, NSW",Banora Point,NSW,15868,small
+"Surry Hills, NSW",Surry Hills,NSW,15828,small
+"Casula, NSW",Casula,NSW,15695,small
+"Cranebrook, NSW",Cranebrook,NSW,15649,small
+"Yarraville, VIC",Yarraville,VIC,15636,small
+"Albany Creek, QLD",Albany Creek,QLD,15532,small
+"Docklands, VIC",Docklands,VIC,15495,small
+"Rockdale, NSW",Rockdale,NSW,15436,small
+"Taylors Hill, VIC",Taylors Hill,VIC,15419,small
+"Carindale, QLD",Carindale,QLD,15418,small
+"Landsdale, WA",Landsdale,WA,15401,small
+"North Melbourne, VIC",North Melbourne,VIC,15395,small
+"Warwick, QLD",Warwick,QLD,15380,small
+"Eight Mile Plains, QLD",Eight Mile Plains,QLD,15364,small
+"Kingsford, NSW",Kingsford,NSW,15338,small
+"Coogee, NSW",Coogee,NSW,15333,small
+"Prestons, NSW",Prestons,NSW,15312,small
+"Rockingham, WA",Rockingham,WA,15312,small
+"Port Hedland, WA",Port Hedland,WA,15298,small
+"Corio, VIC",Corio,VIC,15215,small
+"Palm Beach, QLD",Palm Beach,QLD,15205,small
+"Ascot Vale, VIC",Ascot Vale,VIC,15197,small
+"Taylors Lakes, VIC",Taylors Lakes,VIC,15174,small
+"Elwood, VIC",Elwood,VIC,15153,small
+"Burwood, VIC",Burwood,VIC,15147,small
+"Miranda, NSW",Miranda,NSW,15111,small
+"Springfield Lakes, QLD",Springfield Lakes,QLD,15081,small
+"Keilor East, VIC",Keilor East,VIC,15078,small
+"Rochedale South, QLD",Rochedale South,QLD,15073,small
+"Echuca, VIC",Echuca,VIC,15056,small
+"Kensington, NSW",Kensington,NSW,15021,small
+"Wallan, VIC",Wallan,VIC,15004,small
+"Wendouree, VIC",Wendouree,VIC,15000,small
+"Ingleburn, NSW",Ingleburn,NSW,14994,small
+"Emerald, QLD",Emerald,QLD,14906,small
+"Kambah, ACT",Kambah,ACT,14900,small
+"Meadow Heights, VIC",Meadow Heights,VIC,14890,small
+"Grovedale, VIC",Grovedale,VIC,14869,small
+"Inala, QLD",Inala,QLD,14840,small
+"Hawthorn East, VIC",Hawthorn East,VIC,14834,small
+"Rooty Hill, NSW",Rooty Hill,NSW,14821,small
+"Newtown, NSW",Newtown,NSW,14820,small
+"Como, WA",Como,WA,14786,small
+"Varsity Lakes, QLD",Varsity Lakes,QLD,14753,small
+"Brunswick West, VIC",Brunswick West,VIC,14746,small
+"Victoria Point, QLD",Victoria Point,QLD,14669,small
+"Broome, WA",Broome,WA,14660,small
+"Redland Bay, QLD",Redland Bay,QLD,14626,small
+"Prospect, SA",Prospect,SA,14584,small
+"Cleveland, QLD",Cleveland,QLD,14541,small
+"Murray Bridge, SA",Murray Bridge,SA,14491,small
+"Blackburn, VIC",Blackburn,VIC,14478,small
+"Bossley Park, NSW",Bossley Park,NSW,14476,small
+"Thornlands, QLD",Thornlands,QLD,14475,small
+"Halls Head, WA",Halls Head,WA,14474,small
+"Runcorn, QLD",Runcorn,QLD,14434,small
+"Williamstown, VIC",Williamstown,VIC,14407,small
+"Rosebud, VIC",Rosebud,VIC,14381,small
+"Leichhardt, NSW",Leichhardt,NSW,14373,small
+"Box Hill, VIC",Box Hill,VIC,14353,small
+"Concord, NSW",Concord,NSW,14353,small
+"Sale, VIC",Sale,VIC,14296,small
+"West Wodonga, VIC",West Wodonga,VIC,14281,small
+"Fawkner, VIC",Fawkner,VIC,14274,small
+"Wantirna, VIC",Wantirna,VIC,14237,small
+"Bayswater, WA",Bayswater,WA,14236,small
+"Toongabbie, NSW",Toongabbie,NSW,14218,small
+"Birkdale, QLD",Birkdale,QLD,14182,small
+"Ormeau, QLD",Ormeau,QLD,14180,small
+"Ocean Grove, VIC",Ocean Grove,VIC,14165,small
+"Burleigh Waters, QLD",Burleigh Waters,QLD,14117,small
+"Templestowe Lower, VIC",Templestowe Lower,VIC,14098,small
+"Revesby, NSW",Revesby,NSW,14056,small
+"Rockingham city centre, WA",Rockingham city centre,WA,14028,small
+"Beaumaris, VIC",Beaumaris,VIC,13947,small
+"Marsden, QLD",Marsden,QLD,13918,small
+"Clarkson, WA",Clarkson,WA,13904,small
+"Port Pirie, SA",Port Pirie,SA,13896,small
+"Esperance, WA",Esperance,WA,13883,small
+"Balga, WA",Balga,WA,13864,small
+"Port Lincoln, SA",Port Lincoln,SA,13810,small
+"Burpengary, QLD",Burpengary,QLD,13779,small
+"Belmont, VIC",Belmont,VIC,13767,small
+"Macquarie Fields, NSW",Macquarie Fields,NSW,13686,small
+"Perth city centre, WA",Perth city centre,WA,13670,small
+"Forster, NSW",Forster,NSW,13660,small
+"Newport, VIC",Newport,VIC,13658,small
+"Surrey Hills, VIC",Surrey Hills,VIC,13655,small
+"Morwell, VIC",Morwell,VIC,13620,small
+"Pyrmont, NSW",Pyrmont,NSW,13549,small
+"Dulwich Hill, NSW",Dulwich Hill,NSW,13536,small
+"Hampton, VIC",Hampton,VIC,13518,small
+"Balwyn, VIC",Balwyn,VIC,13495,small
+"Butler, WA",Butler,WA,13473,small
+"Mudgeeraba, QLD",Mudgeeraba,QLD,13466,small
+"Armadale, WA",Armadale,WA,13415,small
+"North Parramatta, NSW",North Parramatta,NSW,13394,small
+"Clayton South, VIC",Clayton South,VIC,13381,small
+"Doonside, NSW",Doonside,NSW,13356,small
+"Goonellabah, NSW",Goonellabah,NSW,13351,small
+"Penrith, NSW",Penrith,NSW,13343,small
+"Brunswick East, VIC",Brunswick East,VIC,13279,small
+"Frenchs Forest, NSW",Frenchs Forest,NSW,13278,small
+"West Ryde, NSW",West Ryde,NSW,13275,small
+"Port Kennedy, WA",Port Kennedy,WA,13238,small
+"Padstow, NSW",Padstow,NSW,13226,small
+"Mawson Lakes, SA",Mawson Lakes,SA,13220,small
+"Marsfield, NSW",Marsfield,NSW,13218,small
+"Kingsley, WA",Kingsley,WA,13204,small
+"Maylands, WA",Maylands,WA,13199,small
+"Eagleby, QLD",Eagleby,QLD,13198,small
+"Mentone, VIC",Mentone,VIC,13197,small
+"Campbelltown, NSW",Campbelltown,NSW,13193,small
+"Forrestfield, WA",Forrestfield,WA,13181,small
+"Coomera, QLD",Coomera,QLD,13165,small
+"Redfern, NSW",Redfern,NSW,13072,small
+"Albion Park, NSW",Albion Park,NSW,13039,small
+"Jimboomba, QLD",Jimboomba,QLD,12981,small
+"Altona North, VIC",Altona North,VIC,12962,small
+"Southern River, WA",Southern River,WA,12852,small
+"Toorak, VIC",Toorak,VIC,12817,small
+"Port Augusta, SA",Port Augusta,SA,12788,small
+"Fitzroy North, VIC",Fitzroy North,VIC,12781,small
+"Nollamara, WA",Nollamara,WA,12779,small
+"Springvale South, VIC",Springvale South,VIC,12766,small
+"Chester Hill, NSW",Chester Hill,NSW,12765,small
+"Dalby, QLD",Dalby,QLD,12758,small
+"Ashgrove, QLD",Ashgrove,QLD,12726,small
+"Yokine, WA",Yokine,WA,12706,small
+"Paddington, NSW",Paddington,NSW,12686,small
+"Penshurst, NSW",Penshurst,NSW,12673,small
+"Wynnum, QLD",Wynnum,QLD,12650,small
+"Donvale, VIC",Donvale,VIC,12644,small
+"Zetland, NSW",Zetland,NSW,12622,small
+"Raymond Terrace, NSW",Raymond Terrace,NSW,12620,small
+"Belmore, NSW",Belmore,NSW,12596,small
+"South Perth, WA",South Perth,WA,12596,small
+"Woodridge, QLD",Woodridge,QLD,12579,small
+"Maribyrnong, VIC",Maribyrnong,VIC,12573,small
+"St Kilda East, VIC",St Kilda East,VIC,12571,small
+"Broadmeadows, VIC",Broadmeadows,VIC,12524,small
+"Hallett Cove, SA",Hallett Cove,SA,12512,small
+"Diamond Creek, VIC",Diamond Creek,VIC,12503,small
+"Green Valley, NSW",Green Valley,NSW,12482,small
+"Minto, NSW",Minto,NSW,12461,small
+"Maddington, WA",Maddington,WA,12419,small
+"Nunawading, VIC",Nunawading,VIC,12413,small
+"Kingsgrove, NSW",Kingsgrove,NSW,12390,small
+"Leopold, VIC",Leopold,VIC,12389,small
+"Avondale Heights, VIC",Avondale Heights,VIC,12388,small
+"Panania, NSW",Panania,NSW,12382,small
+"Lane Cove, NSW",Lane Cove,NSW,12363,small
+"Wallsend, NSW",Wallsend,NSW,12344,small
+"Box Hill North, VIC",Box Hill North,VIC,12337,small
+"Figtree, NSW",Figtree,NSW,12335,small
+"Lavington, NSW",Lavington,NSW,12334,small
+"Caulfield South, VIC",Caulfield South,VIC,12328,small
+"Newman, WA",Newman,WA,12316,small
+"Parkdale, VIC",Parkdale,VIC,12308,small
+"New Farm, QLD",New Farm,QLD,12256,small
+"Prahran, VIC",Prahran,VIC,12203,small
+"Ivanhoe, VIC",Ivanhoe,VIC,12175,small
+"Potts Point, NSW",Potts Point,NSW,12168,small
+"Wanneroo, WA",Wanneroo,WA,12113,small
+"Darlinghurst, NSW",Darlinghurst,NSW,12073,small
+"Moranbah, QLD",Moranbah,QLD,12068,small
+"Crestmead, QLD",Crestmead,QLD,12067,small
+"Wembley, WA",Wembley,WA,12061,small
+"Elanora, QLD",Elanora,QLD,12059,small
+"Riverwood, NSW",Riverwood,NSW,12059,small
+"Inverell, NSW",Inverell,NSW,12057,small
+"Wellington Point, QLD",Wellington Point,QLD,12052,small
+"Sunshine North, VIC",Sunshine North,VIC,12047,small
+"Gracemere, QLD",Gracemere,QLD,12023,small
+"Caringbah South, NSW",Caringbah South,NSW,12020,small
+"Wynnum West, QLD",Wynnum West,QLD,12018,small
+"Highett, VIC",Highett,VIC,12016,small
+"Waikiki, WA",Waikiki,WA,12008,small
+"Aspley, QLD",Aspley,QLD,12000,small
+"Mermaid Waters, QLD",Mermaid Waters,QLD,11998,small
+"High Wycombe, WA",High Wycombe,WA,11990,small
+"Indooroopilly, QLD",Indooroopilly,QLD,11987,small
+"Woonona, NSW",Woonona,NSW,11980,small
+"Carrara, QLD",Carrara,QLD,11970,small
+"Vermont South, VIC",Vermont South,VIC,11954,small
+"Bateau Bay, NSW",Bateau Bay,NSW,11905,small
+"Ashmore, QLD",Ashmore,QLD,11902,small
+"Smithfield, NSW",Smithfield,NSW,11899,small
+"Drouin, VIC",Drouin,VIC,11887,small
+"Caringbah, NSW",Caringbah,NSW,11830,small
+"Nundah, QLD",Nundah,QLD,11823,small
+"Kingswood Park, NSW",Kingswood Park,NSW,11813,small
+"Oxenford, QLD",Oxenford,QLD,11797,small
+"Rutherford, NSW",Rutherford,NSW,11788,small
+"Pymble, NSW",Pymble,NSW,11775,small
+"Somerville, VIC",Somerville,VIC,11767,small
+"Bondi Beach, NSW",Bondi Beach,NSW,11733,small
+"West Footscray, VIC",West Footscray,VIC,11729,small
+"Sandy Bay, TAS",Sandy Bay,TAS,11727,small
+"Charlestown, NSW",Charlestown,NSW,11725,small
+"Manly West, QLD",Manly West,QLD,11719,small
+"Drummoyne, NSW",Drummoyne,NSW,11718,small
+"Kilsyth, VIC",Kilsyth,VIC,11699,small
+"South Penrith, NSW",South Penrith,NSW,11691,small
+"Turramurra, NSW",Turramurra,NSW,11690,small
+"East Perth, WA",East Perth,WA,11681,small
+"Gladesville, NSW",Gladesville,NSW,11673,small
+"Mount Gravatt East, QLD",Mount Gravatt East,QLD,11663,small
+"The Ponds, NSW",The Ponds,NSW,11642,small
+"Bayswater, VIC",Bayswater,VIC,11599,small
+"Mount Annan, NSW",Mount Annan,NSW,11584,small
+"Toongabbie West, NSW",Toongabbie West,NSW,11578,small
+"Winston Hills, NSW",Winston Hills,NSW,11572,small
+"East Maitland, NSW",East Maitland,NSW,11562,small
+"Secret Harbour, WA",Secret Harbour,WA,11551,small
+"South Melbourne, VIC",South Melbourne,VIC,11548,small
+"Roselands, NSW",Roselands,NSW,11528,small
+"Glebe, NSW",Glebe,NSW,11525,small
+"Condell Park, NSW",Condell Park,NSW,11523,small
+"Shailer Park, QLD",Shailer Park,QLD,11517,small
+"Swan Hill, VIC",Swan Hill,VIC,11508,small
+"Altona, VIC",Altona,VIC,11490,small
+"Nambour, QLD",Nambour,QLD,11482,small
+"Mudgee, NSW",Mudgee,NSW,11457,small
+"Fairfield West, NSW",Fairfield West,NSW,11456,small
+"Rhodes, NSW",Rhodes,NSW,11453,small
+"Happy Valley, SA",Happy Valley,SA,11420,small
+"Bowen, QLD",Bowen,QLD,11417,small
+"Melton South, VIC",Melton South,VIC,11362,small
+"Hallam, VIC",Hallam,VIC,11355,small
+"Lane Cove North, NSW",Lane Cove North,NSW,11345,small
+"Camperdown, NSW",Camperdown,NSW,11336,small
+"Mount Lawley, WA",Mount Lawley,WA,11328,small
+"Wentworthville, NSW",Wentworthville,NSW,11328,small
+"Hamilton Hill, WA",Hamilton Hill,WA,11327,small
+"Woodcroft, SA",Woodcroft,SA,11326,small
+"Terrigal, NSW",Terrigal,NSW,11309,small
+"Hinchinbrook, NSW",Hinchinbrook,NSW,11220,small
+"Bulleen, VIC",Bulleen,VIC,11219,small
+"Warner, QLD",Warner,QLD,11209,small
+"Hillarys, WA",Hillarys,WA,11200,small
+"Clyde, VIC",Clyde,VIC,11177,small
+"Annerley, QLD",Annerley,QLD,11158,small
+"Tewantin, QLD",Tewantin,QLD,11157,small
+"Hope Island, QLD",Hope Island,QLD,11154,small
+"Mountain Creek, QLD",Mountain Creek,QLD,11080,small
+"Kempsey, NSW",Kempsey,NSW,11073,small
+"Cremorne, NSW",Cremorne,NSW,11069,small
+"South Hedland, WA",South Hedland,WA,11046,small
+"Northmead, NSW",Northmead,NSW,11042,small
+"Tarragindi, QLD",Tarragindi,QLD,11035,small
+"Vermont, VIC",Vermont,VIC,10993,small
+"Burleigh Heads, QLD",Burleigh Heads,QLD,10978,small
+"Ngunnawal, ACT",Ngunnawal,ACT,10957,small
+"Nedlands, WA",Nedlands,WA,10949,small
+"Craigmore, SA",Craigmore,SA,10943,small
+"Regents Park, QLD",Regents Park,QLD,10943,small
+"Blackburn South, VIC",Blackburn South,VIC,10939,small
+"Canley Heights, NSW",Canley Heights,NSW,10936,small
+"Camp Hill, QLD",Camp Hill,QLD,10932,small
+"Sandringham, VIC",Sandringham,VIC,10926,small
+"Rivervale, WA",Rivervale,WA,10897,small
+"Elsternwick, VIC",Elsternwick,VIC,10887,small
+"Leeming, WA",Leeming,WA,10883,small
+"Mona Vale, NSW",Mona Vale,NSW,10877,small
+"Casino, NSW",Casino,NSW,10863,small
+"Bassendean, WA",Bassendean,WA,10837,small
+"Warnbro, WA",Warnbro,WA,10828,small
+"North Ryde, NSW",North Ryde,NSW,10827,small
+"Balcatta, WA",Balcatta,WA,10813,small
+"Aberfoyle Park, SA",Aberfoyle Park,SA,10795,small
+"Brookfield, VIC",Brookfield,VIC,10782,small
+"Forest Hill, VIC",Forest Hill,VIC,10780,small
+"Toowong, QLD",Toowong,QLD,10780,small
+"Bowral, NSW",Bowral,NSW,10764,small
+"Ringwood East, VIC",Ringwood East,VIC,10764,small
+"Urangan, QLD",Urangan,QLD,10758,small
+"Brassall, QLD",Brassall,QLD,10741,small
+"Botany, NSW",Botany,NSW,10732,small
+"Kurunjang, VIC",Kurunjang,VIC,10711,small
+"Parkinson, QLD",Parkinson,QLD,10708,small
+"Burwood East, VIC",Burwood East,VIC,10675,small
+"Woy Woy, NSW",Woy Woy,NSW,10668,small
+"Sutherland, NSW",Sutherland,NSW,10657,small
+"Edmonton, QLD",Edmonton,QLD,10652,small
+"Glenorchy, TAS",Glenorchy,TAS,10647,small
+"Carlton, NSW",Carlton,NSW,10635,small
+"Bellevue Hill, NSW",Bellevue Hill,NSW,10599,small
+"Harrington Park, NSW",Harrington Park,NSW,10584,small
+"Sydenham, VIC",Sydenham,VIC,10578,small
+"Kelmscott, WA",Kelmscott,WA,10575,small
+"Dapto, NSW",Dapto,NSW,10568,small
+"Merewether, NSW",Merewether,NSW,10557,small
+"Ermington, NSW",Ermington,NSW,10550,small
+"Croydon, NSW",Croydon,NSW,10546,small
+"Arncliffe, NSW",Arncliffe,NSW,10523,small
+"Kingston, QLD",Kingston,QLD,10518,small
+"Colac, VIC",Colac,VIC,10500,small
+"Dingley Village, VIC",Dingley Village,VIC,10495,small
+"Marangaroo, WA",Marangaroo,WA,10483,small
+"Murrumba Downs, QLD",Murrumba Downs,QLD,10481,small
+"Wishart, QLD",Wishart,QLD,10474,small
+"Killara, NSW",Killara,NSW,10451,small
+"Peakhurst, NSW",Peakhurst,NSW,10450,small
+"Goodna, QLD",Goodna,QLD,10432,small
+"Fitzroy, VIC",Fitzroy,VIC,10431,small
+"Sylvania, NSW",Sylvania,NSW,10422,small
+"Kellyville Ridge, NSW",Kellyville Ridge,NSW,10395,small
+"Slacks Creek, QLD",Slacks Creek,QLD,10352,small
+"Hamilton, VIC",Hamilton,VIC,10346,small
+"Aldinga Beach, SA",Aldinga Beach,SA,10343,small
+"Clayfield, QLD",Clayfield,QLD,10323,small
+"Mortdale, NSW",Mortdale,NSW,10315,small
+"Balmain, NSW",Balmain,NSW,10305,small
+"Oatley, NSW",Oatley,NSW,10301,small
+"Kelso, QLD",Kelso,QLD,10291,small
+"Coombabah, QLD",Coombabah,QLD,10270,small
+"Kingaroy, QLD",Kingaroy,QLD,10266,small
+"Neutral Bay, NSW",Neutral Bay,NSW,10250,small
+"Sans Souci, NSW",Sans Souci,NSW,10249,small
+"Seaton, SA",Seaton,SA,10208,small
+"Menai, NSW",Menai,NSW,10199,small
+"Morningside, QLD",Morningside,QLD,10176,small
+"Sippy Downs, QLD",Sippy Downs,QLD,10167,small
+"Canley Vale, NSW",Canley Vale,NSW,10162,small
+"Young, NSW",Young,NSW,10160,small
+"Kingston, TAS",Kingston,TAS,10154,small
+"Moorooka, QLD",Moorooka,QLD,10141,small
+"Chermside, QLD",Chermside,QLD,10136,small
+"Bray Park, QLD",Bray Park,QLD,10099,small
+"Wiley Park, NSW",Wiley Park,NSW,10098,small
+"Beverly Hills, NSW",Beverly Hills,NSW,10090,small
+"Kangaroo Flat, VIC",Kangaroo Flat,VIC,10088,small
+"Arundel, QLD",Arundel,QLD,10085,small
+"Seville Grove, WA",Seville Grove,WA,10083,small
+"Golden Grove, SA",Golden Grove,SA,10017,small
+"New Lambton, NSW",New Lambton,NSW,10016,small
+"Cowra, NSW",Cowra,NSW,9996,small
+"Norman Gardens, QLD",Norman Gardens,QLD,9980,small
+"West Hoxton, NSW",West Hoxton,NSW,9978,small
+"Little Mountain, QLD",Little Mountain,QLD,9967,small
+"Aveley, WA",Aveley,WA,9952,small
+"Pascoe Vale South, VIC",Pascoe Vale South,VIC,9934,small
+"Heathmont, VIC",Heathmont,VIC,9933,small
+"Malvern, VIC",Malvern,VIC,9929,small
+"Wyoming, NSW",Wyoming,NSW,9927,small
+"Mount Pritchard, NSW",Mount Pritchard,NSW,9926,small
+"Rose Bay, NSW",Rose Bay,NSW,9915,small
+"Roseville, NSW",Roseville,NSW,9908,small
+"Success, WA",Success,WA,9905,small
+"Macleod, VIC",Macleod,VIC,9892,small
+"Bondi, NSW",Bondi,NSW,9891,small
+"Sebastopol, VIC",Sebastopol,VIC,9890,small
+"Keilor Downs, VIC",Keilor Downs,VIC,9880,small
+"Spearwood, WA",Spearwood,WA,9872,small
+"Chapel Hill, QLD",Chapel Hill,QLD,9866,small
+"East Victoria Park, WA",East Victoria Park,WA,9854,small
+"Oakleigh South, VIC",Oakleigh South,VIC,9851,small
+"Parkes, NSW",Parkes,NSW,9832,small
+"Newtown, VIC",Newtown,VIC,9827,small
+"Noosaville, QLD",Noosaville,QLD,9811,small
+"Moree, NSW",Moree,NSW,9779,small
+"Matraville, NSW",Matraville,NSW,9768,small
+"Leumeah, NSW",Leumeah,NSW,9767,small
+"Murrumbeena, VIC",Murrumbeena,VIC,9767,small
+"Gunnedah, NSW",Gunnedah,NSW,9761,small
+"Edensor Park, NSW",Edensor Park,NSW,9739,small
+"Salisbury North, SA",Salisbury North,SA,9724,small
+"Kensington, VIC",Kensington,VIC,9719,small
+"Fortitude Valley, QLD",Fortitude Valley,QLD,9708,small
+"Subiaco, WA",Subiaco,WA,9690,small
+"Kippa-Ring, QLD",Kippa-Ring,QLD,9680,small
+"Redlynch, QLD",Redlynch,QLD,9666,small
+"Cairnlea, VIC",Cairnlea,VIC,9653,small
+"Bondi Junction, NSW",Bondi Junction,NSW,9649,small
+"Stirling, WA",Stirling,WA,9625,small
+"Flagstaff Hill, SA",Flagstaff Hill,SA,9624,small
+"Moorebank, NSW",Moorebank,NSW,9621,small
+"Greenfields, WA",Greenfields,WA,9620,small
+"Lindfield, NSW",Lindfield,NSW,9616,small
+"Doveton, VIC",Doveton,VIC,9603,small
+"Raceview, QLD",Raceview,QLD,9601,small
+"Nowra, NSW",Nowra,NSW,9598,small
+"Haymarket, NSW",Haymarket,NSW,9587,small
+"Chirnside Park, VIC",Chirnside Park,VIC,9579,small
+"Ringwood North, VIC",Ringwood North,VIC,9565,small
+"Sunshine, VIC",Sunshine,VIC,9558,small
+"Chadstone, VIC",Chadstone,VIC,9552,small
+"Glenfield, NSW",Glenfield,NSW,9538,small
+"Mooloolaba, QLD",Mooloolaba,QLD,9502,small
+"Newtown, QLD",Newtown,QLD,9493,small
+"Wavell Heights, QLD",Wavell Heights,QLD,9479,small
+"Mount Evelyn, VIC",Mount Evelyn,VIC,9467,small
+"Brisbane central business district, QLD",Brisbane central business district,QLD,9460,small
+"Hastings, VIC",Hastings,VIC,9449,small
+"Rye, VIC",Rye,VIC,9438,small
+"Carseldine, QLD",Carseldine,QLD,9417,small
+"Pimpama, QLD",Pimpama,QLD,9396,small
+"Artarmon, NSW",Artarmon,NSW,9392,small
+"Maidstone, VIC",Maidstone,VIC,9389,small
+"Moe, VIC",Moe,VIC,9375,small
+"Portland, VIC",Portland,VIC,9375,small
+"Armadale, VIC",Armadale,VIC,9368,small
+"Brighton, QLD",Brighton,QLD,9361,small
+"Hunters Hill, NSW",Hunters Hill,NSW,9357,small
+"Strathpine, QLD",Strathpine,QLD,9352,small
+"Coolum Beach, QLD",Coolum Beach,QLD,9346,small
+"Braybrook, VIC",Braybrook,VIC,9338,small
+"Greenwood, WA",Greenwood,WA,9338,small
+"Benalla, VIC",Benalla,VIC,9316,small
+"Joondalup, WA",Joondalup,WA,9302,small
+"Medowie, NSW",Medowie,NSW,9301,small
+"Beecroft, NSW",Beecroft,NSW,9290,small
+"Kings Langley, NSW",Kings Langley,NSW,9286,small
+"Lurnea, NSW",Lurnea,NSW,9282,small
+"West End, QLD",West End,QLD,9269,small
+"Annandale, NSW",Annandale,NSW,9259,small
+"Montmorency, VIC",Montmorency,VIC,9250,small
+"Tapping, WA",Tapping,WA,9243,small
+"Jerrabomberra, NSW",Jerrabomberra,NSW,9240,small
+"Bardon, QLD",Bardon,QLD,9231,small
+"Bass Hill, NSW",Bass Hill,NSW,9229,small
+"Five Dock, NSW",Five Dock,NSW,9218,small
+"Mayfield, NSW",Mayfield,NSW,9218,small
+"Plumpton, NSW",Plumpton,NSW,9208,small
+"Vaucluse, NSW",Vaucluse,NSW,9205,small
+"Greenslopes, QLD",Greenslopes,QLD,9197,small
+"Boondall, QLD",Boondall,QLD,9181,small
+"Banksia Grove, WA",Banksia Grove,WA,9180,small
+"Collingwood, VIC",Collingwood,VIC,9179,small
+"Upper Mount Gravatt, QLD",Upper Mount Gravatt,QLD,9144,small
+"Springwood, QLD",Springwood,QLD,9141,small
+"Kirrawee, NSW",Kirrawee,NSW,9139,small
+"Kedron, QLD",Kedron,QLD,9117,small
+"Woodvale, WA",Woodvale,WA,9116,small
+"Andergrove, QLD",Andergrove,QLD,9097,small
+"Stanhope Gardens, NSW",Stanhope Gardens,NSW,9084,small
+"Macquarie Park, NSW",Macquarie Park,NSW,9054,small
+"Newport, NSW",Newport,NSW,9048,small
+"Karrinyup, WA",Karrinyup,WA,9037,small
+"Currumbin Waters, QLD",Currumbin Waters,QLD,9023,small
+"Tweed Heads, NSW",Tweed Heads,NSW,9017,small
+"Benowa, QLD",Benowa,QLD,9015,small
+"Alfredton, VIC",Alfredton,VIC,9013,small
+"Georges Hall, NSW",Georges Hall,NSW,9007,small
+"Athelstone, SA",Athelstone,SA,8992,small
+"Chipping Norton, NSW",Chipping Norton,NSW,8981,small
+"Berala, NSW",Berala,NSW,8974,small
+"Runaway Bay, QLD",Runaway Bay,QLD,8970,small
+"Beaumont Hills, NSW",Beaumont Hills,NSW,8944,small
+"Atwell, WA",Atwell,WA,8926,small
+"North Bondi, NSW",North Bondi,NSW,8926,small
+"Ballina, NSW",Ballina,NSW,8911,small
+"Beechboro, WA",Beechboro,WA,8896,small
+"Harrisdale, WA",Harrisdale,WA,8893,small
+"Piara Waters, WA",Piara Waters,WA,8892,small
+"Biggera Waters, QLD",Biggera Waters,QLD,8887,small
+"Wattle Grove, NSW",Wattle Grove,NSW,8885,small
+"Zillmere, QLD",Zillmere,QLD,8860,small
+"Wellard, WA",Wellard,WA,8849,small
+"Ayr, QLD",Ayr,QLD,8818,small
+"Kelso, NSW",Kelso,NSW,8798,small
+"Melton West, VIC",Melton West,VIC,8784,small
+"Salisbury East, SA",Salisbury East,SA,8772,small
+"Kenmore, QLD",Kenmore,QLD,8764,small
+"Greenwith, SA",Greenwith,SA,8763,small
+"Everton Park, QLD",Everton Park,QLD,8751,small
+"Broadbeach, QLD",Broadbeach,QLD,8738,small
+"Bradbury, NSW",Bradbury,NSW,8730,small
+"Gisborne, VIC",Gisborne,VIC,8725,small
+"Belrose, NSW",Belrose,NSW,8714,small
+"Dalyellup, WA",Dalyellup,WA,8707,small
+"Bonnyrigg, NSW",Bonnyrigg,NSW,8697,small
+"Golden Square, VIC",Golden Square,VIC,8694,small
+"Magill, SA",Magill,SA,8690,small
+"Ingle Farm, SA",Ingle Farm,SA,8679,small
+"Girrawheen, WA",Girrawheen,WA,8672,small
+"South Brisbane, QLD",South Brisbane,QLD,8658,small
+"Parkwood, QLD",Parkwood,QLD,8656,small
+"Bayswater North, VIC",Bayswater North,VIC,8654,small
+"Frenchville, QLD",Frenchville,QLD,8640,small
+"Leeton, NSW",Leeton,NSW,8634,small
+"Sunnybank, QLD",Sunnybank,QLD,8622,small
+"Fremantle, WA",Fremantle,WA,8616,small
+"Rosanna, VIC",Rosanna,VIC,8616,small
+"Scarborough, QLD",Scarborough,QLD,8605,small
+"Mount Louisa, QLD",Mount Louisa,QLD,8604,small
+"Mansfield, QLD",Mansfield,QLD,8588,small
+"Mareeba, QLD",Mareeba,QLD,8585,small
+"Freshwater, NSW",Freshwater,NSW,8584,small
+"Yanchep, WA",Yanchep,WA,8571,small
+"Mosman Park, WA",Mosman Park,WA,8566,small
+"Ferny Hills, QLD",Ferny Hills,QLD,8563,small
+"Rozelle, NSW",Rozelle,NSW,8542,small
+"Kardinya, WA",Kardinya,WA,8538,small
+"Cable Beach, WA",Cable Beach,WA,8529,small
+"Huntingdale, WA",Huntingdale,WA,8525,small
+"Douglas, QLD",Douglas,QLD,8522,small
+"Homebush West, NSW",Homebush West,NSW,8521,small
+"Brighton-Le-Sands, NSW",Brighton-Le-Sands,NSW,8515,small
+"North Perth, WA",North Perth,WA,8504,small
+"Kearneys Spring, QLD",Kearneys Spring,QLD,8502,small
+"Ararat, VIC",Ararat,VIC,8500,small
+"Petrie, QLD",Petrie,QLD,8494,small
+"Victoria Park, WA",Victoria Park,WA,8493,small
+"Lynbrook, VIC",Lynbrook,VIC,8482,small
+"Forbes, NSW",Forbes,NSW,8481,small
+"Oakleigh, VIC",Oakleigh,VIC,8442,small
+"Quinns Rocks, WA",Quinns Rocks,WA,8442,small
+"Moss Vale, NSW",Moss Vale,NSW,8430,small
+"Harristown, QLD",Harristown,QLD,8417,small
+"Annandale, QLD",Annandale,QLD,8402,small
+"Kangaroo Point, QLD",Kangaroo Point,QLD,8398,small
+"Emu Plains, NSW",Emu Plains,NSW,8395,small
+"Thornleigh, NSW",Thornleigh,NSW,8395,small
+"Thurgoona, NSW",Thurgoona,NSW,8394,small
+"Mitchelton, QLD",Mitchelton,QLD,8387,small
+"Springwood, NSW",Springwood,NSW,8358,small
+"Chelsea, VIC",Chelsea,VIC,8347,small
+"Oxley, QLD",Oxley,QLD,8344,small
+"Algester, QLD",Algester,QLD,8330,small
+"Wollstonecraft, NSW",Wollstonecraft,NSW,8329,small
+"Ormond, VIC",Ormond,VIC,8328,small
+"Wakerley, QLD",Wakerley,QLD,8325,small
+"Bentley, WA",Bentley,WA,8323,small
+"Howrah, TAS",Howrah,TAS,8317,small
+"Paddington, QLD",Paddington,QLD,8315,small
+"Mooroopna, VIC",Mooroopna,VIC,8312,small
+"Box Hill South, VIC",Box Hill South,VIC,8300,small
+"Delahey, VIC",Delahey,VIC,8287,small
+"Colyton, NSW",Colyton,NSW,8285,small
+"Darley, VIC",Darley,VIC,8281,small
+"Bridgeman Downs, QLD",Bridgeman Downs,QLD,8277,small
+"Mango Hill, QLD",Mango Hill,QLD,8271,small
+"Katoomba, NSW",Katoomba,NSW,8268,small
+"Gladstone Park, VIC",Gladstone Park,VIC,8260,small
+"Coolangatta, QLD",Coolangatta,QLD,8245,small
+"Strathmore, VIC",Strathmore,VIC,8227,small
+"Hope Valley, SA",Hope Valley,SA,8223,small
+"Norlane, VIC",Norlane,VIC,8216,small
+"Gorokan, NSW",Gorokan,NSW,8211,small
+"Tweed Heads South, NSW",Tweed Heads South,NSW,8210,small
+"Clontarf, QLD",Clontarf,QLD,8205,small
+"Derrimut, VIC",Derrimut,VIC,8200,small
+"Berkeley Vale, NSW",Berkeley Vale,NSW,8198,small
+"Forestville, NSW",Forestville,NSW,8185,small
+"Karabar, NSW",Karabar,NSW,8184,small
+"Beenleigh, QLD",Beenleigh,QLD,8171,small
+"Bargara, QLD",Bargara,QLD,8170,small
+"Eaton, WA",Eaton,WA,8166,small
+"Doubleview, WA",Doubleview,WA,8160,small
+"Taringa, QLD",Taringa,QLD,8145,small
+"Lesmurdie, WA",Lesmurdie,WA,8142,small
+"Rangeville, QLD",Rangeville,QLD,8140,small
+"Salisbury, SA",Salisbury,SA,8136,small
+"Campbelltown, SA",Campbelltown,SA,8130,small
+"Kings Park, VIC",Kings Park,VIC,8126,small
+"Clyde North, VIC",Clyde North,VIC,8110,small
+"Mount Sheridan, QLD",Mount Sheridan,QLD,8110,small
+"Horsley, NSW",Horsley,NSW,8089,small
+"Skye, VIC",Skye,VIC,8088,small
+"Abbotsford, VIC",Abbotsford,VIC,8087,small
+"Mirrabooka, WA",Mirrabooka,WA,8085,small
+"Alexandria, NSW",Alexandria,NSW,8075,small
+"West Busselton, WA",West Busselton,WA,8072,small
+"South Bunbury, WA",South Bunbury,WA,8071,small
+"Bella Vista, NSW",Bella Vista,NSW,8056,small
+"North Sydney, NSW",North Sydney,NSW,8055,small
+"Tingalpa, QLD",Tingalpa,QLD,8051,small
+"Narrabeen, NSW",Narrabeen,NSW,8049,small
+"Charters Towers, QLD",Charters Towers,QLD,8040,small
+"Petersham, NSW",Petersham,NSW,8040,small
+"Kuraby, QLD",Kuraby,QLD,8037,small
+"Claremont, WA",Claremont,WA,8033,small
+"Mordialloc, VIC",Mordialloc,VIC,8027,small
+"Innaloo, WA",Innaloo,WA,7999,small
+"Melton, VIC",Melton,VIC,7999,small
+"Holland Park, QLD",Holland Park,QLD,7983,small
+"Aintree, VIC",Aintree,VIC,7982,small
+"Andrews Farm, SA",Andrews Farm,SA,7957,small
+"Ashburton, VIC",Ashburton,VIC,7952,small
+"Padbury, WA",Padbury,WA,7937,small
+"Canterbury, VIC",Canterbury,VIC,7926,small
+"Cloverdale, WA",Cloverdale,WA,7926,small
+"Highfields, QLD",Highfields,QLD,7922,small
+"North Rocks, NSW",North Rocks,NSW,7899,small
+"Kosciuszko National Park, NSW",Kosciuszko National Park,NSW,7891,small
+"Bentley Park, QLD",Bentley Park,QLD,7890,small
+"Thornton, NSW",Thornton,NSW,7879,small
+"Kingscliff, NSW",Kingscliff,NSW,7878,small
+"Rouse Hill, NSW",Rouse Hill,NSW,7877,small
+"Meadow Springs, WA",Meadow Springs,WA,7873,small
+"Narrabri, NSW",Narrabri,NSW,7866,small
+"Kilmore, VIC",Kilmore,VIC,7865,small
+"Erskineville, NSW",Erskineville,NSW,7856,small
+"Noranda, WA",Noranda,WA,7853,small
+"Alexander Heights, WA",Alexander Heights,WA,7841,small
+"Narara, NSW",Narara,NSW,7841,small
+"Broadbeach Waters, QLD",Broadbeach Waters,QLD,7833,small
+"Maryborough, VIC",Maryborough,VIC,7830,small
+"Cameron Park, NSW",Cameron Park,NSW,7819,small
+"Eatons Hill, QLD",Eatons Hill,QLD,7805,small
+"Chippendale, NSW",Chippendale,NSW,7803,small
+"North Adelaide, SA",North Adelaide,SA,7794,small
+"Deniliquin, NSW",Deniliquin,NSW,7793,small
+"Patterson Lakes, VIC",Patterson Lakes,VIC,7793,small
+"Mandurah city centre, WA",Mandurah city centre,WA,7784,small
+"Boronia Heights, QLD",Boronia Heights,QLD,7781,small
+"Balgowlah, NSW",Balgowlah,NSW,7768,small
+"Kelvin Grove, QLD",Kelvin Grove,QLD,7766,small
+"Rosemeadow, NSW",Rosemeadow,NSW,7756,small
+"Flemington, VIC",Flemington,VIC,7737,small
+"Swan View, WA",Swan View,WA,7735,small
+"Collaroy, NSW",Collaroy,NSW,7730,small
+"Irymple, VIC",Irymple,VIC,7700,small
+"Floreat, WA",Floreat,WA,7695,small
+"Wagga Wagga, NSW",Wagga Wagga,NSW,7690,small
+"Ocean Reef, WA",Ocean Reef,WA,7689,small
+"Marayong, NSW",Marayong,NSW,7675,small
+"Tamborine Mountain, QLD",Tamborine Mountain,QLD,7675,small
+"Croydon North, VIC",Croydon North,VIC,7653,small
+"Bli Bli, QLD",Bli Bli,QLD,7650,small
+"Rostrevor, SA",Rostrevor,SA,7649,small
+"Knoxfield, VIC",Knoxfield,VIC,7645,small
+"Lilyfield, NSW",Lilyfield,NSW,7641,small
+"Lalor Park, NSW",Lalor Park,NSW,7637,small
+"Yarrawonga, VIC",Yarrawonga,VIC,7630,small
+"Claremont, TAS",Claremont,TAS,7629,small
+"Blackburn North, VIC",Blackburn North,VIC,7627,small
+"Bull Creek, WA",Bull Creek,WA,7624,small
+"Stanmore, NSW",Stanmore,NSW,7619,small
+"Wynn Vale, SA",Wynn Vale,SA,7610,small
+"Narre Warren North, VIC",Narre Warren North,VIC,7583,small
+"Atherton, QLD",Atherton,QLD,7576,small
+"Margaret River, WA",Margaret River,WA,7571,small
+"Gordon, NSW",Gordon,NSW,7567,small
+"Greenbank, QLD",Greenbank,QLD,7563,small
+"Hughesdale, VIC",Hughesdale,VIC,7563,small
+"Coburg North, VIC",Coburg North,VIC,7562,small
+"Berkeley, NSW",Berkeley,NSW,7559,small
+"Harrison, ACT",Harrison,ACT,7556,small
+"Cromer, NSW",Cromer,NSW,7515,small
+"Fairfield Heights, NSW",Fairfield Heights,NSW,7512,small
+"Castlemaine, VIC",Castlemaine,VIC,7506,small
+"Warners Bay, NSW",Warners Bay,NSW,7504,small
+"Maryland, NSW",Maryland,NSW,7502,small
+"Dural, NSW",Dural,NSW,7493,small
+"Gymea, NSW",Gymea,NSW,7489,small
+"Airport West, VIC",Airport West,VIC,7452,small
+"Gordon, ACT",Gordon,ACT,7452,small
+"Clarinda, VIC",Clarinda,VIC,7441,small
+"Acacia Ridge, QLD",Acacia Ridge,QLD,7429,small
+"Durack, QLD",Durack,QLD,7426,small
+"Torquay, QLD",Torquay,QLD,7426,small
+"Mermaid Beach, QLD",Mermaid Beach,QLD,7410,small
+"Ultimo, NSW",Ultimo,NSW,7410,small
+"Collie, WA",Collie,WA,7396,small
+"Noble Park North, VIC",Noble Park North,VIC,7394,small
+"Beckenham, WA",Beckenham,WA,7385,small
+"Healesville, VIC",Healesville,VIC,7382,small
+"Heidelberg, VIC",Heidelberg,VIC,7360,small
+"Mount Hawthorn, WA",Mount Hawthorn,WA,7351,small
+"Bruce, ACT",Bruce,ACT,7349,small
+"Chinchilla, QLD",Chinchilla,QLD,7347,small
+"Wanniassa, ACT",Wanniassa,ACT,7347,small
+"Margate, QLD",Margate,QLD,7342,small
+"Cairns North, QLD",Cairns North,QLD,7340,small
+"Ambarvale, NSW",Ambarvale,NSW,7333,small
+"Mindarie, WA",Mindarie,WA,7326,small
+"Yangebup, WA",Yangebup,WA,7312,small
+"Beacon Hill, NSW",Beacon Hill,NSW,7308,small
+"Bonnyrigg Heights, NSW",Bonnyrigg Heights,NSW,7300,small
+"Loganlea, QLD",Loganlea,QLD,7296,small
+"Beeliar, WA",Beeliar,WA,7293,small
+"Blaxland, NSW",Blaxland,NSW,7288,small
+"Summer Hill, NSW",Summer Hill,NSW,7287,small
+"Aspendale, VIC",Aspendale,VIC,7285,small
+"Fairy Meadow, NSW",Fairy Meadow,NSW,7283,small
+"Camira, QLD",Camira,QLD,7282,small
+"Woollahra, NSW",Woollahra,NSW,7278,small
+"Windsor, VIC",Windsor,VIC,7273,small
+"Beaconsfield, VIC",Beaconsfield,VIC,7267,small
+"Warriewood, NSW",Warriewood,NSW,7265,small
+"Clifton Springs, VIC",Clifton Springs,VIC,7264,small
+"Spring Hill, QLD",Spring Hill,QLD,7213,small
+"East Fremantle, WA",East Fremantle,WA,7209,small
+"Illawong, NSW",Illawong,NSW,7206,small
+"Canterbury, NSW",Canterbury,NSW,7200,small
+"Pennant Hills, NSW",Pennant Hills,NSW,7199,small
+"Riverstone, NSW",Riverstone,NSW,7191,small
+"Cornubia, QLD",Cornubia,QLD,7173,small
+"Kalamunda, WA",Kalamunda,WA,7163,small
+"Miami, QLD",Miami,QLD,7162,small
+"Narellan Vale, NSW",Narellan Vale,NSW,7160,small
+"Pooraka, SA",Pooraka,SA,7158,small
+"Ashwood, VIC",Ashwood,VIC,7154,small
+"Pendle Hill, NSW",Pendle Hill,NSW,7150,small
+"Sorrento, WA",Sorrento,WA,7148,small
+"Hamilton, QLD",Hamilton,QLD,7144,small
+"Cabramatta West, NSW",Cabramatta West,NSW,7138,small
+"Cottesloe, WA",Cottesloe,WA,7136,small
+"Safety Bay, WA",Safety Bay,WA,7121,small
+"McDowall, QLD",McDowall,QLD,7108,small
+"Roma, QLD",Roma,QLD,7105,small
+"Killarney Vale, NSW",Killarney Vale,NSW,7103,small
+"Rothwell, QLD",Rothwell,QLD,7100,small
+"Kyabram, VIC",Kyabram,VIC,7099,small
+"Mooroobool, QLD",Mooroobool,QLD,7098,small
+"Murwillumbah, NSW",Murwillumbah,NSW,7097,small
+"Kaleen, ACT",Kaleen,ACT,7092,small
+"Belmont, NSW",Belmont,NSW,7079,small
+"Parkville, VIC",Parkville,VIC,7074,small
+"Phillip Island, VIC",Phillip Island,VIC,7071,small
+"Dunlop, ACT",Dunlop,ACT,7049,small
+"Blakeview, SA",Blakeview,SA,7043,small
+"Noosa Heads, QLD",Noosa Heads,QLD,7041,small
+"Yeppoon, QLD",Yeppoon,QLD,7037,small
+"Collingwood Park, QLD",Collingwood Park,QLD,7022,small
+"Sanctuary Point, NSW",Sanctuary Point,NSW,7020,small
+"Bongaree, QLD",Bongaree,QLD,7010,small
+"Merrimac, QLD",Merrimac,QLD,7005,small
+"Gatton, QLD",Gatton,QLD,7003,small
+"Carramar, WA",Carramar,WA,7002,small
+"Urraween, QLD",Urraween,QLD,7000,small
+"Seaforth, NSW",Seaforth,NSW,6998,small
+"Windsor, QLD",Windsor,QLD,6983,small
+"Oakhurst, NSW",Oakhurst,NSW,6978,small
+"Mount Colah, NSW",Mount Colah,NSW,6974,small
+"Kooringal, NSW",Kooringal,NSW,6972,small
+"Darch, WA",Darch,WA,6969,small
+"Tugun, QLD",Tugun,QLD,6951,small
+"Bathurst city centre, NSW",Bathurst city centre,NSW,6949,small
+"Gordonvale, QLD",Gordonvale,QLD,6944,small
+"Wentworth Point, NSW",Wentworth Point,NSW,6937,small
+"Middle Ridge, QLD",Middle Ridge,QLD,6934,small
+"Cecil Hills, NSW",Cecil Hills,NSW,6924,small
+"Yamba, NSW",Yamba,NSW,6913,small
+"Nicholls, ACT",Nicholls,ACT,6910,small
+"Kyneton, VIC",Kyneton,VIC,6904,small
+"Blackmans Bay, TAS",Blackmans Bay,TAS,6890,small
+"Peregian Springs, QLD",Peregian Springs,QLD,6887,small
+"Eastlakes, NSW",Eastlakes,NSW,6884,small
+"Tuart Hill, WA",Tuart Hill,WA,6880,small
+"McKinnon, VIC",McKinnon,VIC,6878,small
+"Berserker, QLD",Berserker,QLD,6865,small
+"Bonbeach, VIC",Bonbeach,VIC,6855,small
+"Cammeray, NSW",Cammeray,NSW,6854,small
+"Howard Springs, NT",Howard Springs,NT,6852,small
+"Allambie Heights, NSW",Allambie Heights,NSW,6844,small
+"Cairns City, QLD",Cairns City,QLD,6839,small
+"Kiama, NSW",Kiama,NSW,6836,small
+"Albion Park Rail, NSW",Albion Park Rail,NSW,6809,small
+"Belmont, WA",Belmont,WA,6799,small
+"Homebush, NSW",Homebush,NSW,6787,small
+"Geelong West, VIC",Geelong West,VIC,6775,small
+"Currambine, WA",Currambine,WA,6771,small
+"Viewbank, VIC",Viewbank,VIC,6769,small
+"Dallas, VIC",Dallas,VIC,6762,small
+"Whyalla Norrie, SA",Whyalla Norrie,SA,6760,small
+"Kewdale, WA",Kewdale,WA,6747,small
+"Botanic Ridge, VIC",Botanic Ridge,VIC,6739,small
+"Palmyra, WA",Palmyra,WA,6737,small
+"Kinross, WA",Kinross,WA,6736,small
+"Keperra, QLD",Keperra,QLD,6735,small
+"Tullamarine, VIC",Tullamarine,VIC,6733,small
+"Mount Cotton, QLD",Mount Cotton,QLD,6729,small
+"Carina Heights, QLD",Carina Heights,QLD,6725,small
+"Gymea Bay, NSW",Gymea Bay,NSW,6725,small
+"Eltham North, VIC",Eltham North,VIC,6712,small
+"Beerwah, QLD",Beerwah,QLD,6711,small
+"Springfield, QLD",Springfield,QLD,6705,small
+"Griffin, QLD",Griffin,QLD,6703,small
+"Stafford Heights, QLD",Stafford Heights,QLD,6702,small
+"Paradise, SA",Paradise,SA,6699,small
+"Macgregor, ACT",Macgregor,ACT,6696,small
+"Pottsville, NSW",Pottsville,NSW,6692,small
+"Bonner, ACT",Bonner,ACT,6677,small
+"Applecross, WA",Applecross,WA,6676,small
+"Arana Hills, QLD",Arana Hills,QLD,6672,small
+"Cooloongup, WA",Cooloongup,WA,6670,small
+"Cambridge Park, NSW",Cambridge Park,NSW,6646,small
+"Bellbird Park, QLD",Bellbird Park,QLD,6639,small
+"South Tamworth, NSW",South Tamworth,NSW,6627,small
+"Belconnen, ACT",Belconnen,ACT,6621,small
+"Kew East, VIC",Kew East,VIC,6620,small
+"Cootamundra, NSW",Cootamundra,NSW,6618,small
+"Wolli Creek, NSW",Wolli Creek,NSW,6614,small
+"Bulimba, QLD",Bulimba,QLD,6612,small
+"Kialla, VIC",Kialla,VIC,6608,small
+"Williams Landing, VIC",Williams Landing,VIC,6607,small
+"Clifton Hill, VIC",Clifton Hill,VIC,6606,small
+"Whyalla Stuart, SA",Whyalla Stuart,SA,6605,small
+"Newborough, VIC",Newborough,VIC,6601,small
+"Montrose, VIC",Montrose,VIC,6595,small
+"Reedy Creek, QLD",Reedy Creek,QLD,6583,small
+"Goondiwindi, QLD",Goondiwindi,QLD,6577,small
+"Modbury Heights, SA",Modbury Heights,SA,6577,small
+"Rydalmere, NSW",Rydalmere,NSW,6571,small
+"Lysterfield, VIC",Lysterfield,VIC,6569,small
+"Currimundi, QLD",Currimundi,QLD,6565,small
+"Daisy Hill, QLD",Daisy Hill,QLD,6558,small
+"Flinders, NSW",Flinders,NSW,6558,small
+"Cooma, NSW",Cooma,NSW,6555,small
+"Bronte, NSW",Bronte,NSW,6553,small
+"St Helens Park, NSW",St Helens Park,NSW,6553,small
+"Jindabyne, NSW",Jindabyne,NSW,6547,small
+"Mount Pleasant, WA",Mount Pleasant,WA,6542,small
+"Merrylands West, NSW",Merrylands West,NSW,6536,small
+"Heathridge, WA",Heathridge,WA,6534,small
+"Nambucca Heads, NSW",Nambucca Heads,NSW,6529,small
+"Queens Park, WA",Queens Park,WA,6520,small
+"Northam, WA",Northam,WA,6517,small
+"Sheidow Park, SA",Sheidow Park,SA,6507,small
+"Upwey, VIC",Upwey,VIC,6501,small
+"Bomaderry, NSW",Bomaderry,NSW,6499,small
+"Narraweena, NSW",Narraweena,NSW,6498,small
+"South Mackay, QLD",South Mackay,QLD,6494,small
+"Paradise Point, QLD",Paradise Point,QLD,6488,small
+"Newnham, TAS",Newnham,TAS,6481,small
+"Haberfield, NSW",Haberfield,NSW,6480,small
+"Taigum, QLD",Taigum,QLD,6473,small
+"Para Hills, SA",Para Hills,SA,6468,small
+"Ulladulla, NSW",Ulladulla,NSW,6468,small
+"Bald Hills, QLD",Bald Hills,QLD,6458,small
+"Yass, NSW",Yass,NSW,6454,small
+"Fairfield, VIC",Fairfield,VIC,6452,small
+"Willoughby, NSW",Willoughby,NSW,6451,small
+"City Beach, WA",City Beach,WA,6443,small
+"Highland Park, QLD",Highland Park,QLD,6436,small
+"Yeppoon city centre, QLD",Yeppoon city centre,QLD,6436,small
+"Davoren Park, SA",Davoren Park,SA,6434,small
+"Highbury, SA",Highbury,SA,6432,small
+"Aspendale Gardens, VIC",Aspendale Gardens,VIC,6427,small
+"Oak Flats, NSW",Oak Flats,NSW,6427,small
+"Roleystone, WA",Roleystone,WA,6425,small
+"Corrimal, NSW",Corrimal,NSW,6424,small
+"Stafford, QLD",Stafford,QLD,6423,small
+"Woodcroft, NSW",Woodcroft,NSW,6423,small
+"Bicton, WA",Bicton,WA,6422,small
+"Green Point, NSW",Green Point,NSW,6405,small
+"Glenhaven, NSW",Glenhaven,NSW,6402,small
+"Long Jetty, NSW",Long Jetty,NSW,6399,small
+"Burpengary East, QLD",Burpengary East,QLD,6398,small
+"Erskine Park, NSW",Erskine Park,NSW,6393,small
+"Chermside West, QLD",Chermside West,QLD,6384,small
+"Concord West, NSW",Concord West,NSW,6378,small
+"Wamberal, NSW",Wamberal,NSW,6378,small
+"Warilla, NSW",Warilla,NSW,6377,small
+"Bundamba, QLD",Bundamba,QLD,6367,small
+"Beaudesert, QLD",Beaudesert,QLD,6364,small
+"Yeronga, QLD",Yeronga,QLD,6364,small
+"Strathalbyn, SA",Strathalbyn,SA,6348,small
+"Oakleigh East, VIC",Oakleigh East,VIC,6344,small
+"St Leonards, NSW",St Leonards,NSW,6343,small
+"Carine, WA",Carine,WA,6341,small
+"Waterford West, QLD",Waterford West,QLD,6341,small
+"West Mackay, QLD",West Mackay,QLD,6339,small
+"South Wentworthville, NSW",South Wentworthville,NSW,6336,small
+"Byron Bay, NSW",Byron Bay,NSW,6330,small
+"Franklin, ACT",Franklin,ACT,6324,small
+"Molendinar, QLD",Molendinar,QLD,6324,small
+"Sinnamon Park, QLD",Sinnamon Park,QLD,6323,small
+"Bligh Park, NSW",Bligh Park,NSW,6322,small
+"Woolloongabba, QLD",Woolloongabba,QLD,6321,small
+"Lennox Head, NSW",Lennox Head,NSW,6315,small
+"Blue Haven, NSW",Blue Haven,NSW,6313,small
+"Kariong, NSW",Kariong,NSW,6305,small
+"Riverside, TAS",Riverside,TAS,6303,small
+"Carlisle, WA",Carlisle,WA,6296,small
+"Queanbeyan, NSW",Queanbeyan,NSW,6296,small
+"Belfield, NSW",Belfield,NSW,6295,small
+"Wilson, WA",Wilson,WA,6288,small
+"Underwood, QLD",Underwood,QLD,6285,small
+"Tuncurry, NSW",Tuncurry,NSW,6277,small
+"Holland Park West, QLD",Holland Park West,QLD,6266,small
+"Wauchope, NSW",Wauchope,NSW,6252,small
+"Tweed Heads West, NSW",Tweed Heads West,NSW,6251,small
+"Hamlyn Terrace, NSW",Hamlyn Terrace,NSW,6248,small
+"Burton, SA",Burton,SA,6242,small
+"Braddon, ACT",Braddon,ACT,6238,small
+"Glenvale, QLD",Glenvale,QLD,6238,small
+"Seymour, VIC",Seymour,VIC,6235,small
+"Loganholme, QLD",Loganholme,QLD,6222,small
+"Helensburgh, NSW",Helensburgh,NSW,6221,small
+"Nuriootpa, SA",Nuriootpa,SA,6213,small
+"Pelican Waters, QLD",Pelican Waters,QLD,6213,small
+"Toormina, NSW",Toormina,NSW,6210,small
+"Hornsby Heights, NSW",Hornsby Heights,NSW,6204,small
+"Salisbury, QLD",Salisbury,QLD,6203,small
+"Attadale, WA",Attadale,WA,6196,small
+"Auchenflower, QLD",Auchenflower,QLD,6196,small
+"East Melbourne, VIC",East Melbourne,VIC,6196,small
+"Delacombe, VIC",Delacombe,VIC,6191,small
+"Hillvue, NSW",Hillvue,NSW,6191,small
+"Caloundra West, QLD",Caloundra West,QLD,6190,small
+"Ulverstone, TAS",Ulverstone,TAS,6189,small
+"Aubin Grove, WA",Aubin Grove,WA,6183,small
+"Northbridge, NSW",Northbridge,NSW,6183,small
+"Findon, SA",Findon,SA,6178,small
+"Carlton North, VIC",Carlton North,VIC,6177,small
+"Belmont North, NSW",Belmont North,NSW,6168,small
+"Tumut, NSW",Tumut,NSW,6167,small
+"Glenelg North, SA",Glenelg North,SA,6166,small
+"Narrabundah, ACT",Narrabundah,ACT,6166,small
+"Moama, NSW",Moama,NSW,6164,small
+"South Grafton, NSW",South Grafton,NSW,6164,small
+"Wembley Downs, WA",Wembley Downs,WA,6158,small
+"Northgate, SA",Northgate,SA,6154,small
+"Ropes Crossing, NSW",Ropes Crossing,NSW,6151,small
+"Cobram, VIC",Cobram,VIC,6148,small
+"Hamlyn Heights, VIC",Hamlyn Heights,VIC,6146,small
+"Edgeworth, NSW",Edgeworth,NSW,6142,small
+"Blakehurst, NSW",Blakehurst,NSW,6141,small
+"Nambucca, NSW",Nambucca,NSW,6137,small
+"Oak Park, VIC",Oak Park,VIC,6137,small
+"Alkimos, WA",Alkimos,WA,6134,small
+"St Johns Park, NSW",St Johns Park,NSW,6119,small
+"Norman Park, QLD",Norman Park,QLD,6118,small
+"Whittlesea, VIC",Whittlesea,VIC,6117,small
+"Biloela, QLD",Biloela,QLD,6108,small
+"Cannonvale, QLD",Cannonvale,QLD,6107,small
+"Midland, WA",Midland,WA,6105,small
+"Wetherill Park, NSW",Wetherill Park,NSW,6104,small
+"Nelson Bay, NSW",Nelson Bay,NSW,6096,small
+"Bertram, WA",Bertram,WA,6094,small
+"Gungahlin, ACT",Gungahlin,ACT,6094,small
+"Glen Innes, NSW",Glen Innes,NSW,6093,small
+"Golden Beach, QLD",Golden Beach,QLD,6093,small
+"Blackwater, QLD",Blackwater,QLD,6089,small
+"Manoora, QLD",Manoora,QLD,6089,small
+"Highgate Hill, QLD",Highgate Hill,QLD,6083,small
+"Jannali, NSW",Jannali,NSW,6078,small
+"Picnic Point, NSW",Picnic Point,NSW,6068,small
+"Villawood, NSW",Villawood,NSW,6067,small
+"Scoresby, VIC",Scoresby,VIC,6066,small
+"Westminster, WA",Westminster,WA,6058,small
+"Manly Vale, NSW",Manly Vale,NSW,6057,small
+"Trinity Beach, QLD",Trinity Beach,QLD,6057,small
+"Winmalee, NSW",Winmalee,NSW,6057,small
+"Fulham Gardens, SA",Fulham Gardens,SA,6056,small
+"Kurri Kurri, NSW",Kurri Kurri,NSW,6048,small
+"Albert Park, VIC",Albert Park,VIC,6028,small
+"Bulli, NSW",Bulli,NSW,6025,small
+"Klemzig, SA",Klemzig,SA,6018,small
+"Heidelberg Heights, VIC",Heidelberg Heights,VIC,6010,small
+"Valley View, SA",Valley View,SA,6007,small
+"New Town, TAS",New Town,TAS,6004,small
+"Dudley Park, WA",Dudley Park,WA,5996,small
+"Burnside Heights, VIC",Burnside Heights,VIC,5995,small
+"Lindisfarne, TAS",Lindisfarne,TAS,5992,small
+"Seaford Rise, SA",Seaford Rise,SA,5992,small
+"Bushland Beach, QLD",Bushland Beach,QLD,5990,small
+"Centenary Heights, QLD",Centenary Heights,QLD,5980,small
+"Katherine, NT",Katherine,NT,5980,small
+"East Toowoomba, QLD",East Toowoomba,QLD,5965,small
+"Black Rock, VIC",Black Rock,VIC,5952,small
+"Madeley, WA",Madeley,WA,5946,small
+"East Albury, NSW",East Albury,NSW,5942,small
+"Heathcote, NSW",Heathcote,NSW,5935,small
+"Salisbury Downs, SA",Salisbury Downs,SA,5933,small
+"Wentworth Falls, NSW",Wentworth Falls,NSW,5928,small
+"Thirroul, NSW",Thirroul,NSW,5920,small
+"Alderley, QLD",Alderley,QLD,5918,small
+"Banksia Beach, QLD",Banksia Beach,QLD,5915,small
+"North Albury, NSW",North Albury,NSW,5913,small
+"Whalan, NSW",Whalan,NSW,5913,small
+"Lake Albert, NSW",Lake Albert,NSW,5908,small
+"Cannington, WA",Cannington,WA,5906,small
+"Wattle Grove, WA",Wattle Grove,WA,5906,small
+"Adamstown, NSW",Adamstown,NSW,5904,small
+"Niddrie, VIC",Niddrie,VIC,5901,small
+"Wilsonton, QLD",Wilsonton,QLD,5895,small
+"Logan Central, QLD",Logan Central,QLD,5891,small
+"Emerald, VIC",Emerald,VIC,5890,small
+"Stawell, VIC",Stawell,VIC,5889,small
+"Parmelia, WA",Parmelia,WA,5888,small
+"Raby, NSW",Raby,NSW,5885,small
+"Geelong city centre, VIC",Geelong city centre,VIC,5881,small
+"Lenah Valley, TAS",Lenah Valley,TAS,5880,small
+"Parkwood, WA",Parkwood,WA,5877,small
+"Naracoorte, SA",Naracoorte,SA,5876,small
+"Waitara, NSW",Waitara,NSW,5874,small
+"Warwick Farm, NSW",Warwick Farm,NSW,5864,small
+"Greenwich, NSW",Greenwich,NSW,5860,small
+"North Narrabeen, NSW",North Narrabeen,NSW,5855,small
+"South Windsor, NSW",South Windsor,NSW,5855,small
+"Wurtulla, QLD",Wurtulla,QLD,5852,small
+"Watson, ACT",Watson,ACT,5849,small
+"Henley Beach, SA",Henley Beach,SA,5840,small
+"Barrack Heights, NSW",Barrack Heights,NSW,5834,small
+"Everton Hills, QLD",Everton Hills,QLD,5833,small
+"Cranbrook, QLD",Cranbrook,QLD,5826,small
+"Moorabbin, VIC",Moorabbin,VIC,5824,small
+"Munno Para West, SA",Munno Para West,SA,5823,small
+"Bellmere, QLD",Bellmere,QLD,5822,small
+"Wynyard, TAS",Wynyard,TAS,5820,small
+"Bendigo city centre, VIC",Bendigo city centre,VIC,5808,small
+"West Hobart, TAS",West Hobart,TAS,5805,small
+"Winthrop, WA",Winthrop,WA,5804,small
+"Norwood, SA",Norwood,SA,5803,small
+"Burnside, VIC",Burnside,VIC,5800,small
+"Mullaloo, WA",Mullaloo,WA,5794,small
+"Clinton, QLD",Clinton,QLD,5789,small
+"Hocking, WA",Hocking,WA,5783,small
+"Westmeadows, VIC",Westmeadows,VIC,5780,small
+"Eagle Vale, NSW",Eagle Vale,NSW,5779,small
+"Condon, QLD",Condon,QLD,5777,small
+"West Perth, WA",West Perth,WA,5776,small
+"South Lake, WA",South Lake,WA,5774,small
+"Ascot, QLD",Ascot,QLD,5773,small
+"Naremburn, NSW",Naremburn,NSW,5772,small
+"Holsworthy, NSW",Holsworthy,NSW,5771,small
+"Grange, SA",Grange,SA,5759,small
+"Sefton, NSW",Sefton,NSW,5757,small
+"Frankston North, VIC",Frankston North,VIC,5756,small
+"Bibra Lake, WA",Bibra Lake,WA,5744,small
+"Macgregor, QLD",Macgregor,QLD,5742,small
+"North Mackay, QLD",North Mackay,QLD,5742,small
+"Newington, NSW",Newington,NSW,5741,small
+"Harris Park, NSW",Harris Park,NSW,5738,small
+"East Brisbane, QLD",East Brisbane,QLD,5735,small
+"Caulfield, VIC",Caulfield,VIC,5731,small
+"Keilor, VIC",Keilor,VIC,5730,small
+"Mittagong, NSW",Mittagong,NSW,5725,small
+"Flinders View, QLD",Flinders View,QLD,5719,small
+"Banyo, QLD",Banyo,QLD,5717,small
+"Craigie, WA",Craigie,WA,5713,small
+"Woodend, VIC",Woodend,VIC,5709,small
+"Alphington, VIC",Alphington,VIC,5702,small
+"Fairlight, NSW",Fairlight,NSW,5695,small
+"Point Vernon, QLD",Point Vernon,QLD,5693,small
+"Kewarra Beach, QLD",Kewarra Beach,QLD,5691,small
+"Mount Warren Park, QLD",Mount Warren Park,QLD,5690,small
+"St Andrews, NSW",St Andrews,NSW,5688,small
+"Edithvale, VIC",Edithvale,VIC,5683,small
+"Ferny Grove, QLD",Ferny Grove,QLD,5677,small
+"Toronto, NSW",Toronto,NSW,5670,small
+"Ormiston, QLD",Ormiston,QLD,5669,small
+"Casey, ACT",Casey,ACT,5664,small
+"Alstonville, NSW",Alstonville,NSW,5662,small
+"Hebersham, NSW",Hebersham,NSW,5660,small
+"Dromana, VIC",Dromana,VIC,5651,small
+"Kenwick, WA",Kenwick,WA,5648,small
+"Allawah, NSW",Allawah,NSW,5645,small
+"Main Beach, QLD",Main Beach,QLD,5645,small
+"Manunda, QLD",Manunda,QLD,5638,small
+"Narwee, NSW",Narwee,NSW,5636,small
+"Amaroo, ACT",Amaroo,ACT,5628,small
+"Minchinbury, NSW",Minchinbury,NSW,5627,small
+"Scone, NSW",Scone,NSW,5613,small
+"West Lakes, SA",West Lakes,SA,5611,small
+"North Nowra, NSW",North Nowra,NSW,5610,small
+"Hillcrest, QLD",Hillcrest,QLD,5603,small
+"Calwell, ACT",Calwell,ACT,5600,small
+"Oatlands, NSW",Oatlands,NSW,5598,small
+"Worongary, QLD",Worongary,QLD,5598,small
+"Coopers Plains, QLD",Coopers Plains,QLD,5596,small
+"Southside, QLD",Southside,QLD,5595,small
+"Hadfield, VIC",Hadfield,VIC,5589,small
+"West Melbourne, VIC",West Melbourne,VIC,5588,small
+"East Ballina, NSW",East Ballina,NSW,5587,small
+"Melville, WA",Melville,WA,5583,small
+"Palmwoods, QLD",Palmwoods,QLD,5575,small
+"Langford, WA",Langford,WA,5573,small
+"Fitzgibbon, QLD",Fitzgibbon,QLD,5572,small
+"The Range, QLD",The Range,QLD,5561,small
+"Lawnton, QLD",Lawnton,QLD,5560,small
+"South Toowoomba, QLD",South Toowoomba,QLD,5560,small
+"Strathdale, VIC",Strathdale,VIC,5555,small
+"Eleebana, NSW",Eleebana,NSW,5548,small
+"Riverton, WA",Riverton,WA,5547,small
+"Lockleys, SA",Lockleys,SA,5546,small
+"Kennington, VIC",Kennington,VIC,5545,small
+"North Ward, QLD",North Ward,QLD,5541,small
+"Ballarat Central, VIC",Ballarat Central,VIC,5540,small
+"Burdell, QLD",Burdell,QLD,5539,small
+"Girraween, NSW",Girraween,NSW,5537,small
+"Sarina, QLD",Sarina,QLD,5534,small
+"Inglewood, WA",Inglewood,WA,5529,small
+"Lugarno, NSW",Lugarno,NSW,5521,small
+"Ruse, NSW",Ruse,NSW,5520,small
+"Eaglehawk, VIC",Eaglehawk,VIC,5513,small
+"Shell Cove, NSW",Shell Cove,NSW,5497,small
+"Heidelberg West, VIC",Heidelberg West,VIC,5495,small
+"Woolgoolga, NSW",Woolgoolga,NSW,5495,small
+"Jamisontown, NSW",Jamisontown,NSW,5485,small
+"South Granville, NSW",South Granville,NSW,5484,small
+"Cannon Hill, QLD",Cannon Hill,QLD,5481,small
+"Brinsmead, QLD",Brinsmead,QLD,5480,small
+"Modbury North, SA",Modbury North,SA,5478,small
+"Dawesville, WA",Dawesville,WA,5473,small
+"Bangor, NSW",Bangor,NSW,5471,small
+"Ballarat East, VIC",Ballarat East,VIC,5470,small
+"Maudsland, QLD",Maudsland,QLD,5468,small
+"Albanvale, VIC",Albanvale,VIC,5457,small
+"North Haven, SA",North Haven,SA,5457,small
+"O'Connor, ACT",O'Connor,ACT,5450,small
+"Bundaberg North, QLD",Bundaberg North,QLD,5447,small
+"Palmerston, ACT",Palmerston,ACT,5430,small
+"Unanderra, NSW",Unanderra,NSW,5430,small
+"Balgownie, NSW",Balgownie,NSW,5427,small
+"South Coogee, NSW",South Coogee,NSW,5421,small
+"Richmond, NSW",Richmond,NSW,5418,small
+"Canberra City, ACT",Canberra City,ACT,5417,small
+"Elermore Vale, NSW",Elermore Vale,NSW,5417,small
+"Kanahooka, NSW",Kanahooka,NSW,5417,small
+"Valentine, NSW",Valentine,NSW,5417,small
+"Telopea, NSW",Telopea,NSW,5413,small
+"Hillsdale, NSW",Hillsdale,NSW,5412,small
+"Leongatha, VIC",Leongatha,VIC,5408,small
+"Tinana, QLD",Tinana,QLD,5408,small
+"Mont Albert North, VIC",Mont Albert North,VIC,5407,small
+"Red Hill, QLD",Red Hill,QLD,5406,small
+"Booragoon, WA",Booragoon,WA,5404,small
+"Christies Beach, SA",Christies Beach,SA,5404,small
+"Malabar, NSW",Malabar,NSW,5403,small
+"Chelsea Heights, VIC",Chelsea Heights,VIC,5393,small
+"Balaclava, VIC",Balaclava,VIC,5392,small
+"Kilburn, SA",Kilburn,SA,5384,small
+"Mitchell Park, SA",Mitchell Park,SA,5384,small
+"Oyster Bay, NSW",Oyster Bay,NSW,5379,small
+"Stanthorpe, QLD",Stanthorpe,QLD,5378,small
+"Cooranbong, NSW",Cooranbong,NSW,5377,small
+"Dundas Valley, NSW",Dundas Valley,NSW,5374,small
+"Warrandyte, VIC",Warrandyte,VIC,5368,small
+"Bellbowrie, QLD",Bellbowrie,QLD,5366,small
+"New Norfolk, TAS",New Norfolk,TAS,5366,small
+"Somerton Park, SA",Somerton Park,SA,5356,small
+"Watsonia, VIC",Watsonia,VIC,5352,small
+"Woree, QLD",Woree,QLD,5351,small
+"East Cannington, WA",East Cannington,WA,5334,small
+"Bedford, WA",Bedford,WA,5333,small
+"Wingham, NSW",Wingham,NSW,5329,small
+"Albury, NSW",Albury,NSW,5323,small
+"Corowa, NSW",Corowa,NSW,5317,small
+"Merriwa, WA",Merriwa,WA,5317,small
+"Abbotsford, NSW",Abbotsford,NSW,5316,small
+"Moonah, TAS",Moonah,TAS,5311,small
+"Modbury, SA",Modbury,SA,5306,small
+"Monash, ACT",Monash,ACT,5305,small
+"Aberglasslyn, NSW",Aberglasslyn,NSW,5301,small
+"Red Cliffs, VIC",Red Cliffs,VIC,5294,small
+"Gawler East, SA",Gawler East,SA,5291,small
+"Enfield, SA",Enfield,SA,5289,small
+"Strathfieldsaye, VIC",Strathfieldsaye,VIC,5283,small
+"Caboolture South, QLD",Caboolture South,QLD,5277,small
+"North Tamworth, NSW",North Tamworth,NSW,5276,small
+"East Tamworth, NSW",East Tamworth,NSW,5273,small
+"Elizabeth Bay, NSW",Elizabeth Bay,NSW,5270,small
+"Darling Heights, QLD",Darling Heights,QLD,5269,small
+"Beaconsfield, QLD",Beaconsfield,QLD,5260,small
+"West Tamworth, NSW",West Tamworth,NSW,5259,small
+"Inverloch, VIC",Inverloch,VIC,5257,small
+"Currans Hill, NSW",Currans Hill,NSW,5251,small
+"Bennett Springs, WA",Bennett Springs,WA,5246,small
+"Capel Sound, VIC",Capel Sound,VIC,5246,small
+"Fairfield East, NSW",Fairfield East,NSW,5241,small
+"Redwood Park, SA",Redwood Park,SA,5230,small
+"Christie Downs, SA",Christie Downs,SA,5227,small
+"South Hobart, TAS",South Hobart,TAS,5221,small
+"Adamstown Heights, NSW",Adamstown Heights,NSW,5215,small
+"Normanhurst, NSW",Normanhurst,NSW,5211,small
+"West Pymble, NSW",West Pymble,NSW,5211,small
+"Coolbellup, WA",Coolbellup,WA,5209,small
+"Bannockburn, VIC",Bannockburn,VIC,5203,small
+"Windsor Gardens, SA",Windsor Gardens,SA,5199,small
+"Jindalee, QLD",Jindalee,QLD,5198,small
+"Waurn Ponds, VIC",Waurn Ponds,VIC,5198,small
+"Tannum Sands, QLD",Tannum Sands,QLD,5192,small
+"Evatt, ACT",Evatt,ACT,5187,small
+"Glengowrie, SA",Glengowrie,SA,5185,small
+"Caversham, WA",Caversham,WA,5182,small
+"Middleton Grange, NSW",Middleton Grange,NSW,5181,small
+"Iluka, WA",Iluka,WA,5168,small
+"Berowra Heights, NSW",Berowra Heights,NSW,5162,small
+"Curtin, ACT",Curtin,ACT,5160,small
+"Corlette, NSW",Corlette,NSW,5147,small
+"Woongarrah, NSW",Woongarrah,NSW,5147,small
+"Ocean Shores, NSW",Ocean Shores,NSW,5145,small
+"Enoggera, QLD",Enoggera,QLD,5133,small
+"Glendenning, NSW",Glendenning,NSW,5131,small
+"Lake Munmorah, NSW",Lake Munmorah,NSW,5128,small
+"Lithgow, NSW",Lithgow,NSW,5125,small
+"Glenfield Park, NSW",Glenfield Park,NSW,5122,small
+"Salisbury Heights, SA",Salisbury Heights,SA,5117,small
+"Jordan Springs, NSW",Jordan Springs,NSW,5111,small
+"Bullsbrook, WA",Bullsbrook,WA,5102,small
+"South Hurstville, NSW",South Hurstville,NSW,5102,small
+"Warradale, SA",Warradale,SA,5096,small
+"Lyneham, ACT",Lyneham,ACT,5085,small
+"Greenfield Park, NSW",Greenfield Park,NSW,5078,small
+"Singleton, NSW",Singleton,NSW,5076,small
+"Hampton East, VIC",Hampton East,VIC,5069,small
+"Boambee East, NSW",Boambee East,NSW,5068,small
+"Ainslie, ACT",Ainslie,ACT,5067,small
+"Teneriffe, QLD",Teneriffe,QLD,5067,small
+"Calliope, QLD",Calliope,QLD,5060,small
+"Campbell, ACT",Campbell,ACT,5050,small
+"Fletcher, NSW",Fletcher,NSW,5050,small
+"Maffra, VIC",Maffra,VIC,5050,small
+"Seddon, VIC",Seddon,VIC,5048,small
+"Chisholm, ACT",Chisholm,ACT,5045,small
+"Edens Landing, QLD",Edens Landing,QLD,5042,small
+"Kallaroo, WA",Kallaroo,WA,5042,small
+"Lisarow, NSW",Lisarow,NSW,5036,small
+"Elizabeth Downs, SA",Elizabeth Downs,SA,5031,small
+"East Lismore, NSW",East Lismore,NSW,5029,small
+"Tahmoor, NSW",Tahmoor,NSW,5016,small
+"Port Kembla, NSW",Port Kembla,NSW,5012,small
+"Carey Park, WA",Carey Park,WA,5001,small
+"Laverton, VIC",Laverton,VIC,5001,small
+"Park Avenue, QLD",Park Avenue,QLD,5001,small

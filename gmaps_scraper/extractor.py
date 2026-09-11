@@ -480,11 +480,12 @@ COUNTRY_CALLING_CODES = {
     "US": "1",
     "CA": "1",
     "UK": "44",
+    "AU": "61",
 }
 
 
 def _normalize_phone(value: str, country: str = "") -> str:
-    """Return E.164-style numbers: +1… for US/CA, +44… for UK."""
+    """Return E.164 numbers: +1 US/CA, +44 UK, +61 AU."""
     value = unquote(value).strip()
     value = re.sub(r"^(Phone[:\s]*)", "", value, flags=re.I)
     value = value.replace("tel:", "")
@@ -502,6 +503,8 @@ def _normalize_phone(value: str, country: str = "") -> str:
         return f"+{digits}"
     if digits.startswith("44") and len(digits) >= 11:
         return f"+{digits}"
+    if digits.startswith("61") and len(digits) >= 10:
+        return f"+{digits}"
 
     if code == "1":
         national = digits[1:] if digits.startswith("1") and len(digits) > 10 else digits
@@ -515,6 +518,12 @@ def _normalize_phone(value: str, country: str = "") -> str:
             national = national[1:]
         if 9 <= len(national) <= 10:
             return f"+44{national}"
+    elif code == "61":
+        national = digits[2:] if digits.startswith("61") else digits
+        if national.startswith("0"):
+            national = national[1:]
+        if 8 <= len(national) <= 9:
+            return f"+61{national}"
 
     if value.startswith("+") and digits:
         return f"+{digits}"

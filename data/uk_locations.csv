@@ -1,0 +1,1885 @@
+location,city,state,population,tier
+"London, ENG",London,ENG,8961989,large
+"Birmingham, ENG",Birmingham,ENG,1157603,large
+"Glasgow, SCT",Glasgow,SCT,626410,large
+"Manchester, ENG",Manchester,ENG,568996,large
+"Sheffield, ENG",Sheffield,ENG,556500,large
+"Leeds, ENG",Leeds,ENG,536280,large
+"Edinburgh, SCT",Edinburgh,SCT,514990,large
+"Liverpool, ENG",Liverpool,ENG,496770,large
+"Bristol, ENG",Bristol,ENG,479024,large
+"Cardiff, WLS",Cardiff,WLS,372089,large
+"Leicester, ENG",Leicester,ENG,368600,large
+"Bradford, ENG",Bradford,ENG,366187,large
+"Belfast, NIR",Belfast,NIR,348005,large
+"Coventry, ENG",Coventry,ENG,345324,large
+"Brent, ENG",Brent,ENG,329100,large
+"Birkenhead, ENG",Birkenhead,ENG,325264,large
+"Nottingham, ENG",Nottingham,ENG,323632,large
+"Islington, ENG",Islington,ENG,319143,large
+"Reading, ENG",Reading,ENG,318014,large
+"Kingston upon Hull, ENG",Kingston upon Hull,ENG,314018,large
+"Preston, ENG",Preston,ENG,313332,large
+"Swansea, WLS",Swansea,WLS,300352,large
+"Newcastle upon Tyne, ENG",Newcastle upon Tyne,ENG,300125,large
+"Southend-on-Sea, ENG",Southend-on-Sea,ENG,295310,large
+"Brighton, ENG",Brighton,ENG,283870,large
+"Derby, ENG",Derby,ENG,270468,large
+"Southampton, ENG",Southampton,ENG,269781,large
+"Wolverhampton, ENG",Wolverhampton,ENG,263700,large
+"Plymouth, ENG",Plymouth,ENG,260203,large
+"Stoke-on-Trent, ENG",Stoke-on-Trent,ENG,258366,large
+"Milton Keynes, ENG",Milton Keynes,ENG,256385,large
+"City of Westminster, ENG",City of Westminster,ENG,247614,medium
+"Northampton, ENG",Northampton,ENG,245899,medium
+"Oldham, ENG",Oldham,ENG,237110,medium
+"Bexley, ENG",Bexley,ENG,228000,medium
+"Luton, ENG",Luton,ENG,225262,medium
+"Barking, ENG",Barking,ENG,218534,medium
+"Archway, ENG",Archway,ENG,215667,medium
+"Portsmouth, ENG",Portsmouth,ENG,208100,medium
+"Swindon, ENG",Swindon,ENG,201669,medium
+"Dudley, ENG",Dudley,ENG,199059,medium
+"Aberdeen, SCT",Aberdeen,SCT,198590,medium
+"Sutton, ENG",Sutton,ENG,187600,medium
+"St Helens, ENG",St Helens,ENG,183200,medium
+"Ipswich, ENG",Ipswich,ENG,178835,medium
+"Wigan, ENG",Wigan,ENG,175405,medium
+"Croydon, ENG",Croydon,ENG,173314,medium
+"Warrington, ENG",Warrington,ENG,172330,medium
+"Walsall, ENG",Walsall,ENG,172141,medium
+"Mansfield, ENG",Mansfield,ENG,171958,medium
+"Sunderland, ENG",Sunderland,ENG,170134,medium
+"Ilford, ENG",Ilford,ENG,168168,medium
+"Slough, ENG",Slough,ENG,164793,medium
+"Bournemouth, ENG",Bournemouth,ENG,163600,medium
+"Peterborough, ENG",Peterborough,ENG,163379,medium
+"Oxford, ENG",Oxford,ENG,162100,medium
+"Newport, WLS",Newport,WLS,161506,medium
+"Enfield Town, ENG",Enfield Town,ENG,156858,medium
+"York, ENG",York,ENG,156135,medium
+"Telford, ENG",Telford,ENG,155570,medium
+"Poole, ENG",Poole,ENG,151500,medium
+"Burnley, ENG",Burnley,ENG,149422,medium
+"Harrow, ENG",Harrow,ENG,149246,medium
+"Huddersfield, ENG",Huddersfield,ENG,149017,medium
+"Dundee, SCT",Dundee,SCT,148210,medium
+"Blackburn, ENG",Blackburn,ENG,146521,medium
+"Cambridge, ENG",Cambridge,ENG,145674,medium
+"Blackpool, ENG",Blackpool,ENG,145007,medium
+"Basildon, ENG",Basildon,ENG,144859,medium
+"Norwich, ENG",Norwich,ENG,143135,medium
+"Middlesbrough, ENG",Middlesbrough,ENG,142707,medium
+"Bolton, ENG",Bolton,ENG,141331,medium
+"Stockport, ENG",Stockport,ENG,139052,medium
+"High Wycombe, ENG",High Wycombe,ENG,133204,medium
+"Gloucester, ENG",Gloucester,ENG,132416,medium
+"Exeter, ENG",Exeter,ENG,130709,medium
+"Colchester, ENG",Colchester,ENG,130245,medium
+"Tottenham, ENG",Tottenham,ENG,130000,medium
+"Salford, ENG",Salford,ENG,129794,medium
+"Newcastle under Lyme, ENG",Newcastle under Lyme,ENG,127727,medium
+"Solihull, ENG",Solihull,ENG,126577,medium
+"Watford, ENG",Watford,ENG,125707,medium
+"Saint Peters, ENG",Saint Peters,ENG,125370,medium
+"Crawley, ENG",Crawley,ENG,124008,medium
+"Burton upon Trent, ENG",Burton upon Trent,ENG,122199,medium
+"Cheltenham, ENG",Cheltenham,ENG,118836,medium
+"Rotherham, ENG",Rotherham,ENG,117618,medium
+"Worthing, ENG",Worthing,ENG,113866,medium
+"Doncaster, ENG",Doncaster,ENG,113566,medium
+"Chesterfield, ENG",Chesterfield,ENG,113057,medium
+"Chelmsford, ENG",Chelmsford,ENG,111511,medium
+"Mendip, ENG",Mendip,ENG,110000,medium
+"Sutton Coldfield, ENG",Sutton Coldfield,ENG,109899,medium
+"Wakefield, ENG",Wakefield,ENG,109766,medium
+"Walthamstow, ENG",Walthamstow,ENG,109424,medium
+"Dagenham, ENG",Dagenham,ENG,108368,medium
+"Basingstoke, ENG",Basingstoke,ENG,107642,medium
+"Maidstone, ENG",Maidstone,ENG,107627,medium
+"Bedford, ENG",Bedford,ENG,106940,medium
+"Woking, ENG",Woking,ENG,103900,medium
+"Lincoln, ENG",Lincoln,ENG,103813,medium
+"West Bromwich, ENG",West Bromwich,ENG,103112,medium
+"Eastbourne, ENG",Eastbourne,ENG,101689,medium
+"Worcester, ENG",Worcester,ENG,101659,medium
+"Bath, ENG",Bath,ENG,101557,medium
+"Gillingham, ENG",Gillingham,ENG,101187,medium
+"Becontree, ENG",Becontree,ENG,100000,medium
+"Rochdale, ENG",Rochdale,ENG,97550,medium
+"Hemel Hempstead, ENG",Hemel Hempstead,ENG,95961,medium
+"Romford, ENG",Romford,ENG,95000,medium
+"Hayes, ENG",Hayes,ENG,93928,medium
+"Harlow, ENG",Harlow,ENG,93300,medium
+"Hastings, ENG",Hastings,ENG,92855,medium
+"High Peak, ENG",High Peak,ENG,92666,medium
+"Darlington, ENG",Darlington,ENG,92363,medium
+"Stevenage, ENG",Stevenage,ENG,91774,medium
+"Southport, ENG",Southport,ENG,91703,medium
+"Chester, ENG",Chester,ENG,90524,medium
+"Wembley, ENG",Wembley,ENG,90045,medium
+"Grays, ENG",Grays,ENG,89755,medium
+"Harrogate, ENG",Harrogate,ENG,89060,medium
+"Hartlepool, ENG",Hartlepool,ENG,88855,medium
+"Nuneaton, ENG",Nuneaton,ENG,88813,medium
+"Redditch, ENG",Redditch,ENG,87847,medium
+"Fulham, ENG",Fulham,ENG,87161,medium
+"Londonderry County Borough, NIR",Londonderry County Borough,NIR,87153,medium
+"Grimsby, ENG",Grimsby,ENG,86138,medium
+"Cannock, ENG",Cannock,ENG,86121,medium
+"St Albans, ENG",St Albans,ENG,84561,medium
+"South Shields, ENG",South Shields,ENG,83655,medium
+"Derry, NIR",Derry,NIR,83652,medium
+"Weston-super-Mare, ENG",Weston-super-Mare,ENG,82903,medium
+"Halifax, ENG",Halifax,ENG,82624,medium
+"Edmonton, ENG",Edmonton,ENG,82000,medium
+"Tamworth, ENG",Tamworth,ENG,81964,medium
+"Gosport, ENG",Gosport,ENG,81952,medium
+"Scunthorpe, ENG",Scunthorpe,ENG,81576,medium
+"Chatham, ENG",Chatham,ENG,80596,medium
+"Stockton-on-Tees, ENG",Stockton-on-Tees,ENG,79957,medium
+"Carlisle, ENG",Carlisle,ENG,78470,medium
+"Southall, ENG",Southall,ENG,78253,medium
+"Rugby, ENG",Rugby,ENG,78117,medium
+"Gateshead, ENG",Gateshead,ENG,77649,medium
+"Lisburn, NIR",Lisburn,NIR,77506,medium
+"Paisley, SCT",Paisley,SCT,77270,medium
+"Putney, ENG",Putney,ENG,77140,medium
+"Shrewsbury, ENG",Shrewsbury,ENG,76782,medium
+"Fylde, ENG",Fylde,ENG,76500,medium
+"Crewe, ENG",Crewe,ENG,76437,medium
+"Bracknell, ENG",Bracknell,ENG,76103,medium
+"Battersea, ENG",Battersea,ENG,75651,medium
+"East Kilbride, SCT",East Kilbride,SCT,75310,medium
+"Hove, ENG",Hove,ENG,75174,medium
+"Aylesbury, ENG",Aylesbury,ENG,74748,medium
+"Canary Wharf, ENG",Canary Wharf,ENG,73390,medium
+"Purley, ENG",Purley,ENG,72000,medium
+"Guildford, ENG",Guildford,ENG,71873,medium
+"Peckham, ENG",Peckham,ENG,71552,medium
+"Barnsley, ENG",Barnsley,ENG,71447,medium
+"Lowestoft, ENG",Lowestoft,ENG,71327,medium
+"Chingford, ENG",Chingford,ENG,70583,medium
+"Maidenhead, ENG",Maidenhead,ENG,70374,medium
+"Stafford, ENG",Stafford,ENG,70145,medium
+"Uxbridge, ENG",Uxbridge,ENG,70000,medium
+"Rhondda, WLS",Rhondda,WLS,69506,medium
+"Royal Tunbridge Wells, ENG",Royal Tunbridge Wells,ENG,68910,medium
+"Wimbledon, ENG",Wimbledon,ENG,68187,medium
+"Corby, ENG",Corby,ENG,68164,medium
+"Stamford Hill, ENG",Stamford Hill,ENG,68050,medium
+"Paignton, ENG",Paignton,ENG,67520,medium
+"Rossendale, ENG",Rossendale,ENG,67400,medium
+"Washington, ENG",Washington,ENG,67085,medium
+"Folkestone, ENG",Folkestone,ENG,66429,medium
+"Brixton, ENG",Brixton,ENG,66300,medium
+"Hounslow, ENG",Hounslow,ENG,66292,medium
+"Finchley, ENG",Finchley,ENG,65812,medium
+"Wrexham, WLS",Wrexham,WLS,65692,medium
+"Ellesmere Port Town, ENG",Ellesmere Port Town,ENG,65430,medium
+"Torquay, ENG",Torquay,ENG,65388,medium
+"Cricklewood, ENG",Cricklewood,ENG,65000,medium
+"Loughborough, ENG",Loughborough,ENG,64884,medium
+"Taunton, ENG",Taunton,ENG,64621,medium
+"Waterlooville, ENG",Waterlooville,ENG,64350,medium
+"Bognor Regis, ENG",Bognor Regis,ENG,63885,medium
+"Newtownabbey, NIR",Newtownabbey,NIR,63860,medium
+"Buckley, WLS",Buckley,WLS,63576,medium
+"Great Yarmouth, ENG",Great Yarmouth,ENG,63434,medium
+"Mitcham, ENG",Mitcham,ENG,63393,medium
+"Feltham, ENG",Feltham,ENG,63368,medium
+"Margate, ENG",Margate,ENG,63322,medium
+"Ashford, ENG",Ashford,ENG,62787,medium
+"Sale, ENG",Sale,ENG,62550,medium
+"Tonypandy, WLS",Tonypandy,WLS,62545,medium
+"Acton, ENG",Acton,ENG,62480,medium
+"Scarborough, ENG",Scarborough,ENG,61749,medium
+"Widnes, ENG",Widnes,ENG,61464,medium
+"Runcorn, ENG",Runcorn,ENG,61145,medium
+"Bury, ENG",Bury,ENG,61044,medium
+"Dewsbury, ENG",Dewsbury,ENG,61035,medium
+"Bangor, NIR",Bangor,NIR,61011,medium
+"Beckenham, ENG",Beckenham,ENG,60739,medium
+"Farnborough, ENG",Farnborough,ENG,60652,medium
+"Tynemouth, ENG",Tynemouth,ENG,60605,medium
+"Hereford, ENG",Hereford,ENG,60415,medium
+"Stroud, ENG",Stroud,ENG,60155,medium
+"Halesowen, ENG",Halesowen,ENG,60097,medium
+"Chelsea, ENG",Chelsea,ENG,60000,medium
+"Craigavon, NIR",Craigavon,NIR,59236,medium
+"Wallasey, ENG",Wallasey,ENG,58794,medium
+"Littlehampton, ENG",Littlehampton,ENG,58714,medium
+"Streatham, ENG",Streatham,ENG,58055,medium
+"Bootle, ENG",Bootle,ENG,57791,medium
+"Bebington, ENG",Bebington,ENG,57600,medium
+"Kidderminster, ENG",Kidderminster,ENG,57400,medium
+"Morley, ENG",Morley,ENG,57385,medium
+"Stourbridge, ENG",Stourbridge,ENG,56950,medium
+"Livingston, SCT",Livingston,SCT,56840,medium
+"Castlereagh, NIR",Castlereagh,NIR,56679,medium
+"Kettering, ENG",Kettering,ENG,56676,medium
+"Wellingborough, ENG",Wellingborough,ENG,56564,medium
+"Barrow in Furness, ENG",Barrow in Furness,ENG,55489,medium
+"South Croydon, ENG",South Croydon,ENG,55198,medium
+"Canterbury, ENG",Canterbury,ENG,55087,medium
+"Dunfermline, SCT",Dunfermline,SCT,54990,medium
+"Huyton, ENG",Huyton,ENG,54738,medium
+"Leytonstone, ENG",Leytonstone,ENG,54696,medium
+"Barry, WLS",Barry,WLS,54673,medium
+"Hamilton, SCT",Hamilton,SCT,54480,medium
+"Meikle Earnock, SCT",Meikle Earnock,SCT,54480,medium
+"Sittingbourne, ENG",Sittingbourne,ENG,54392,medium
+"Macclesfield, ENG",Macclesfield,ENG,54345,medium
+"Gravesend, ENG",Gravesend,ENG,54263,medium
+"Eastleigh, ENG",Eastleigh,ENG,54225,medium
+"Smethwick, ENG",Smethwick,ENG,53653,medium
+"Braintree, ENG",Braintree,ENG,53477,medium
+"Weymouth, ENG",Weymouth,ENG,53416,medium
+"Brentwood, ENG",Brentwood,ENG,52586,medium
+"Esher, ENG",Esher,ENG,52392,medium
+"Dunstable, ENG",Dunstable,ENG,51973,medium
+"Morecambe, ENG",Morecambe,ENG,51644,medium
+"Redhill, ENG",Redhill,ENG,51559,medium
+"Welwyn Garden City, ENG",Welwyn Garden City,ENG,51505,medium
+"Horsham, ENG",Horsham,ENG,51472,medium
+"Dartford, ENG",Dartford,ENG,51240,medium
+"Staines, ENG",Staines,ENG,51040,medium
+"Royal Leamington Spa, ENG",Royal Leamington Spa,ENG,50923,medium
+"Hinckley, ENG",Hinckley,ENG,50712,medium
+"Clacton-on-Sea, ENG",Clacton-on-Sea,ENG,50548,medium
+"Cumbernauld, SCT",Cumbernauld,SCT,50530,medium
+"Kirkcaldy, SCT",Kirkcaldy,SCT,50370,medium
+"Bletchley, ENG",Bletchley,ENG,50193,medium
+"Yeovil, ENG",Yeovil,ENG,50176,medium
+"Keighley, ENG",Keighley,ENG,50171,medium
+"Altrincham, ENG",Altrincham,ENG,49680,small
+"Bridgend, WLS",Bridgend,WLS,49597,small
+"Llanelli, WLS",Llanelli,WLS,49591,small
+"Willenhall, ENG",Willenhall,ENG,49587,small
+"Eltham, ENG",Eltham,ENG,48964,small
+"South Benfleet, ENG",South Benfleet,ENG,48824,small
+"Banbury, ENG",Banbury,ENG,48651,small
+"Cwmbran, WLS",Cwmbran,WLS,48535,small
+"Morden, ENG",Morden,ENG,48233,small
+"Long Eaton, ENG",Long Eaton,ENG,47898,small
+"Inverness, SCT",Inverness,SCT,47790,small
+"Durham, ENG",Durham,ENG,47785,small
+"Northwich, ENG",Northwich,ENG,47421,small
+"Perth, SCT",Perth,SCT,47350,small
+"Lancaster, ENG",Lancaster,ENG,47162,small
+"Tipton, ENG",Tipton,ENG,47000,small
+"Kilmarnock, SCT",Kilmarnock,SCT,46970,small
+"Dumfries, SCT",Dumfries,SCT,46500,small
+"Banstead, ENG",Banstead,ENG,46280,small
+"Ayr, SCT",Ayr,SCT,46260,small
+"Neath, WLS",Neath,WLS,46126,small
+"King's Lynn, ENG",King's Lynn,ENG,46093,small
+"Winchester, ENG",Winchester,ENG,46074,small
+"Middleton, ENG",Middleton,ENG,45589,small
+"Havant, ENG",Havant,ENG,45574,small
+"Kirkby, ENG",Kirkby,ENG,45564,small
+"Carshalton, ENG",Carshalton,ENG,45525,small
+"Boston, ENG",Boston,ENG,45339,small
+"Castleford, ENG",Castleford,ENG,45106,small
+"Catford, ENG",Catford,ENG,44905,small
+"Salisbury, ENG",Salisbury,ENG,44748,small
+"Worksop, ENG",Worksop,ENG,44733,small
+"Pontefract, ENG",Pontefract,ENG,44710,small
+"Grantham, ENG",Grantham,ENG,44580,small
+"Willesden, ENG",Willesden,ENG,44295,small
+"Coatbridge, SCT",Coatbridge,SCT,43950,small
+"Merthyr Tydfil, WLS",Merthyr Tydfil,WLS,43820,small
+"Great Sankey, ENG",Great Sankey,ENG,43793,small
+"Bexhill-on-Sea, ENG",Bexhill-on-Sea,ENG,43754,small
+"Cheshunt, ENG",Cheshunt,ENG,43680,small
+"Ashton-under-Lyne, ENG",Ashton-under-Lyne,ENG,43675,small
+"Leigh, ENG",Leigh,ENG,43626,small
+"Leatherhead, ENG",Leatherhead,ENG,43544,small
+"Newark on Trent, ENG",Newark on Trent,ENG,43363,small
+"Wallsend, ENG",Wallsend,ENG,42739,small
+"Leighton Buzzard, ENG",Leighton Buzzard,ENG,42727,small
+"Lytham St Annes, ENG",Lytham St Annes,ENG,42695,small
+"Redruth, ENG",Redruth,ENG,42690,small
+"Canning Town, ENG",Canning Town,ENG,42667,small
+"Andover, ENG",Andover,ENG,42276,small
+"Fareham, ENG",Fareham,ENG,42210,small
+"Ramsgate, ENG",Ramsgate,ENG,42027,small
+"Stretford, ENG",Stretford,ENG,41953,small
+"Urmston, ENG",Urmston,ENG,41731,small
+"Dover, ENG",Dover,ENG,41709,small
+"Coity, WLS",Coity,WLS,41352,small
+"Newburn, ENG",Newburn,ENG,41347,small
+"Holloway, ENG",Holloway,ENG,41329,small
+"Bury St Edmunds, ENG",Bury St Edmunds,ENG,41280,small
+"Greenock, SCT",Greenock,SCT,41280,small
+"Bridgwater, ENG",Bridgwater,ENG,41276,small
+"Hatfield, ENG",Hatfield,ENG,41265,small
+"Wokingham, ENG",Wokingham,ENG,41143,small
+"Welling, ENG",Welling,ENG,41000,small
+"Ilkeston, ENG",Ilkeston,ENG,40953,small
+"Trowbridge, ENG",Trowbridge,ENG,40952,small
+"Bishops Stortford, ENG",Bishops Stortford,ENG,40915,small
+"Prescot, ENG",Prescot,ENG,40889,small
+"Kingswood, ENG",Kingswood,ENG,40734,small
+"Aldershot, ENG",Aldershot,ENG,40160,small
+"Bloxwich, ENG",Bloxwich,ENG,40000,small
+"Ewell, ENG",Ewell,ENG,39994,small
+"North Shields, ENG",North Shields,ENG,39747,small
+"Shepherds Bush, ENG",Shepherds Bush,ENG,39724,small
+"Batley, ENG",Batley,ENG,39013,small
+"Cleethorpes, ENG",Cleethorpes,ENG,38996,small
+"Skelmersdale, ENG",Skelmersdale,ENG,38813,small
+"Fleet, ENG",Fleet,ENG,38726,small
+"Abingdon, ENG",Abingdon,ENG,38676,small
+"Glenrothes, SCT",Glenrothes,SCT,38360,small
+"Canvey Island, ENG",Canvey Island,ENG,38170,small
+"Surbiton, ENG",Surbiton,ENG,38158,small
+"Whitley Bay, ENG",Whitley Bay,ENG,38055,small
+"Greenford, ENG",Greenford,ENG,38000,small
+"Stirling, SCT",Stirling,SCT,37910,small
+"Arnold, ENG",Arnold,ENG,37873,small
+"Coalville, ENG",Coalville,ENG,37661,small
+"Leyland, ENG",Leyland,ENG,37614,small
+"Chadderton, ENG",Chadderton,ENG,37602,small
+"Rushden, ENG",Rushden,ENG,37584,small
+"Yeadon, ENG",Yeadon,ENG,37379,small
+"Blyth, ENG",Blyth,ENG,37339,small
+"Eccles, ENG",Eccles,ENG,37275,small
+"Warwick, ENG",Warwick,ENG,37267,small
+"Wigston Magna, ENG",Wigston Magna,ENG,37260,small
+"Redcar, ENG",Redcar,ENG,37073,small
+"Heston, ENG",Heston,ENG,37045,small
+"Farnham, ENG",Farnham,ENG,36971,small
+"Chester-le-Street, ENG",Chester-le-Street,ENG,36917,small
+"Great Malvern, ENG",Great Malvern,ENG,36770,small
+"Houghton-Le-Spring, ENG",Houghton-Le-Spring,ENG,36746,small
+"Stratford, ENG",Stratford,ENG,36666,small
+"West Bridgford, ENG",West Bridgford,ENG,36487,small
+"Newton Abbot, ENG",Newton Abbot,ENG,36474,small
+"Mangotsfield, ENG",Mangotsfield,ENG,36427,small
+"Sutton in Ashfield, ENG",Sutton in Ashfield,ENG,36404,small
+"Airdrie, SCT",Airdrie,SCT,36390,small
+"Billericay, ENG",Billericay,ENG,36338,small
+"Borehamwood, ENG",Borehamwood,ENG,36322,small
+"Exmouth, ENG",Exmouth,ENG,36204,small
+"Tonbridge, ENG",Tonbridge,ENG,36115,small
+"Tyldesley, ENG",Tyldesley,ENG,35932,small
+"Hyde, ENG",Hyde,ENG,35895,small
+"Chippenham, ENG",Chippenham,ENG,35800,small
+"Billingham, ENG",Billingham,ENG,35708,small
+"Pontypool, WLS",Pontypool,WLS,35686,small
+"Walkden, ENG",Walkden,ENG,35616,small
+"Falkirk, SCT",Falkirk,SCT,35310,small
+"Hitchin, ENG",Hitchin,ENG,35220,small
+"Briton Ferry, WLS",Briton Ferry,WLS,35179,small
+"Hoddesdon, ENG",Hoddesdon,ENG,35174,small
+"Bridlington, ENG",Bridlington,ENG,35154,small
+"Accrington, ENG",Accrington,ENG,34897,small
+"Bentley, ENG",Bentley,ENG,34821,small
+"Bromsgrove, ENG",Bromsgrove,ENG,34755,small
+"Lichfield, ENG",Lichfield,ENG,34738,small
+"Swadlincote, ENG",Swadlincote,ENG,34576,small
+"Felling, ENG",Felling,ENG,34355,small
+"Chiswick, ENG",Chiswick,ENG,34337,small
+"Totton, ENG",Totton,ENG,34169,small
+"Irvine, SCT",Irvine,SCT,34130,small
+"Letchworth Garden City, ENG",Letchworth Garden City,ENG,33990,small
+"Chorley, ENG",Chorley,ENG,33888,small
+"Bicester, ENG",Bicester,ENG,33846,small
+"Haywards Heath, ENG",Haywards Heath,ENG,33845,small
+"Wednesfield, ENG",Wednesfield,ENG,33555,small
+"Strood, ENG",Strood,ENG,33381,small
+"Loughton, ENG",Loughton,ENG,33346,small
+"Cramlington, ENG",Cramlington,ENG,33180,small
+"Ebbw Vale, WLS",Ebbw Vale,WLS,33068,small
+"Newbury, ENG",Newbury,ENG,33065,small
+"North Watford, ENG",North Watford,ENG,33000,small
+"Portadown, NIR",Portadown,NIR,32926,small
+"Washwood Heath, ENG",Washwood Heath,ENG,32921,small
+"Brighouse, ENG",Brighouse,ENG,32872,small
+"Motherwell, SCT",Motherwell,SCT,32840,small
+"Darwen, ENG",Darwen,ENG,32566,small
+"Wisbech, ENG",Wisbech,ENG,32489,small
+"Rayleigh, ENG",Rayleigh,ENG,32380,small
+"Aston, ENG",Aston,ENG,32286,small
+"Whitstable, ENG",Whitstable,ENG,32196,small
+"Deeside, WLS",Deeside,WLS,32000,small
+"Lower Earley, ENG",Lower Earley,ENG,32000,small
+"Shirley, ENG",Shirley,ENG,32000,small
+"Falmouth, ENG",Falmouth,ENG,31988,small
+"Thamesmead, ENG",Thamesmead,ENG,31824,small
+"Chichester, ENG",Chichester,ENG,31654,small
+"Barnstaple, ENG",Barnstaple,ENG,31616,small
+"Windsor, ENG",Windsor,ENG,31560,small
+"Prestwich, ENG",Prestwich,ENG,31500,small
+"Epsom, ENG",Epsom,ENG,31489,small
+"Christchurch, ENG",Christchurch,ENG,31372,small
+"Stanley, ENG",Stanley,ENG,31300,small
+"Pontypridd, WLS",Pontypridd,WLS,31206,small
+"Thornton-Cleveleys, ENG",Thornton-Cleveleys,ENG,31157,small
+"Aberdare, WLS",Aberdare,WLS,31135,small
+"Bedworth, ENG",Bedworth,ENG,31090,small
+"Caerphilly, WLS",Caerphilly,WLS,31060,small
+"Ruislip, ENG",Ruislip,ENG,31000,small
+"Rutherglen, SCT",Rutherglen,SCT,30950,small
+"Deal, ENG",Deal,ENG,30917,small
+"Saint Neots, ENG",Saint Neots,ENG,30811,small
+"Cambuslang, SCT",Cambuslang,SCT,30790,small
+"Harpenden, ENG",Harpenden,ENG,30674,small
+"Burgess Hill, ENG",Burgess Hill,ENG,30635,small
+"Beverley, ENG",Beverley,ENG,30587,small
+"Greenwich, ENG",Greenwich,ENG,30578,small
+"Spalding, ENG",Spalding,ENG,30556,small
+"Stratford-upon-Avon, ENG",Stratford-upon-Avon,ENG,30495,small
+"Winsford, ENG",Winsford,ENG,30259,small
+"Camberley, ENG",Camberley,ENG,30155,small
+"Wishaw, SCT",Wishaw,SCT,30050,small
+"Barnet, ENG",Barnet,ENG,30000,small
+"Radcliffe, ENG",Radcliffe,ENG,29950,small
+"Hucknall, ENG",Hucknall,ENG,29728,small
+"Egham, ENG",Egham,ENG,29663,small
+"Stanford-le-Hope, ENG",Stanford-le-Hope,ENG,29525,small
+"Sevenoaks, ENG",Sevenoaks,ENG,29506,small
+"Kidsgrove, ENG",Kidsgrove,ENG,29480,small
+"Jarrow, ENG",Jarrow,ENG,29470,small
+"Newtownards, NIR",Newtownards,NIR,29363,small
+"Didcot, ENG",Didcot,ENG,29341,small
+"Nelson, ENG",Nelson,ENG,29317,small
+"Colwyn Bay, WLS",Colwyn Bay,WLS,29275,small
+"Burntwood, ENG",Burntwood,ENG,29244,small
+"Carrickfergus, NIR",Carrickfergus,NIR,29208,small
+"Kendal, ENG",Kendal,ENG,29147,small
+"Consett, ENG",Consett,ENG,29137,small
+"Witney, ENG",Witney,ENG,29103,small
+"Heswall, ENG",Heswall,ENG,29075,small
+"Kilburn, ENG",Kilburn,ENG,29027,small
+"Cheadle Hulme, ENG",Cheadle Hulme,ENG,28952,small
+"Ballymena, NIR",Ballymena,NIR,28932,small
+"Bideford, ENG",Bideford,ENG,28672,small
+"Rochester, ENG",Rochester,ENG,28671,small
+"Shipley, ENG",Shipley,ENG,28544,small
+"Bearsden, SCT",Bearsden,SCT,28470,small
+"Wood Green, ENG",Wood Green,ENG,28453,small
+"Bushey, ENG",Bushey,ENG,28416,small
+"Newton Mearns, SCT",Newton Mearns,SCT,28210,small
+"Daventry, ENG",Daventry,ENG,28123,small
+"Heywood, ENG",Heywood,ENG,28024,small
+"Brierley Hill, ENG",Brierley Hill,ENG,28000,small
+"Muswell Hill, ENG",Muswell Hill,ENG,27992,small
+"Sunbury-on-Thames, ENG",Sunbury-on-Thames,ENG,27784,small
+"Newry, NIR",Newry,NIR,27757,small
+"Melton Mowbray, ENG",Melton Mowbray,ENG,27737,small
+"Bow, ENG",Bow,ENG,27720,small
+"Evesham, ENG",Evesham,ENG,27684,small
+"Ashington, ENG",Ashington,ENG,27670,small
+"Kirkby in Ashfield, ENG",Kirkby in Ashfield,ENG,27539,small
+"Wickford, ENG",Wickford,ENG,27535,small
+"Burngreave, ENG",Burngreave,ENG,27481,small
+"Denton, ENG",Denton,ENG,27464,small
+"Cleckheaton, ENG",Cleckheaton,ENG,27393,small
+"Longton, ENG",Longton,ENG,27214,small
+"Haverhill, ENG",Haverhill,ENG,27041,small
+"Maghull, ENG",Maghull,ENG,26997,small
+"Aldridge, ENG",Aldridge,ENG,26896,small
+"Stalybridge, ENG",Stalybridge,ENG,26830,small
+"Highbury, ENG",Highbury,ENG,26664,small
+"Acocks Green, ENG",Acocks Green,ENG,26635,small
+"East Grinstead, ENG",East Grinstead,ENG,26523,small
+"Flint, WLS",Flint,WLS,26442,small
+"Newton Aycliffe, ENG",Newton Aycliffe,ENG,26415,small
+"Ashton in Makerfield, ENG",Ashton in Makerfield,ENG,26380,small
+"Portishead, ENG",Portishead,ENG,26355,small
+"Westhoughton, ENG",Westhoughton,ENG,26260,small
+"Fleetwood, ENG",Fleetwood,ENG,26232,small
+"Frome, ENG",Frome,ENG,26203,small
+"Congleton, ENG",Congleton,ENG,26178,small
+"Rugeley, ENG",Rugeley,ENG,26156,small
+"Camden Town, ENG",Camden Town,ENG,26122,small
+"Bishop Auckland, ENG",Bishop Auckland,ENG,26050,small
+"Northolt, ENG",Northolt,ENG,26000,small
+"Rhyl, WLS",Rhyl,WLS,25874,small
+"Hertford, ENG",Hertford,ENG,25847,small
+"Wilmslow, ENG",Wilmslow,ENG,25725,small
+"Staveley, ENG",Staveley,ENG,25719,small
+"Coleraine, NIR",Coleraine,NIR,25681,small
+"Farnworth, ENG",Farnworth,ENG,25680,small
+"Clydebank, SCT",Clydebank,SCT,25620,small
+"New Milton, ENG",New Milton,ENG,25546,small
+"Coulsdon, ENG",Coulsdon,ENG,25530,small
+"Crowthorne, ENG",Crowthorne,ENG,25522,small
+"Hawarden, WLS",Hawarden,WLS,25513,small
+"Hornchurch, ENG",Hornchurch,ENG,25470,small
+"Thatcham, ENG",Thatcham,ENG,25464,small
+"Saddleworth, ENG",Saddleworth,ENG,25441,small
+"Rickmansworth, ENG",Rickmansworth,ENG,25413,small
+"Pudsey, ENG",Pudsey,ENG,25393,small
+"Rhosllannerchrugog, WLS",Rhosllannerchrugog,WLS,25362,small
+"Witham, ENG",Witham,ENG,25353,small
+"Blackheath, ENG",Blackheath,ENG,25116,small
+"Elgin, SCT",Elgin,SCT,25040,small
+"Isleworth, ENG",Isleworth,ENG,25008,small
+"Hindley, ENG",Hindley,ENG,25001,small
+"Pitsea, ENG",Pitsea,ENG,25000,small
+"Chalk Farm, ENG",Chalk Farm,ENG,24977,small
+"Newport, ENG",Newport,ENG,24884,small
+"Skegness, ENG",Skegness,ENG,24876,small
+"Herne Bay, ENG",Herne Bay,ENG,24875,small
+"Selby, ENG",Selby,ENG,24859,small
+"Thetford, ENG",Thetford,ENG,24833,small
+"Market Harborough, ENG",Market Harborough,ENG,24779,small
+"Newton-le-Willows, ENG",Newton-le-Willows,ENG,24642,small
+"Vale of Leven, SCT",Vale of Leven,SCT,24640,small
+"Felixstowe, ENG",Felixstowe,ENG,24521,small
+"St Austell, ENG",St Austell,ENG,24360,small
+"Renfrew, SCT",Renfrew,SCT,24270,small
+"Plymstock, ENG",Plymstock,ENG,24103,small
+"Ryde, ENG",Ryde,ENG,24096,small
+"Ormskirk, ENG",Ormskirk,ENG,24073,small
+"Golborne, ENG",Golborne,ENG,24021,small
+"Gosforth, ENG",Gosforth,ENG,23975,small
+"Huntingdon, ENG",Huntingdon,ENG,23937,small
+"Sudbury, ENG",Sudbury,ENG,23912,small
+"Oadby, ENG",Oadby,ENG,23849,small
+"Droitwich, ENG",Droitwich,ENG,23834,small
+"New Malden, ENG",New Malden,ENG,23818,small
+"Ammanford, WLS",Ammanford,WLS,23709,small
+"Yate, ENG",Yate,ENG,23703,small
+"Droylsden, ENG",Droylsden,ENG,23689,small
+"Bishopbriggs, SCT",Bishopbriggs,SCT,23680,small
+"Arbroath, SCT",Arbroath,SCT,23640,small
+"Musselburgh, SCT",Musselburgh,SCT,23620,small
+"Bathgate, SCT",Bathgate,SCT,23600,small
+"Hanworth, ENG",Hanworth,ENG,23563,small
+"Whitefield, ENG",Whitefield,ENG,23545,small
+"Lofthouse, ENG",Lofthouse,ENG,23458,small
+"Penarth, WLS",Penarth,WLS,23437,small
+"Belper, ENG",Belper,ENG,23417,small
+"Hailsham, ENG",Hailsham,ENG,23411,small
+"Maldon, ENG",Maldon,ENG,23380,small
+"Formby, ENG",Formby,ENG,23329,small
+"Burnham-on-Sea, ENG",Burnham-on-Sea,ENG,23325,small
+"Broadstairs, ENG",Broadstairs,ENG,23283,small
+"Heanor, ENG",Heanor,ENG,23122,small
+"Chapeltown, ENG",Chapeltown,ENG,23056,small
+"Truro, ENG",Truro,ENG,23041,small
+"Faversham, ENG",Faversham,ENG,23024,small
+"Rawtenstall, ENG",Rawtenstall,ENG,23000,small
+"Litherland, ENG",Litherland,ENG,22971,small
+"Whitehaven, ENG",Whitehaven,ENG,22945,small
+"Swinton, ENG",Swinton,ENG,22931,small
+"Waltham Abbey, ENG",Waltham Abbey,ENG,22858,small
+"Royton, ENG",Royton,ENG,22848,small
+"Walton-on-Thames, ENG",Walton-on-Thames,ENG,22834,small
+"Wellington, ENG",Wellington,ENG,22816,small
+"Woodford Green, ENG",Woodford Green,ENG,22803,small
+"Godalming, ENG",Godalming,ENG,22689,small
+"Bartley Green, ENG",Bartley Green,ENG,22670,small
+"Potters Bar, ENG",Potters Bar,ENG,22639,small
+"Seaford, ENG",Seaford,ENG,22584,small
+"Alfreton, ENG",Alfreton,ENG,22550,small
+"South Ockendon, ENG",South Ockendon,ENG,22440,small
+"Kenilworth, ENG",Kenilworth,ENG,22413,small
+"Seaham, ENG",Seaham,ENG,22373,small
+"Thornaby-on-Tees, ENG",Thornaby-on-Tees,ENG,22356,small
+"Tiverton, ENG",Tiverton,ENG,22291,small
+"Retford, ENG",Retford,ENG,22023,small
+"Atherton, ENG",Atherton,ENG,22000,small
+"Heavitree, ENG",Heavitree,ENG,22000,small
+"Berkhamsted, ENG",Berkhamsted,ENG,21997,small
+"Ossett, ENG",Ossett,ENG,21861,small
+"Swanley, ENG",Swanley,ENG,21839,small
+"Reigate, ENG",Reigate,ENG,21820,small
+"Rottingdean, ENG",Rottingdean,ENG,21756,small
+"Amersham, ENG",Amersham,ENG,21731,small
+"Crowborough, ENG",Crowborough,ENG,21688,small
+"Hadley Wood, ENG",Hadley Wood,ENG,21639,small
+"Richmond, ENG",Richmond,ENG,21469,small
+"Old Trafford, ENG",Old Trafford,ENG,21447,small
+"Garston, ENG",Garston,ENG,21403,small
+"Speke, ENG",Speke,ENG,21403,small
+"Darton, ENG",Darton,ENG,21345,small
+"Hebburn, ENG",Hebburn,ENG,21345,small
+"Workington, ENG",Workington,ENG,21275,small
+"Horley, ENG",Horley,ENG,21232,small
+"Cowes, ENG",Cowes,ENG,21226,small
+"Barnes, ENG",Barnes,ENG,21218,small
+"Dukinfield, ENG",Dukinfield,ENG,21155,small
+"Dronfield, ENG",Dronfield,ENG,21124,small
+"Ripley, ENG",Ripley,ENG,21097,small
+"Omagh, NIR",Omagh,NIR,21056,small
+"March, ENG",March,ENG,21051,small
+"Stowmarket, ENG",Stowmarket,ENG,21028,small
+"Clevedon, ENG",Clevedon,ENG,21002,small
+"Maesteg, WLS",Maesteg,WLS,21001,small
+"Guiseley, ENG",Guiseley,ENG,21000,small
+"Notting Hill, ENG",Notting Hill,ENG,21000,small
+"Bordon, ENG",Bordon,ENG,20978,small
+"Caterham, ENG",Caterham,ENG,20957,small
+"Wallington, ENG",Wallington,ENG,20850,small
+"Goole, ENG",Goole,ENG,20810,small
+"Sandhurst, ENG",Sandhurst,ENG,20803,small
+"Harwich, ENG",Harwich,ENG,20723,small
+"Pimlico, ENG",Pimlico,ENG,20709,small
+"Chesham, ENG",Chesham,ENG,20649,small
+"Gerrards Cross, ENG",Gerrards Cross,ENG,20633,small
+"Stamford, ENG",Stamford,ENG,20592,small
+"Stourport-on-Severn, ENG",Stourport-on-Severn,ENG,20586,small
+"Gorseinon, WLS",Gorseinon,WLS,20581,small
+"Ely, ENG",Ely,ENG,20574,small
+"Failsworth, ENG",Failsworth,ENG,20555,small
+"Nailsea, ENG",Nailsea,ENG,20543,small
+"Gainsborough, ENG",Gainsborough,ENG,20537,small
+"Hythe, ENG",Hythe,ENG,20526,small
+"Camborne, ENG",Camborne,ENG,20450,small
+"Risca, WLS",Risca,WLS,20443,small
+"Halewood, ENG",Halewood,ENG,20430,small
+"Alloa, SCT",Alloa,SCT,20390,small
+"Newmarket, ENG",Newmarket,ENG,20384,small
+"Tewkesbury, ENG",Tewkesbury,ENG,20360,small
+"Yateley, ENG",Yateley,ENG,20334,small
+"Wednesbury, ENG",Wednesbury,ENG,20313,small
+"Peterlee, ENG",Peterlee,ENG,20300,small
+"Cirencester, ENG",Cirencester,ENG,20229,small
+"Newquay, ENG",Newquay,ENG,20189,small
+"Hazel Grove, ENG",Hazel Grove,ENG,20170,small
+"Sandown, ENG",Sandown,ENG,20155,small
+"Colne, ENG",Colne,ENG,20118,small
+"Chalfont Saint Peter, ENG",Chalfont Saint Peter,ENG,20059,small
+"Buxton, ENG",Buxton,ENG,20048,small
+"Ampthill, ENG",Ampthill,ENG,20026,small
+"Bowthorpe, ENG",Bowthorpe,ENG,20000,small
+"Hampton, ENG",Hampton,ENG,20000,small
+"Kempston Hardwick, ENG",Kempston Hardwick,ENG,20000,small
+"Kingswinford, ENG",Kingswinford,ENG,20000,small
+"Portslade, ENG",Portslade,ENG,20000,small
+"Dumbarton, SCT",Dumbarton,SCT,19950,small
+"Poulton-le-Fylde, ENG",Poulton-le-Fylde,ENG,19914,small
+"Brough, ENG",Brough,ENG,19904,small
+"Kempston, ENG",Kempston,ENG,19873,small
+"Penzance, ENG",Penzance,ENG,19872,small
+"Dinnington, ENG",Dinnington,ENG,19860,small
+"Bellshill, SCT",Bellshill,SCT,19700,small
+"Antrim, NIR",Antrim,NIR,19661,small
+"Soho, ENG",Soho,ENG,19634,small
+"Kirkintilloch, SCT",Kirkintilloch,SCT,19630,small
+"Norris Green, ENG",Norris Green,ENG,19610,small
+"Keynsham, ENG",Keynsham,ENG,19603,small
+"Earl Shilton, ENG",Earl Shilton,ENG,19578,small
+"Adwick le Street, ENG",Adwick le Street,ENG,19481,small
+"Weybridge, ENG",Weybridge,ENG,19463,small
+"Blackwall, ENG",Blackwall,ENG,19461,small
+"Irlam, ENG",Irlam,ENG,19442,small
+"Chessington, ENG",Chessington,ENG,19433,small
+"Alton, ENG",Alton,ENG,19425,small
+"Liversedge, ENG",Liversedge,ENG,19420,small
+"Leek, ENG",Leek,ENG,19385,small
+"Melksham, ENG",Melksham,ENG,19357,small
+"Horsforth, ENG",Horsforth,ENG,19350,small
+"Clydach, WLS",Clydach,WLS,19307,small
+"East Dereham, ENG",East Dereham,ENG,19256,small
+"Great Wyrley, ENG",Great Wyrley,ENG,19193,small
+"Yarm, ENG",Yarm,ENG,19184,small
+"Shoreham-by-Sea, ENG",Shoreham-by-Sea,ENG,19175,small
+"Pinner, ENG",Pinner,ENG,19158,small
+"Prestatyn, WLS",Prestatyn,WLS,19085,small
+"Peterhead, SCT",Peterhead,SCT,19060,small
+"Hook, ENG",Hook,ENG,18973,small
+"Nether Edge, ENG",Nether Edge,ENG,18890,small
+"Humberstone, ENG",Humberstone,ENG,18854,small
+"South Elmsall, ENG",South Elmsall,ENG,18835,small
+"Golders Green, ENG",Golders Green,ENG,18818,small
+"Mirfield, ENG",Mirfield,ENG,18800,small
+"Emsworth, ENG",Emsworth,ENG,18777,small
+"Aberystwyth, WLS",Aberystwyth,WLS,18749,small
+"Oswestry, ENG",Oswestry,ENG,18743,small
+"Horwich, ENG",Horwich,ENG,18696,small
+"Lancing, ENG",Lancing,ENG,18692,small
+"Kirkdale, ENG",Kirkdale,ENG,18657,small
+"Eastwood, ENG",Eastwood,ENG,18612,small
+"Peacehaven, ENG",Peacehaven,ENG,18579,small
+"East Molesey, ENG",East Molesey,ENG,18565,small
+"West Molesey, ENG",West Molesey,ENG,18565,small
+"Southsea, ENG",Southsea,ENG,18514,small
+"Isle of Lewis, SCT",Isle of Lewis,SCT,18500,small
+"Wealdstone, ENG",Wealdstone,ENG,18500,small
+"Rawmarsh, ENG",Rawmarsh,ENG,18498,small
+"Bedlington, ENG",Bedlington,ENG,18470,small
+"Uckfield, ENG",Uckfield,ENG,18452,small
+"Larne, NIR",Larne,NIR,18421,small
+"Saint Andrews, SCT",Saint Andrews,SCT,18410,small
+"Mansfield Woodhouse, ENG",Mansfield Woodhouse,ENG,18330,small
+"Bangor, WLS",Bangor,WLS,18322,small
+"Bonnyrigg, SCT",Bonnyrigg,SCT,18320,small
+"Hadleigh, ENG",Hadleigh,ENG,18300,small
+"Marlow, ENG",Marlow,ENG,18261,small
+"Fulwood, ENG",Fulwood,ENG,18233,small
+"Chapel Allerton, ENG",Chapel Allerton,ENG,18206,small
+"Heckmondwike, ENG",Heckmondwike,ENG,18149,small
+"Brymbo, WLS",Brymbo,WLS,18111,small
+"East Barnet, ENG",East Barnet,ENG,18100,small
+"Bingley, ENG",Bingley,ENG,18040,small
+"Dalserf, SCT",Dalserf,SCT,17985,small
+"Hedge End, ENG",Hedge End,ENG,17978,small
+"Sandbach, ENG",Sandbach,ENG,17976,small
+"New Mills, ENG",New Mills,ENG,17968,small
+"Ascot, ENG",Ascot,ENG,17899,small
+"Barrhead, SCT",Barrhead,SCT,17890,small
+"Manchester City Centre, ENG",Manchester City Centre,ENG,17861,small
+"Glossop, ENG",Glossop,ENG,17825,small
+"Spennymoor, ENG",Spennymoor,ENG,17766,small
+"Dorking, ENG",Dorking,ENG,17747,small
+"Amersham on the Hill, ENG",Amersham on the Hill,ENG,17719,small
+"Abbey Wood, ENG",Abbey Wood,ENG,17700,small
+"Moreton, ENG",Moreton,ENG,17670,small
+"Biddulph, ENG",Biddulph,ENG,17669,small
+"Bishopstoke, ENG",Bishopstoke,ENG,17667,small
+"Ferndown, ENG",Ferndown,ENG,17650,small
+"Bethnal Green, ENG",Bethnal Green,ENG,17590,small
+"Ware, ENG",Ware,ENG,17576,small
+"Maltby, ENG",Maltby,ENG,17513,small
+"Bayswater, ENG",Bayswater,ENG,17500,small
+"Warminster, ENG",Warminster,ENG,17490,small
+"Walton-on-the-Naze, ENG",Walton-on-the-Naze,ENG,17458,small
+"Louth, ENG",Louth,ENG,17382,small
+"Gelligaer, WLS",Gelligaer,WLS,17376,small
+"Sleaford, ENG",Sleaford,ENG,17359,small
+"Haydock, ENG",Haydock,ENG,17333,small
+"Lewes, ENG",Lewes,ENG,17297,small
+"Mountsorrel, ENG",Mountsorrel,ENG,17297,small
+"Thorne, ENG",Thorne,ENG,17295,small
+"Haslemere, ENG",Haslemere,ENG,17279,small
+"Calne, ENG",Calne,ENG,17274,small
+"Evington, ENG",Evington,ENG,17268,small
+"Friern Barnet, ENG",Friern Barnet,ENG,17250,small
+"Nantwich, ENG",Nantwich,ENG,17226,small
+"Bramhall, ENG",Bramhall,ENG,17195,small
+"Glen Parva, ENG",Glen Parva,ENG,17189,small
+"Harlesden, ENG",Harlesden,ENG,17162,small
+"Primrose Place, ENG",Primrose Place,ENG,17161,small
+"Romsey, ENG",Romsey,ENG,17161,small
+"Brockley, ENG",Brockley,ENG,17156,small
+"Blantyre, SCT",Blantyre,SCT,17090,small
+"Ramsbottom, ENG",Ramsbottom,ENG,17067,small
+"Bredbury, ENG",Bredbury,ENG,17040,small
+"Heysham, ENG",Heysham,ENG,17016,small
+"Westbury, ENG",Westbury,ENG,16989,small
+"Guisborough, ENG",Guisborough,ENG,16979,small
+"Wath upon Dearne, ENG",Wath upon Dearne,ENG,16964,small
+"Frinton-on-Sea, ENG",Frinton-on-Sea,ENG,16941,small
+"Bodmin, ENG",Bodmin,ENG,16909,small
+"Hayling Island, ENG",Hayling Island,ENG,16887,small
+"Dorchester, ENG",Dorchester,ENG,16879,small
+"Braunstone, ENG",Braunstone,ENG,16850,small
+"Devizes, ENG",Devizes,ENG,16834,small
+"Northallerton, ENG",Northallerton,ENG,16832,small
+"Saint Ives, ENG",Saint Ives,ENG,16815,small
+"Longfield, ENG",Longfield,ENG,16808,small
+"South Ruislip, ENG",South Ruislip,ENG,16800,small
+"High Blantyre, SCT",High Blantyre,SCT,16739,small
+"Rochford, ENG",Rochford,ENG,16739,small
+"Plumstead, ENG",Plumstead,ENG,16736,small
+"Cobham, ENG",Cobham,ENG,16724,small
+"Hale, ENG",Hale,ENG,16715,small
+"Penrith, ENG",Penrith,ENG,16700,small
+"Brixham, ENG",Brixham,ENG,16693,small
+"Whickham, ENG",Whickham,ENG,16625,small
+"Saffron Walden, ENG",Saffron Walden,ENG,16610,small
+"Biggleswade, ENG",Biggleswade,ENG,16551,small
+"Kensington, ENG",Kensington,ENG,16522,small
+"South Norwood, ENG",South Norwood,ENG,16518,small
+"Cowley, ENG",Cowley,ENG,16500,small
+"Harringay, ENG",Harringay,ENG,16500,small
+"Norbury, ENG",Norbury,ENG,16476,small
+"Enfield Lock, ENG",Enfield Lock,ENG,16469,small
+"Nigg, SCT",Nigg,SCT,16400,small
+"Fazakerley, ENG",Fazakerley,ENG,16374,small
+"Ripon, ENG",Ripon,ENG,16363,small
+"Hartley, ENG",Hartley,ENG,16302,small
+"Tooting, ENG",Tooting,ENG,16239,small
+"Stepney, ENG",Stepney,ENG,16238,small
+"Banbridge, NIR",Banbridge,NIR,16173,small
+"Penicuik, SCT",Penicuik,SCT,16150,small
+"Roehampton, ENG",Roehampton,ENG,16132,small
+"Grangemouth, SCT",Grangemouth,SCT,16120,small
+"Kilwinning, SCT",Kilwinning,SCT,16100,small
+"Ryton, ENG",Ryton,ENG,16093,small
+"Upper Norwood, ENG",Upper Norwood,ENG,16082,small
+"Worcester Park, ENG",Worcester Park,ENG,16031,small
+"Viewpark, SCT",Viewpark,SCT,16020,small
+"Longsight, ENG",Longsight,ENG,16007,small
+"Basford, ENG",Basford,ENG,16000,small
+"Limehouse, ENG",Limehouse,ENG,15986,small
+"Broxburn, SCT",Broxburn,SCT,15970,small
+"Seven Sisters, ENG",Seven Sisters,ENG,15968,small
+"Chertsey, ENG",Chertsey,ENG,15967,small
+"Kippax, ENG",Kippax,ENG,15965,small
+"Ealing Common, ENG",Ealing Common,ENG,15945,small
+"Conisbrough, ENG",Conisbrough,ENG,15934,small
+"Johnstone, SCT",Johnstone,SCT,15930,small
+"Carmarthen, WLS",Carmarthen,WLS,15854,small
+"Hoyland Nether, ENG",Hoyland Nether,ENG,15842,small
+"Tadley, ENG",Tadley,ENG,15836,small
+"Swanscombe, ENG",Swanscombe,ENG,15801,small
+"Royston, ENG",Royston,ENG,15781,small
+"Fort William, SCT",Fort William,SCT,15757,small
+"New Cross, ENG",New Cross,ENG,15756,small
+"Hunts Cross, ENG",Hunts Cross,ENG,15740,small
+"Baildon, ENG",Baildon,ENG,15710,small
+"Carterton, ENG",Carterton,ENG,15680,small
+"Porthcawl, WLS",Porthcawl,WLS,15672,small
+"Ponders End, ENG",Ponders End,ENG,15664,small
+"Elland, ENG",Elland,ENG,15625,small
+"Perry Vale, ENG",Perry Vale,ENG,15618,small
+"Belle Vale, ENG",Belle Vale,ENG,15613,small
+"Chislehurst, ENG",Chislehurst,ENG,15600,small
+"Queenstown, ENG",Queenstown,ENG,15599,small
+"Old Swan, ENG",Old Swan,ENG,15596,small
+"Saltash, ENG",Saltash,ENG,15566,small
+"Earlsfield, ENG",Earlsfield,ENG,15562,small
+"Wimborne Minster, ENG",Wimborne Minster,ENG,15552,small
+"West Ham, ENG",West Ham,ENG,15551,small
+"Allerton, ENG",Allerton,ENG,15540,small
+"Erskine, SCT",Erskine,SCT,15530,small
+"Wombwell, ENG",Wombwell,ENG,15518,small
+"Furzedown, ENG",Furzedown,ENG,15504,small
+"South Hayling, ENG",South Hayling,ENG,15485,small
+"Blackwood, WLS",Blackwood,WLS,15476,small
+"Stapleford, ENG",Stapleford,ENG,15453,small
+"Llandudno, WLS",Llandudno,WLS,15371,small
+"Latchmere, ENG",Latchmere,ENG,15358,small
+"Neston, ENG",Neston,ENG,15352,small
+"Manor Park, ENG",Manor Park,ENG,15318,small
+"Orpington, ENG",Orpington,ENG,15248,small
+"Haslingden, ENG",Haslingden,ENG,15204,small
+"West Ealing, ENG",West Ealing,ENG,15169,small
+"Palmers Green, ENG",Palmers Green,ENG,15162,small
+"Totteridge, ENG",Totteridge,ENG,15159,small
+"Blaydon-on-Tyne, ENG",Blaydon-on-Tyne,ENG,15155,small
+"Sinfin, ENG",Sinfin,ENG,15128,small
+"Shadwell, ENG",Shadwell,ENG,15110,small
+"Mexborough, ENG",Mexborough,ENG,15079,small
+"Newport Pagnell, ENG",Newport Pagnell,ENG,15067,small
+"Tottenham Hale, ENG",Tottenham Hale,ENG,15064,small
+"Larkhall, SCT",Larkhall,SCT,15030,small
+"Cleveleys, ENG",Cleveleys,ENG,15000,small
+"Darras Hall, ENG",Darras Hall,ENG,15000,small
+"Dursley, ENG",Dursley,ENG,14992,small
+"Addlestone, ENG",Addlestone,ENG,14978,small
+"Petersfield, ENG",Petersfield,ENG,14974,small
+"Kenley, ENG",Kenley,ENG,14966,small
+"Matlock, ENG",Matlock,ENG,14956,small
+"Troon, SCT",Troon,SCT,14950,small
+"Crofton Park, ENG",Crofton Park,ENG,14937,small
+"Teignmouth, ENG",Teignmouth,ENG,14932,small
+"Brynmawr, WLS",Brynmawr,WLS,14924,small
+"Kensal Green, ENG",Kensal Green,ENG,14915,small
+"Headstone, ENG",Headstone,ENG,14900,small
+"Prestwick, SCT",Prestwick,SCT,14880,small
+"Whitechapel, ENG",Whitechapel,ENG,14862,small
+"Lymington, ENG",Lymington,ENG,14858,small
+"Tredegar, WLS",Tredegar,WLS,14855,small
+"Forest Hill, ENG",Forest Hill,ENG,14854,small
+"Bromborough, ENG",Bromborough,ENG,14850,small
+"Bo'ness, SCT",Bo'ness,SCT,14840,small
+"Garforth, ENG",Garforth,ENG,14838,small
+"Portswood, ENG",Portswood,ENG,14831,small
+"Hadley, ENG",Hadley,ENG,14829,small
+"Ilkley, ENG",Ilkley,ENG,14809,small
+"Armagh, NIR",Armagh,NIR,14801,small
+"Clitheroe, ENG",Clitheroe,ENG,14765,small
+"Balham, ENG",Balham,ENG,14751,small
+"Knaresborough, ENG",Knaresborough,ENG,14740,small
+"Thornton Heath, ENG",Thornton Heath,ENG,14669,small
+"Otley, ENG",Otley,ENG,14668,small
+"Inverurie, SCT",Inverurie,SCT,14660,small
+"St. Ann's, ENG",St. Ann's,ENG,14638,small
+"Skipton, ENG",Skipton,ENG,14623,small
+"Ingleby Greenhow, ENG",Ingleby Greenhow,ENG,14608,small
+"Haverfordwest, WLS",Haverfordwest,WLS,14596,small
+"Lee, ENG",Lee,ENG,14573,small
+"Clayton-le-Woods, ENG",Clayton-le-Woods,ENG,14528,small
+"Ladywell, ENG",Ladywell,ENG,14515,small
+"Chelsfield, ENG",Chelsfield,ENG,14507,small
+"Enniskillen, NIR",Enniskillen,NIR,14472,small
+"Southgate, ENG",Southgate,ENG,14454,small
+"Croxteth, ENG",Croxteth,ENG,14432,small
+"Northumberland Park, ENG",Northumberland Park,ENG,14429,small
+"Prenton, ENG",Prenton,ENG,14429,small
+"Llantrisant, WLS",Llantrisant,WLS,14422,small
+"Canford Heath, ENG",Canford Heath,ENG,14418,small
+"Morpeth, ENG",Morpeth,ENG,14403,small
+"Hetton-Le-Hole, ENG",Hetton-Le-Hole,ENG,14402,small
+"Charlton, ENG",Charlton,ENG,14385,small
+"Llantwit Major, WLS",Llantwit Major,WLS,14384,small
+"Mildenhall, ENG",Mildenhall,ENG,14382,small
+"West Drayton, ENG",West Drayton,ENG,14370,small
+"Pinxton, ENG",Pinxton,ENG,14357,small
+"Knotty Ash, ENG",Knotty Ash,ENG,14355,small
+"Poynton, ENG",Poynton,ENG,14351,small
+"Harrow Weald, ENG",Harrow Weald,ENG,14300,small
+"Kidbrooke, ENG",Kidbrooke,ENG,14300,small
+"Didsbury, ENG",Didsbury,ENG,14292,small
+"Chard, ENG",Chard,ENG,14287,small
+"West Wickham, ENG",West Wickham,ENG,14276,small
+"Wavertree, ENG",Wavertree,ENG,14262,small
+"Stone, ENG",Stone,ENG,14258,small
+"Bishops Cleeve, ENG",Bishops Cleeve,ENG,14231,small
+"Port Glasgow, SCT",Port Glasgow,SCT,14200,small
+"Strabane, NIR",Strabane,NIR,14198,small
+"Tilbury, ENG",Tilbury,ENG,14185,small
+"Leyton, ENG",Leyton,ENG,14184,small
+"Featherstone, ENG",Featherstone,ENG,14175,small
+"Fallowfield, ENG",Fallowfield,ENG,14132,small
+"Ringwood, ENG",Ringwood,ENG,14084,small
+"King's Cross, ENG",King's Cross,ENG,14082,small
+"Uttoxeter, ENG",Uttoxeter,ENG,14014,small
+"New Barnet, ENG",New Barnet,ENG,14000,small
+"Ryhope, ENG",Ryhope,ENG,14000,small
+"Dundonald, NIR",Dundonald,NIR,13985,small
+"Whitchurch, WLS",Whitchurch,WLS,13974,small
+"Forfar, SCT",Forfar,SCT,13970,small
+"Bourne, ENG",Bourne,ENG,13961,small
+"Hockley, ENG",Hockley,ENG,13919,small
+"Bickley, ENG",Bickley,ENG,13904,small
+"Beccles, ENG",Beccles,ENG,13868,small
+"Woolston, ENG",Woolston,ENG,13852,small
+"Leicester Forest East, ENG",Leicester Forest East,ENG,13846,small
+"West Derby, ENG",West Derby,ENG,13837,small
+"Carluke, SCT",Carluke,SCT,13810,small
+"Littleborough, ENG",Littleborough,ENG,13807,small
+"Knottingley, ENG",Knottingley,ENG,13804,small
+"Beaconsfield, ENG",Beaconsfield,ENG,13797,small
+"Rotherhithe, ENG",Rotherhithe,ENG,13743,small
+"Gipsy Hill, ENG",Gipsy Hill,ENG,13712,small
+"Burnage, ENG",Burnage,ENG,13706,small
+"Pyle, WLS",Pyle,WLS,13701,small
+"World's End, ENG",World's End,ENG,13700,small
+"Abergavenny, WLS",Abergavenny,WLS,13695,small
+"Mayfield, SCT",Mayfield,SCT,13690,small
+"Childwall, ENG",Childwall,ENG,13640,small
+"Whiston, ENG",Whiston,ENG,13629,small
+"Ickenham, ENG",Ickenham,ENG,13600,small
+"Kidlington, ENG",Kidlington,ENG,13600,small
+"Middlewich, ENG",Middlewich,ENG,13595,small
+"Milford Haven, WLS",Milford Haven,WLS,13582,small
+"Market Deeping, ENG",Market Deeping,ENG,13574,small
+"Kirk Sandall, ENG",Kirk Sandall,ENG,13572,small
+"Wetherby, ENG",Wetherby,ENG,13572,small
+"Rosyth, SCT",Rosyth,SCT,13570,small
+"The Boldons, ENG",The Boldons,ENG,13567,small
+"Stoke Gifford, ENG",Stoke Gifford,ENG,13560,small
+"Hawick, SCT",Hawick,SCT,13512,small
+"Wombourne, ENG",Wombourne,ENG,13511,small
+"Shepshed, ENG",Shepshed,ENG,13505,small
+"Croxley Green, ENG",Croxley Green,ENG,13500,small
+"Blacon, ENG",Blacon,ENG,13495,small
+"Ashtead, ENG",Ashtead,ENG,13494,small
+"Mossend, SCT",Mossend,SCT,13480,small
+"Little Hulton, ENG",Little Hulton,ENG,13469,small
+"Chafford Hundred, ENG",Chafford Hundred,ENG,13466,small
+"Oxted, ENG",Oxted,ENG,13452,small
+"Brownhills, ENG",Brownhills,ENG,13441,small
+"Oakwood, ENG",Oakwood,ENG,13419,small
+"Chaddesden, ENG",Chaddesden,ENG,13413,small
+"Bargoed, WLS",Bargoed,WLS,13412,small
+"Corsham, ENG",Corsham,ENG,13369,small
+"Verwood, ENG",Verwood,ENG,13360,small
+"Alsager, ENG",Alsager,ENG,13347,small
+"Broxbourne, ENG",Broxbourne,ENG,13298,small
+"Churchdown, ENG",Churchdown,ENG,13287,small
+"Chelmsley Wood, ENG",Chelmsley Wood,ENG,13278,small
+"Streetly, ENG",Streetly,ENG,13251,small
+"Sheerness, ENG",Sheerness,ENG,13249,small
+"Dingle, ENG",Dingle,ENG,13246,small
+"Bolton upon Dearne, ENG",Bolton upon Dearne,ENG,13236,small
+"Helensburgh, SCT",Helensburgh,SCT,13230,small
+"Whitby, ENG",Whitby,ENG,13213,small
+"Rustington, ENG",Rustington,ENG,13210,small
+"Knutsford, ENG",Knutsford,ENG,13191,small
+"Holywood, NIR",Holywood,NIR,13109,small
+"Wantage, ENG",Wantage,ENG,13106,small
+"Driffield, ENG",Driffield,ENG,13080,small
+"Goodmayes, ENG",Goodmayes,ENG,13069,small
+"Stocksbridge, ENG",Stocksbridge,ENG,13069,small
+"Bacup, ENG",Bacup,ENG,13047,small
+"Abbey Road, ENG",Abbey Road,ENG,13043,small
+"Osterley, ENG",Osterley,ENG,13031,small
+"Holborn, ENG",Holborn,ENG,13023,small
+"Brackley, ENG",Brackley,ENG,13018,small
+"North Walsham, ENG",North Walsham,ENG,13007,small
+"Broadfield, ENG",Broadfield,ENG,13000,small
+"Midsomer Norton, ENG",Midsomer Norton,ENG,13000,small
+"Flitwick, ENG",Flitwick,ENG,12983,small
+"Marple, ENG",Marple,ENG,12970,small
+"Cinderford, ENG",Cinderford,ENG,12942,small
+"Woolton, ENG",Woolton,ENG,12921,small
+"Armthorpe, ENG",Armthorpe,ENG,12911,small
+"Street, ENG",Street,ENG,12911,small
+"Buckingham, ENG",Buckingham,ENG,12890,small
+"Chilwell, ENG",Chilwell,ENG,12864,small
+"Nelson, WLS",Nelson,WLS,12857,small
+"Newhaven, ENG",Newhaven,ENG,12854,small
+"Cheetham Hill, ENG",Cheetham Hill,ENG,12846,small
+"Linlithgow, SCT",Linlithgow,SCT,12840,small
+"Milngavie, SCT",Milngavie,SCT,12840,small
+"West Watford, ENG",West Watford,ENG,12800,small
+"Sanderstead, ENG",Sanderstead,ENG,12777,small
+"Queen's Park, ENG",Queen's Park,ENG,12756,small
+"Whittlesey, ENG",Whittlesey,ENG,12745,small
+"Frimley, ENG",Frimley,ENG,12739,small
+"Hurstpierpoint, ENG",Hurstpierpoint,ENG,12730,small
+"Armadale, SCT",Armadale,SCT,12720,small
+"Dalkeith, SCT",Dalkeith,SCT,12720,small
+"Portland, ENG",Portland,ENG,12710,small
+"Tavistock, ENG",Tavistock,ENG,12675,small
+"Hornsey, ENG",Hornsey,ENG,12659,small
+"Bridgnorth, ENG",Bridgnorth,ENG,12657,small
+"Lees, ENG",Lees,ENG,12630,small
+"Barkingside, ENG",Barkingside,ENG,12609,small
+"Batchworth, ENG",Batchworth,ENG,12600,small
+"Fraserburgh, SCT",Fraserburgh,SCT,12570,small
+"Sidmouth, ENG",Sidmouth,ENG,12569,small
+"Mablethorpe, ENG",Mablethorpe,ENG,12531,small
+"Burnham, ENG",Burnham,ENG,12500,small
+"Rainham, ENG",Rainham,ENG,12482,small
+"Hartshill, ENG",Hartshill,ENG,12479,small
+"Brixton Hill, ENG",Brixton Hill,ENG,12458,small
+"Harold Wood, ENG",Harold Wood,ENG,12443,small
+"Hillingdon, ENG",Hillingdon,ENG,12403,small
+"Ashby-de-la-Zouch, ENG",Ashby-de-la-Zouch,ENG,12370,small
+"Treharris, WLS",Treharris,WLS,12352,small
+"Cranford, ENG",Cranford,ENG,12330,small
+"East Dulwich, ENG",East Dulwich,ENG,12321,small
+"Henlow, ENG",Henlow,ENG,12320,small
+"Hollinwood, ENG",Hollinwood,ENG,12310,small
+"Bridport, ENG",Bridport,ENG,12295,small
+"Crystal Palace, ENG",Crystal Palace,ENG,12255,small
+"Chigwell, ENG",Chigwell,ENG,12250,small
+"Saltcoats, SCT",Saltcoats,SCT,12250,small
+"Birstall, ENG",Birstall,ENG,12216,small
+"Marylebone, ENG",Marylebone,ENG,12157,small
+"Honiton, ENG",Honiton,ENG,12154,small
+"Westhill, SCT",Westhill,SCT,12110,small
+"Edgwarebury, ENG",Edgwarebury,ENG,12100,small
+"Tidworth, ENG",Tidworth,ENG,12089,small
+"Prudhoe, ENG",Prudhoe,ENG,12075,small
+"Canonbury, ENG",Canonbury,ENG,12072,small
+"Giffnock, SCT",Giffnock,SCT,12070,small
+"Elm Park, ENG",Elm Park,ENG,12048,small
+"Berwick-Upon-Tweed, ENG",Berwick-Upon-Tweed,ENG,12043,small
+"Mossley Hill, ENG",Mossley Hill,ENG,12041,small
+"Cowdenbeath, SCT",Cowdenbeath,SCT,12030,small
+"Emerson Park, ENG",Emerson Park,ENG,11977,small
+"St. Helier, ENG",St. Helier,ENG,11949,small
+"Dungannon, NIR",Dungannon,NIR,11935,small
+"Tring, ENG",Tring,ENG,11929,small
+"Chorleywood, ENG",Chorleywood,ENG,11917,small
+"Tranent, SCT",Tranent,SCT,11910,small
+"Halstead, ENG",Halstead,ENG,11906,small
+"Cudworth, ENG",Cudworth,ENG,11903,small
+"Chepstow, WLS",Chepstow,WLS,11900,small
+"Haxby, ENG",Haxby,ENG,11894,small
+"Barnham, ENG",Barnham,ENG,11881,small
+"Snaresbrook, ENG",Snaresbrook,ENG,11868,small
+"Codsall, ENG",Codsall,ENG,11860,small
+"Ivybridge, ENG",Ivybridge,ENG,11851,small
+"Catterick Garrison, ENG",Catterick Garrison,ENG,11804,small
+"Northwood Hills, ENG",Northwood Hills,ENG,11800,small
+"Market Drayton, ENG",Market Drayton,ENG,11773,small
+"Stroud Green, ENG",Stroud Green,ENG,11758,small
+"Minehead, ENG",Minehead,ENG,11757,small
+"Buckhurst Hill, ENG",Buckhurst Hill,ENG,11755,small
+"Bolsover, ENG",Bolsover,ENG,11754,small
+"Cross Hills, ENG",Cross Hills,ENG,11731,small
+"Montrose, SCT",Montrose,SCT,11730,small
+"Charlton Kings, ENG",Charlton Kings,ENG,11700,small
+"Blandford Forum, ENG",Blandford Forum,ENG,11694,small
+"Todmorden, ENG",Todmorden,ENG,11690,small
+"Thornbury, ENG",Thornbury,ENG,11687,small
+"Westbourne, ENG",Westbourne,ENG,11686,small
+"Church Street, ENG",Church Street,ENG,11673,small
+"Maida Hill, ENG",Maida Hill,ENG,11660,small
+"Sandy, ENG",Sandy,ENG,11657,small
+"Helston, ENG",Helston,ENG,11611,small
+"Regent's Park, ENG",Regent's Park,ENG,11610,small
+"Lymm, ENG",Lymm,ENG,11608,small
+"Sunninghill, ENG",Sunninghill,ENG,11603,small
+"Belsize Park, ENG",Belsize Park,ENG,11600,small
+"Wallingford, ENG",Wallingford,ENG,11600,small
+"Bishopsworth, ENG",Bishopsworth,ENG,11576,small
+"Belgrave, ENG",Belgrave,ENG,11558,small
+"Wanstead, ENG",Wanstead,ENG,11543,small
+"West End, ENG",West End,ENG,11543,small
+"Syston, ENG",Syston,ENG,11508,small
+"Henley-on-Thames, ENG",Henley-on-Thames,ENG,11494,small
+"Whitburn, SCT",Whitburn,SCT,11490,small
+"Great Harwood, ENG",Great Harwood,ENG,11467,small
+"Kew, ENG",Kew,ENG,11436,small
+"Holyhead, WLS",Holyhead,WLS,11431,small
+"Cheadle, ENG",Cheadle,ENG,11404,small
+"Hexham, ENG",Hexham,ENG,11388,small
+"Harrow Road, ENG",Harrow Road,ENG,11381,small
+"Great Bookham, ENG",Great Bookham,ENG,11375,small
+"Pelsall, ENG",Pelsall,ENG,11371,small
+"Rhiwbina, WLS",Rhiwbina,WLS,11369,small
+"Crumpsall, ENG",Crumpsall,ENG,11363,small
+"Newtown, WLS",Newtown,WLS,11362,small
+"Kingsteignton, ENG",Kingsteignton,ENG,11360,small
+"Ulverston, ENG",Ulverston,ENG,11356,small
+"Highams Park, ENG",Highams Park,ENG,11355,small
+"Rastrick, ENG",Rastrick,ENG,11351,small
+"Padiham, ENG",Padiham,ENG,11338,small
+"Thame, ENG",Thame,ENG,11329,small
+"Timperley, ENG",Timperley,ENG,11323,small
+"Dawlish, ENG",Dawlish,ENG,11312,small
+"Carnoustie, SCT",Carnoustie,SCT,11310,small
+"Northwood, ENG",Northwood,ENG,11300,small
+"Abergele, WLS",Abergele,WLS,11290,small
+"Cheam, ENG",Cheam,ENG,11286,small
+"Limavady, NIR",Limavady,NIR,11279,small
+"Stanwell, ENG",Stanwell,ENG,11279,small
+"Kimberley, ENG",Kimberley,ENG,11273,small
+"Royal Wootton Bassett, ENG",Royal Wootton Bassett,ENG,11265,small
+"Atherstone, ENG",Atherstone,ENG,11259,small
+"Mountain Ash, WLS",Mountain Ash,WLS,11230,small
+"Woodbridge, ENG",Woodbridge,ENG,11200,small
+"Wimbledon Park, ENG",Wimbledon Park,ENG,11197,small
+"Uppermill, ENG",Uppermill,ENG,11191,small
+"Ince-in-Makerfield, ENG",Ince-in-Makerfield,ENG,11185,small
+"Aylestone, ENG",Aylestone,ENG,11151,small
+"Stonehaven, SCT",Stonehaven,SCT,11150,small
+"Wells, ENG",Wells,ENG,11145,small
+"Cranleigh, ENG",Cranleigh,ENG,11082,small
+"Cookstown, NIR",Cookstown,NIR,11081,small
+"Barton upon Humber, ENG",Barton upon Humber,ENG,11066,small
+"Ilfracombe, ENG",Ilfracombe,ENG,11042,small
+"Largs, SCT",Largs,SCT,11030,small
+"Knightsbridge and Belgravia, ENG",Knightsbridge and Belgravia,ENG,11028,small
+"Kesgrave, ENG",Kesgrave,ENG,11020,small
+"Belvedere, ENG",Belvedere,ENG,11000,small
+"Ruislip Manor, ENG",Ruislip Manor,ENG,11000,small
+"Penistone, ENG",Penistone,ENG,10956,small
+"Highgate, ENG",Highgate,ENG,10955,small
+"Lancaster Gate, ENG",Lancaster Gate,ENG,10951,small
+"Abertillery, WLS",Abertillery,WLS,10946,small
+"Codicote, ENG",Codicote,ENG,10938,small
+"Leominster, ENG",Leominster,ENG,10938,small
+"Oakham, ENG",Oakham,ENG,10922,small
+"Mortlake, ENG",Mortlake,ENG,10919,small
+"Beighton, ENG",Beighton,ENG,10914,small
+"Methil, SCT",Methil,SCT,10890,small
+"Shirebrook, ENG",Shirebrook,ENG,10885,small
+"Downham Market, ENG",Downham Market,ENG,10884,small
+"Rainhill, ENG",Rainhill,ENG,10853,small
+"Oldbury, ENG",Oldbury,ENG,10830,small
+"Knowle, ENG",Knowle,ENG,10823,small
+"Biggin Hill, ENG",Biggin Hill,ENG,10817,small
+"Brentford, ENG",Brentford,ENG,10750,small
+"Immingham, ENG",Immingham,ENG,10750,small
+"Diss, ENG",Diss,ENG,10734,small
+"Desborough, ENG",Desborough,ENG,10697,small
+"Epping, ENG",Epping,ENG,10695,small
+"Harrow on the Hill, ENG",Harrow on the Hill,ENG,10632,small
+"Baldock, ENG",Baldock,ENG,10615,small
+"Ross on Wye, ENG",Ross on Wye,ENG,10582,small
+"West End of London, ENG",West End of London,ENG,10575,small
+"Selsey, ENG",Selsey,ENG,10550,small
+"Attleborough, ENG",Attleborough,ENG,10549,small
+"Ludlow, ENG",Ludlow,ENG,10515,small
+"Stranraer, SCT",Stranraer,SCT,10510,small
+"Downpatrick, NIR",Downpatrick,NIR,10507,small
+"Ardrossan, SCT",Ardrossan,SCT,10500,small
+"Abbots Langley, ENG",Abbots Langley,ENG,10472,small
+"Swanage, ENG",Swanage,ENG,10454,small
+"Barnoldswick, ENG",Barnoldswick,ENG,10435,small
+"Monkhams, ENG",Monkhams,ENG,10422,small
+"Annfield Plain, ENG",Annfield Plain,ENG,10406,small
+"Sidcup, ENG",Sidcup,ENG,10400,small
+"Shepton Mallet, ENG",Shepton Mallet,ENG,10369,small
+"Little Venice, ENG",Little Venice,ENG,10366,small
+"St James's, ENG",St James's,ENG,10361,small
+"Hedon, ENG",Hedon,ENG,10358,small
+"East Sheen, ENG",East Sheen,ENG,10348,small
+"Vincent Square, ENG",Vincent Square,ENG,10327,small
+"Hyde Park, ENG",Hyde Park,ENG,10319,small
+"Cockfosters, ENG",Cockfosters,ENG,10300,small
+"Chatteris, ENG",Chatteris,ENG,10298,small
+"Broadstone, ENG",Broadstone,ENG,10289,small
+"Spitalfields, ENG",Spitalfields,ENG,10286,small
+"Brierfield, ENG",Brierfield,ENG,10271,small
+"Dunbar, SCT",Dunbar,SCT,10270,small
+"Yatton, ENG",Yatton,ENG,10251,small
+"Cosham, ENG",Cosham,ENG,10226,small
+"Horbury, ENG",Horbury,ENG,10225,small
+"Hampton Wick, ENG",Hampton Wick,ENG,10221,small
+"Ystalyfera, WLS",Ystalyfera,WLS,10218,small
+"Fair Oak, ENG",Fair Oak,ENG,10212,small
+"Snodland, ENG",Snodland,ENG,10211,small
+"Gourock, SCT",Gourock,SCT,10210,small
+"Blackley, ENG",Blackley,ENG,10196,small
+"Nairn, SCT",Nairn,SCT,10190,small
+"Whitchurch, ENG",Whitchurch,ENG,10142,small
+"Ponteland, ENG",Ponteland,ENG,10135,small
+"Kearsley, ENG",Kearsley,ENG,10127,small
+"Boughton, ENG",Boughton,ENG,10120,small
+"Abercarn, WLS",Abercarn,WLS,10118,small
+"Amesbury, ENG",Amesbury,ENG,10116,small
+"Monmouth, WLS",Monmouth,WLS,10110,small
+"Norbiton, ENG",Norbiton,ENG,10107,small
+"Shepperton, ENG",Shepperton,ENG,10106,small
+"Collier Row, ENG",Collier Row,ENG,10100,small
+"Little Lever, ENG",Little Lever,ENG,10100,small
+"Aberkenfig, WLS",Aberkenfig,WLS,10083,small
+"Crouch End, ENG",Crouch End,ENG,10075,small
+"Abram, ENG",Abram,ENG,10074,small
+"Ellon, SCT",Ellon,SCT,10070,small
+"Galashiels, SCT",Galashiels,SCT,10060,small
+"Mold, WLS",Mold,WLS,10058,small
+"Belmont, ENG",Belmont,ENG,10048,small
+"Kingston upon Thames, ENG",Kingston upon Thames,ENG,10001,small
+"Saint Leonards-on-Sea, ENG",Saint Leonards-on-Sea,ENG,10001,small
+"Barnsbury, ENG",Barnsbury,ENG,10000,small
+"Bradwell, ENG",Bradwell,ENG,10000,small
+"Castle Vale, ENG",Castle Vale,ENG,10000,small
+"Cockington, ENG",Cockington,ENG,10000,small
+"Glenfield, ENG",Glenfield,ENG,10000,small
+"Upminster, ENG",Upminster,ENG,10000,small
+"Waltham Cross, ENG",Waltham Cross,ENG,10000,small
+"Mottingham, ENG",Mottingham,ENG,9987,small
+"Shildon, ENG",Shildon,ENG,9976,small
+"Thirsk, ENG",Thirsk,ENG,9953,small
+"Sowerby Bridge, ENG",Sowerby Bridge,ENG,9948,small
+"Mossley, ENG",Mossley,ENG,9929,small
+"Watton, ENG",Watton,ENG,9924,small
+"Lutterworth, ENG",Lutterworth,ENG,9907,small
+"Forres, SCT",Forres,SCT,9900,small
+"Holywell, ENG",Holywell,ENG,9900,small
+"Kilsyth, SCT",Kilsyth,SCT,9860,small
+"Soham, ENG",Soham,ENG,9834,small
+"Tolworth, ENG",Tolworth,ENG,9833,small
+"Edgware, ENG",Edgware,ENG,9832,small
+"Greasby, ENG",Greasby,ENG,9830,small
+"Birchington-on-Sea, ENG",Birchington-on-Sea,ENG,9827,small
+"Caldicot, WLS",Caldicot,WLS,9813,small
+"Erith, ENG",Erith,ENG,9811,small
+"Dalgety Bay, SCT",Dalgety Bay,SCT,9810,small
+"Ferryhill, ENG",Ferryhill,ENG,9805,small
+"Hatch End, ENG",Hatch End,ENG,9800,small
+"London Colney, ENG",London Colney,ENG,9800,small
+"Westergate, ENG",Westergate,ENG,9783,small
+"Warsop, ENG",Warsop,ENG,9766,small
+"Hale Barns, ENG",Hale Barns,ENG,9736,small
+"Caernarfon, WLS",Caernarfon,WLS,9730,small
+"Kirby Muxloe, ENG",Kirby Muxloe,ENG,9712,small
+"Leverstock Green, ENG",Leverstock Green,ENG,9700,small
+"New Romney, ENG",New Romney,ENG,9674,small
+"Pembroke Dock, WLS",Pembroke Dock,WLS,9657,small
+"Polesworth, ENG",Polesworth,ENG,9645,small
+"Stakeford, ENG",Stakeford,ENG,9636,small
+"Chadwell St Mary, ENG",Chadwell St Mary,ENG,9631,small
+"Steyning, ENG",Steyning,ENG,9627,small
+"Ballymoney, NIR",Ballymoney,NIR,9625,small
+"Killamarsh, ENG",Killamarsh,ENG,9625,small
+"Stenhousemuir, SCT",Stenhousemuir,SCT,9620,small
+"Teddington, ENG",Teddington,ENG,9615,small
+"Chadwell Heath, ENG",Chadwell Heath,ENG,9598,small
+"Parkstone, ENG",Parkstone,ENG,9593,small
+"Wivenhoe, ENG",Wivenhoe,ENG,9567,small
+"Brandon, ENG",Brandon,ENG,9566,small
+"Maryport, ENG",Maryport,ENG,9555,small
+"Garstang, ENG",Garstang,ENG,9530,small
+"Larbert, SCT",Larbert,SCT,9530,small
+"Braunton, ENG",Braunton,ENG,9525,small
+"Sherborne, ENG",Sherborne,ENG,9523,small
+"Bulford, ENG",Bulford,ENG,9519,small
+"Crook, ENG",Crook,ENG,9498,small
+"Prestonpans, SCT",Prestonpans,SCT,9490,small
+"Ballyclare, NIR",Ballyclare,NIR,9472,small
+"Par, ENG",Par,ENG,9462,small
+"Scalby, ENG",Scalby,ENG,9462,small
+"Clarkston, SCT",Clarkston,SCT,9460,small
+"Deganwy, WLS",Deganwy,WLS,9429,small
+"Grappenhall, ENG",Grappenhall,ENG,9377,small
+"Seaton Delaval, ENG",Seaton Delaval,ENG,9350,small
+"Hunstanton, ENG",Hunstanton,ENG,9332,small
+"Greenhill, ENG",Greenhill,ENG,9324,small
+"Tonyrefail, WLS",Tonyrefail,WLS,9317,small
+"Dunblane, SCT",Dunblane,SCT,9310,small
+"Shortlands, ENG",Shortlands,ENG,9303,small
+"Stevenston, SCT",Stevenston,SCT,9290,small
+"Bradford-on-Avon, ENG",Bradford-on-Avon,ENG,9274,small
+"Coleford, ENG",Coleford,ENG,9273,small
+"Cupar, SCT",Cupar,SCT,9270,small
+"Hemsworth, ENG",Hemsworth,ENG,9246,small
+"Liskeard, ENG",Liskeard,ENG,9237,small
+"Milnrow, ENG",Milnrow,ENG,9227,small
+"Bramcote, ENG",Bramcote,ENG,9200,small
+"New Mill, ENG",New Mill,ENG,9197,small
+"Comber, NIR",Comber,NIR,9190,small
+"Tiptree, ENG",Tiptree,ENG,9182,small
+"Bonhill, SCT",Bonhill,SCT,9180,small
+"Yaxley, ENG",Yaxley,ENG,9174,small
+"Pencoed, WLS",Pencoed,WLS,9166,small
+"Magherafelt, NIR",Magherafelt,NIR,9157,small
+"Cockermouth, ENG",Cockermouth,ENG,9146,small
+"Bingham, ENG",Bingham,ENG,9131,small
+"Earls Court, ENG",Earls Court,ENG,9104,small
+"Calcot, ENG",Calcot,ENG,9093,small
+"Bewbush, ENG",Bewbush,ENG,9081,small
+"Pontarddulais, WLS",Pontarddulais,WLS,9073,small
+"Towcester, ENG",Towcester,ENG,9057,small
+"Rye, ENG",Rye,ENG,9041,small
+"Frodsham, ENG",Frodsham,ENG,9032,small
+"Haddington, SCT",Haddington,SCT,9020,small
+"Market Warsop, ENG",Market Warsop,ENG,9018,small
+"Coppull, ENG",Coppull,ENG,9014,small
+"Chasetown, ENG",Chasetown,ENG,9000,small
+"Haughton Green, ENG",Haughton Green,ENG,9000,small
+"Marshalswick, ENG",Marshalswick,ENG,9000,small
+"Meltham Mills, ENG",Meltham Mills,ENG,9000,small
+"Saltaire, ENG",Saltaire,ENG,9000,small
+"Wideopen, ENG",Wideopen,ENG,8976,small
+"Leven, SCT",Leven,SCT,8960,small
+"Queensferry, SCT",Queensferry,SCT,8960,small
+"Broughton Astley, ENG",Broughton Astley,ENG,8940,small
+"Dalmuir, SCT",Dalmuir,SCT,8933,small
+"Glastonbury, ENG",Glastonbury,ENG,8932,small
+"Hulme, ENG",Hulme,ENG,8932,small
+"Cumnock, SCT",Cumnock,SCT,8920,small
+"Clapham Junction, ENG",Clapham Junction,ENG,8916,small
+"Queensbury, ENG",Queensbury,ENG,8912,small
+"Launceston, ENG",Launceston,ENG,8910,small
+"Caister-on-Sea, ENG",Caister-on-Sea,ENG,8901,small
+"Plympton, ENG",Plympton,ENG,8892,small
+"Blairgowrie and Rattray, SCT",Blairgowrie and Rattray,SCT,8890,small
+"Lanark, SCT",Lanark,SCT,8880,small
+"Longdendale, ENG",Longdendale,ENG,8873,small
+"Ledbury, ENG",Ledbury,ENG,8862,small
+"Cromer, ENG",Cromer,ENG,8801,small
+"Burscough, ENG",Burscough,ENG,8799,small
+"Llandaff, WLS",Llandaff,WLS,8776,small
+"Lydney, ENG",Lydney,ENG,8776,small
+"Cowplain, ENG",Cowplain,ENG,8775,small
+"Annan, SCT",Annan,SCT,8760,small
+"Tullibody, SCT",Tullibody,SCT,8710,small
+"Kiveton Park, ENG",Kiveton Park,ENG,8703,small
+"Southwater, ENG",Southwater,ENG,8692,small
+"Raunds, ENG",Raunds,ENG,8641,small
+"Knaphill, ENG",Knaphill,ENG,8635,small
+"Storrington, ENG",Storrington,ENG,8618,small
+"Newbury Park, ENG",Newbury Park,ENG,8617,small
+"Leavesden Green, ENG",Leavesden Green,ENG,8600,small
+"Linwood, SCT",Linwood,SCT,8590,small
+"Carcroft, ENG",Carcroft,ENG,8584,small
+"Tarleton, ENG",Tarleton,ENG,8582,small
+"Lenzie, SCT",Lenzie,SCT,8580,small
+"Bewdley, ENG",Bewdley,ENG,8571,small
+"Rhymney, WLS",Rhymney,WLS,8537,small
+"Oakengates, ENG",Oakengates,ENG,8517,small
+"Denbigh, WLS",Denbigh,WLS,8514,small
+"Clayton le Moors, ENG",Clayton le Moors,ENG,8474,small
+"Broadwater, ENG",Broadwater,ENG,8442,small
+"Hornsea, ENG",Hornsea,ENG,8432,small
+"Alnwick, ENG",Alnwick,ENG,8430,small
+"Buckie, SCT",Buckie,SCT,8430,small
+"East Cowes, ENG",East Cowes,ENG,8428,small
+"Water Eaton, ENG",Water Eaton,ENG,8412,small
+"Sawbridgeworth, ENG",Sawbridgeworth,ENG,8400,small
+"Marlborough, ENG",Marlborough,ENG,8395,small
+"Portstewart, NIR",Portstewart,NIR,8394,small
+"Peebles, SCT",Peebles,SCT,8380,small
+"Ashbourne, ENG",Ashbourne,ENG,8377,small
+"New Basford, ENG",New Basford,ENG,8371,small
+"Pocklington, ENG",Pocklington,ENG,8337,small
+"Grove, ENG",Grove,ENG,8336,small
+"Burry Port, WLS",Burry Port,WLS,8310,small
+"Fakenham, ENG",Fakenham,ENG,8285,small
+"Marske-by-the-Sea, ENG",Marske-by-the-Sea,ENG,8282,small
+"Brecon, WLS",Brecon,WLS,8250,small
+"Darfield, ENG",Darfield,ENG,8246,small
+"Bedwas, WLS",Bedwas,WLS,8242,small
+"Totnes, ENG",Totnes,ENG,8241,small
+"Shotts, SCT",Shotts,SCT,8235,small
+"Princes Risborough, ENG",Princes Risborough,ENG,8231,small
+"Humberston, ENG",Humberston,ENG,8216,small
+"Hayle, ENG",Hayle,ENG,8210,small
+"Monifieth, SCT",Monifieth,SCT,8210,small
+"Bernards Heath, ENG",Bernards Heath,ENG,8200,small
+"Fleetville, ENG",Fleetville,ENG,8200,small
+"Portlethen, SCT",Portlethen,SCT,8200,small
+"Cambourne, ENG",Cambourne,ENG,8186,small
+"Edenbridge, ENG",Edenbridge,ENG,8172,small
+"Radlett, ENG",Radlett,ENG,8163,small
+"Dunoon, SCT",Dunoon,SCT,8160,small
+"Oban, SCT",Oban,SCT,8140,small
+"Beddau, WLS",Beddau,WLS,8134,small
+"Merstham, ENG",Merstham,ENG,8123,small
+"Enderby, ENG",Enderby,ENG,8113,small
+"Clayton West, ENG",Clayton West,ENG,8109,small
+"Thorpe Hamlet, ENG",Thorpe Hamlet,ENG,8109,small
+"Treorchy, WLS",Treorchy,WLS,8105,small
+"Meriden, ENG",Meriden,ENG,8100,small
+"Sheringham, ENG",Sheringham,ENG,8090,small
+"Brightlingsea, ENG",Brightlingsea,ENG,8076,small
+"City of London, ENG",City of London,ENG,8072,small
+"Maidenbower, ENG",Maidenbower,ENG,8070,small
+"Poplar, ENG",Poplar,ENG,8069,small
+"Netherley, ENG",Netherley,ENG,8068,small
+"Iver Heath, ENG",Iver Heath,ENG,8065,small
+"Toton, ENG",Toton,ENG,8064,small
+"Caerleon, WLS",Caerleon,WLS,8061,small
+"Shanklin, ENG",Shanklin,ENG,8055,small
+"Freckleton, ENG",Freckleton,ENG,8049,small
+"Merrow, ENG",Merrow,ENG,8036,small
+"Hawkinge, ENG",Hawkinge,ENG,8002,small
+"Cunningham, ENG",Cunningham,ENG,8000,small
+"Upton Lea, ENG",Upton Lea,ENG,8000,small
+"Woodside, ENG",Woodside,ENG,8000,small
+"Fetcham, ENG",Fetcham,ENG,7996,small
+"Little Bookham, ENG",Little Bookham,ENG,7996,small
+"Aveley, ENG",Aveley,ENG,7986,small
+"Warlingham, ENG",Warlingham,ENG,7970,small
+"Adlington, ENG",Adlington,ENG,7965,small
+"Chalfont St Giles, ENG",Chalfont St Giles,ENG,7957,small
+"Bircotes, ENG",Bircotes,ENG,7948,small
+"Littleport, ENG",Littleport,ENG,7935,small
+"Carnforth, ENG",Carnforth,ENG,7920,small
+"Holbeach, ENG",Holbeach,ENG,7914,small
+"Silsden, ENG",Silsden,ENG,7912,small
+"Eaglescliffe, ENG",Eaglescliffe,ENG,7900,small
+"Hardingstone, ENG",Hardingstone,ENG,7897,small
+"Partington, ENG",Partington,ENG,7895,small
+"Highworth, ENG",Highworth,ENG,7886,small
+"Kirkham, ENG",Kirkham,ENG,7883,small
+"Euxton, ENG",Euxton,ENG,7863,small
+"Denny, SCT",Denny,SCT,7860,small
+"North Berwick, SCT",North Berwick,SCT,7840,small
+"Paddock Wood, ENG",Paddock Wood,ENG,7840,small
+"Meltham, ENG",Meltham,ENG,7836,small
+"Crediton, ENG",Crediton,ENG,7835,small
+"Freshwater, ENG",Freshwater,ENG,7829,small
+"Ramsey, ENG",Ramsey,ENG,7829,small
+"Dalton in Furness, ENG",Dalton in Furness,ENG,7827,small
+"Crewkerne, ENG",Crewkerne,ENG,7826,small
+"Britwell, ENG",Britwell,ENG,7800,small
+"Cullompton, ENG",Cullompton,ENG,7800,small
+"Dorridge, ENG",Dorridge,ENG,7800,small
+"Easton, ENG",Easton,ENG,7800,small
+"Furze Platt, ENG",Furze Platt,ENG,7800,small
+"Carryduff, NIR",Carryduff,NIR,7798,small
+"West Thurrock, ENG",West Thurrock,ENG,7795,small
+"Penkridge, ENG",Penkridge,ENG,7791,small
+"Windermere, ENG",Windermere,ENG,7765,small
+"Great Dunmow, ENG",Great Dunmow,ENG,7749,small
+"Dinas Powys, WLS",Dinas Powys,WLS,7738,small
+"Torpoint, ENG",Torpoint,ENG,7717,small
+"Tottington, ENG",Tottington,ENG,7713,small
+"Wendover, ENG",Wendover,ENG,7702,small
+"Mill End, ENG",Mill End,ENG,7700,small
+"Sopwell, ENG",Sopwell,ENG,7700,small
+"Rothwell, ENG",Rothwell,ENG,7694,small
+"Rainworth, ENG",Rainworth,ENG,7693,small
+"West Kirby, ENG",West Kirby,ENG,7680,small
+"Warrenpoint, NIR",Warrenpoint,NIR,7670,small
+"Northam, ENG",Northam,ENG,7668,small
+"Okehampton, ENG",Okehampton,ENG,7647,small
+"Colinton, SCT",Colinton,SCT,7637,small
+"Pershore, ENG",Pershore,ENG,7626,small
+"Grange Hill, ENG",Grange Hill,ENG,7602,small
+"Histon, ENG",Histon,ENG,7592,small
+"Wareham, ENG",Wareham,ENG,7592,small
+"Clowne, ENG",Clowne,ENG,7590,small
+"Burnham-on-Crouch, ENG",Burnham-on-Crouch,ENG,7561,small
+"Pembroke, WLS",Pembroke,WLS,7552,small
+"Twyford, ENG",Twyford,ENG,7533,small
+"Longridge, ENG",Longridge,ENG,7526,small
+"Fazeley, ENG",Fazeley,ENG,7522,small
+"Kilbirnie, SCT",Kilbirnie,SCT,7520,small
+"Radcliffe on Trent, ENG",Radcliffe on Trent,ENG,7510,small
+"Irthlingborough, ENG",Irthlingborough,ENG,7502,small
+"Pinkneys Green, ENG",Pinkneys Green,ENG,7500,small
+"Stornoway, SCT",Stornoway,SCT,7500,small
+"Iver, ENG",Iver,ENG,7492,small
+"Stonehouse, ENG",Stonehouse,ENG,7481,small
+"Strathaven, SCT",Strathaven,SCT,7480,small
+"Norton Canes, ENG",Norton Canes,ENG,7479,small
+"Newcastle, NIR",Newcastle,NIR,7444,small
+"Banchory, SCT",Banchory,SCT,7440,small
+"Glusburn, ENG",Glusburn,ENG,7425,small
+"North Ferriby, ENG",North Ferriby,ENG,7416,small
+"Murton, ENG",Murton,ENG,7413,small
+"Thurso, SCT",Thurso,SCT,7390,small
+"Sturry, ENG",Sturry,ENG,7386,small
+"Donaghadee, NIR",Donaghadee,NIR,7369,small
+"Ushaw Moor, ENG",Ushaw Moor,ENG,7368,small
+"Ferndale, WLS",Ferndale,WLS,7338,small
+"Penryn, ENG",Penryn,ENG,7326,small
+"Basford, Stoke-on-Trent, ENG","Basford, Stoke-on-Trent",ENG,7321,small
+"Shaftesbury, ENG",Shaftesbury,ENG,7314,small
+"Shefford, ENG",Shefford,ENG,7311,small
+"Crieff, SCT",Crieff,SCT,7280,small
+"Titchfield, ENG",Titchfield,ENG,7280,small
+"Sawston, ENG",Sawston,ENG,7275,small
+"Sileby, ENG",Sileby,ENG,7261,small
+"Swaffham, ENG",Swaffham,ENG,7258,small
+"Wardle, ENG",Wardle,ENG,7250,small
+"Hirwaun, WLS",Hirwaun,WLS,7247,small
+"Brechin, SCT",Brechin,SCT,7230,small
+"Kings Langley, ENG",Kings Langley,ENG,7230,small
+"Isle of Bute, SCT",Isle of Bute,SCT,7228,small
+"Great Missenden, ENG",Great Missenden,ENG,7227,small
+"Lee-on-the-Solent, ENG",Lee-on-the-Solent,ENG,7224,small
+"Cotgrave, ENG",Cotgrave,ENG,7203,small
+"Easington, ENG",Easington,ENG,7193,small
+"Old Windsor, ENG",Old Windsor,ENG,7168,small
+"Otford, ENG",Otford,ENG,7155,small
+"Kirkwall, SCT",Kirkwall,SCT,7150,small
+"Stewarton, SCT",Stewarton,SCT,7140,small
+"Wick, SCT",Wick,SCT,7140,small
+"Faringdon, ENG",Faringdon,ENG,7121,small
+"Tenterden, ENG",Tenterden,ENG,7118,small
+"Seaton, ENG",Seaton,ENG,7100,small
+"Hainault, ENG",Hainault,ENG,7071,small
+"Thrapston, ENG",Thrapston,ENG,7068,small
+"High Barnet, ENG",High Barnet,ENG,7062,small
+"Cove, SCT",Cove,SCT,7060,small
+"West Mersea, ENG",West Mersea,ENG,7057,small
+"Kirkleatham, ENG",Kirkleatham,ENG,7045,small
+"Bannockburn, SCT",Bannockburn,SCT,7040,small
+"Barnard Castle, ENG",Barnard Castle,ENG,7040,small
+"Balsall Common, ENG",Balsall Common,ENG,7039,small
+"Duntocher, SCT",Duntocher,SCT,7036,small
+"Bollington, ENG",Bollington,ENG,7033,small
+"Sacriston, ENG",Sacriston,ENG,7030,small
+"Bude, ENG",Bude,ENG,7011,small
+"Eston, ENG",Eston,ENG,7005,small
+"Carpenders Park, ENG",Carpenders Park,ENG,7000,small
+"Langley Green, ENG",Langley Green,ENG,7000,small
+"Larkfield, ENG",Larkfield,ENG,7000,small
+"Norton, ENG",Norton,ENG,7000,small
+"Tadworth, ENG",Tadworth,ENG,6999,small
+"Bolton le Sands, ENG",Bolton le Sands,ENG,6995,small
+"Holywell, WLS",Holywell,WLS,6969,small
+"Old Harlow, ENG",Old Harlow,ENG,6968,small
+"Alexandria, SCT",Alexandria,SCT,6940,small
+"Alcester, ENG",Alcester,ENG,6939,small
+"Cleator Moor, ENG",Cleator Moor,ENG,6936,small
+"Pickering, ENG",Pickering,ENG,6936,small
+"Billingshurst, ENG",Billingshurst,ENG,6911,small
+"Moodiesburn, SCT",Moodiesburn,SCT,6900,small
+"Bursledon, ENG",Bursledon,ENG,6894,small
+"Burton Latimer, ENG",Burton Latimer,ENG,6890,small
+"Kemsing, ENG",Kemsing,ENG,6889,small
+"Kelso, SCT",Kelso,SCT,6870,small
+"Calverton, ENG",Calverton,ENG,6868,small
+"Lossiemouth, SCT",Lossiemouth,SCT,6840,small
+"Stotfold, ENG",Stotfold,ENG,6838,small
+"North Baddesley, ENG",North Baddesley,ENG,6823,small
+"Hassocks, ENG",Hassocks,ENG,6821,small
+"Gedling, ENG",Gedling,ENG,6817,small
+"Horncastle, ENG",Horncastle,ENG,6815,small
+"Battle, ENG",Battle,ENG,6800,small
+"Groby, ENG",Groby,ENG,6796,small
+"Lightwater, ENG",Lightwater,ENG,6791,small
+"Brigg, ENG",Brigg,ENG,6787,small
+"Chalford, ENG",Chalford,ENG,6776,small
+"Welshpool, WLS",Welshpool,WLS,6764,small
+"Lerwick, SCT",Lerwick,SCT,6760,small
+"Southwell, ENG",Southwell,ENG,6757,small
+"Furnace Green, ENG",Furnace Green,ENG,6737,small
+"Keyworth, ENG",Keyworth,ENG,6733,small
+"Stepps, SCT",Stepps,SCT,6730,small
+"Culcheth, ENG",Culcheth,ENG,6708,small
+"Chiswell Green, ENG",Chiswell Green,ENG,6700,small
+"Brynna, WLS",Brynna,WLS,6686,small
+"Portrush, NIR",Portrush,NIR,6684,small
+"Danbury, ENG",Danbury,ENG,6673,small
+"Sherburn in Elmet, ENG",Sherburn in Elmet,ENG,6657,small
+"Girvan, SCT",Girvan,SCT,6650,small
+"Thornhill, WLS",Thornhill,WLS,6635,small
+"Willington, ENG",Willington,ENG,6633,small
+"Rishton, ENG",Rishton,ENG,6625,small
+"North Anston, ENG",North Anston,ENG,6610,small
+"Wadebridge, ENG",Wadebridge,ENG,6599,small
+"Chapel en le Frith, ENG",Chapel en le Frith,ENG,6598,small
+"Send, ENG",Send,ENG,6597,small
+"Westgate on Sea, ENG",Westgate on Sea,ENG,6594,small
+"Kelty, SCT",Kelty,SCT,6590,small
+"Lochgelly, SCT",Lochgelly,SCT,6586,small
+"Saint Blazey, ENG",Saint Blazey,ENG,6575,small
+"Harefield, ENG",Harefield,ENG,6573,small
+"Greenhithe, ENG",Greenhithe,ENG,6567,small
+"Southam, ENG",Southam,ENG,6567,small
+"Downside, ENG",Downside,ENG,6564,small
+"Waltham, ENG",Waltham,ENG,6563,small
+"Chapelhall, SCT",Chapelhall,SCT,6560,small
+"Whetstone, ENG",Whetstone,ENG,6556,small
+"Cove, ENG",Cove,ENG,6548,small
+"Skelton, ENG",Skelton,ENG,6538,small
+"Filey, ENG",Filey,ENG,6530,small
+"Anstey, ENG",Anstey,ENG,6528,small
+"Midhurst, ENG",Midhurst,ENG,6514,small
+"Newbridge, WLS",Newbridge,WLS,6509,small
+"Godmanchester, ENG",Godmanchester,ENG,6506,small
+"Abertridwr, WLS",Abertridwr,WLS,6504,small
+"Benwell, ENG",Benwell,ENG,6500,small
+"Currie, SCT",Currie,SCT,6500,small
+"Denton Holme, ENG",Denton Holme,ENG,6500,small
+"Leiston, ENG",Leiston,ENG,6495,small
+"Dromore, NIR",Dromore,NIR,6492,small
+"Stainforth, ENG",Stainforth,ENG,6483,small
+"Liphook, ENG",Liphook,ENG,6480,small
+"Newarthill, SCT",Newarthill,SCT,6480,small
+"Tadcaster, ENG",Tadcaster,ENG,6480,small
+"Olney, ENG",Olney,ENG,6477,small
+"Wroughton, ENG",Wroughton,ENG,6474,small
+"Washingborough, ENG",Washingborough,ENG,6463,small
+"Kilkeel, NIR",Kilkeel,NIR,6447,small
+"Witley, ENG",Witley,ENG,6437,small
+"Wingerworth, ENG",Wingerworth,ENG,6430,small
+"Market Weighton, ENG",Market Weighton,ENG,6429,small
+"Houston, SCT",Houston,SCT,6420,small
+"Castle Donington, ENG",Castle Donington,ENG,6416,small
+"Heighington, ENG",Heighington,ENG,6414,small
+"Bothwell, SCT",Bothwell,SCT,6410,small
+"Ruddington, ENG",Ruddington,ENG,6404,small
+"Stockton Heath, ENG",Stockton Heath,ENG,6396,small
+"Countesthorpe, ENG",Countesthorpe,ENG,6377,small
+"Burntisland, SCT",Burntisland,SCT,6370,small
+"Loanhead, SCT",Loanhead,SCT,6350,small
+"Long Ditton, ENG",Long Ditton,ENG,6343,small
+"Netley, ENG",Netley,ENG,6338,small
+"East Leake, ENG",East Leake,ENG,6337,small
+"Gorebridge, SCT",Gorebridge,SCT,6330,small
+"Coalisland, NIR",Coalisland,NIR,6323,small
+"Narborough, ENG",Narborough,ENG,6321,small
+"Malmesbury, ENG",Malmesbury,ENG,6318,small
+"West Hallam, ENG",West Hallam,ENG,6314,small
+"Sauchie, SCT",Sauchie,SCT,6310,small
+"Burwell, ENG",Burwell,ENG,6309,small
+"Newbiggin-by-the-Sea, ENG",Newbiggin-by-the-Sea,ENG,6308,small
+"Thames Ditton, ENG",Thames Ditton,ENG,6307,small
+"Blaby, ENG",Blaby,ENG,6300,small
+"Bishops Waltham, ENG",Bishops Waltham,ENG,6275,small
+"Peasedown Saint John, ENG",Peasedown Saint John,ENG,6263,small
+"Liss, ENG",Liss,ENG,6248,small
+"Shifnal, ENG",Shifnal,ENG,6240,small
+"Tunstall, ENG",Tunstall,ENG,6232,small
+"Egremont, ENG",Egremont,ENG,6222,small
+"Higham Ferrers, ENG",Higham Ferrers,ENG,6222,small
+"Milford, ENG",Milford,ENG,6220,small
+"Bowdon, ENG",Bowdon,ENG,6214,small
+"Haworth, ENG",Haworth,ENG,6213,small
+"Studley, ENG",Studley,ENG,6203,small
+"Farnham Royal, ENG",Farnham Royal,ENG,6187,small
+"Hindhead, ENG",Hindhead,ENG,6187,small
+"Garswood, ENG",Garswood,ENG,6183,small
+"Beith, SCT",Beith,SCT,6170,small
+"Kirriemuir, SCT",Kirriemuir,SCT,6160,small
+"Rhoose, WLS",Rhoose,WLS,6160,small
+"Withernsea, ENG",Withernsea,ENG,6159,small
+"Marchwood, ENG",Marchwood,ENG,6141,small
+"Rainford, ENG",Rainford,ENG,6131,small
+"Pembury, ENG",Pembury,ENG,6128,small
+"Kingsbridge, ENG",Kingsbridge,ENG,6116,small
+"Denmead, ENG",Denmead,ENG,6107,small
+"Rowlands Gill, ENG",Rowlands Gill,ENG,6096,small
+"Weaverham, ENG",Weaverham,ENG,6087,small
+"Fordingbridge, ENG",Fordingbridge,ENG,6066,small
+"Boston Spa, ENG",Boston Spa,ENG,6052,small
+"Strensall, ENG",Strensall,ENG,6047,small
+"Amble, ENG",Amble,ENG,6025,small
+"Aylsham, ENG",Aylsham,ENG,6016,small
+"Wellesbourne Mountford, ENG",Wellesbourne Mountford,ENG,6007,small
+"Balerno, SCT",Balerno,SCT,6000,small
+"Bennetts End, ENG",Bennetts End,ENG,6000,small
+"Gossops Green, ENG",Gossops Green,ENG,6000,small
+"Lambeth, ENG",Lambeth,ENG,6000,small
+"Burley in Wharfedale, ENG",Burley in Wharfedale,ENG,5996,small
+"St Leonards, ENG",St Leonards,ENG,5984,small
+"Abercynon, WLS",Abercynon,WLS,5983,small
+"Millom, ENG",Millom,ENG,5980,small
+"Ventnor, ENG",Ventnor,ENG,5976,small
+"Broughton, WLS",Broughton,WLS,5974,small
+"Locharbriggs, SCT",Locharbriggs,SCT,5960,small
+"Saltburn-by-the-Sea, ENG",Saltburn-by-the-Sea,ENG,5958,small
+"Wales, ENG",Wales,ENG,5956,small
+"Crumlin, WLS",Crumlin,WLS,5947,small
+"Magor, WLS",Magor,WLS,5941,small
+"Ballingry, SCT",Ballingry,SCT,5940,small
+"Brundall, ENG",Brundall,ENG,5927,small
+"Undy, WLS",Undy,WLS,5914,small
+"Cottenham, ENG",Cottenham,ENG,5903,small
+"Flackwell Heath, ENG",Flackwell Heath,ENG,5900,small
+"Moor Park, ENG",Moor Park,ENG,5900,small
+"Billinge, ENG",Billinge,ENG,5896,small
+"Purfleet-on-Thames, ENG",Purfleet-on-Thames,ENG,5883,small
+"Gorleston-on-Sea, ENG",Gorleston-on-Sea,ENG,5882,small
+"Upton, ENG",Upton,ENG,5874,small
+"Dodworth, ENG",Dodworth,ENG,5870,small
+"Wem, ENG",Wem,ENG,5870,small
+"East Horsley, ENG",East Horsley,ENG,5866,small
+"Great Gonerby, ENG",Great Gonerby,ENG,5853,small
+"Hagley, ENG",Hagley,ENG,5850,small
+"Wellesbourne, ENG",Wellesbourne,ENG,5849,small
+"Auchterarder, SCT",Auchterarder,SCT,5840,small
+"Wigton, ENG",Wigton,ENG,5831,small
+"Ilminster, ENG",Ilminster,ENG,5808,small
+"Benson, ENG",Benson,ENG,5802,small
+"Whitworth, ENG",Whitworth,ENG,5798,small
+"Waterbeach, ENG",Waterbeach,ENG,5795,small
+"Pontyclun, WLS",Pontyclun,WLS,5794,small
+"Kibworth Harcourt, ENG",Kibworth Harcourt,ENG,5790,small
+"Callington, ENG",Callington,ENG,5786,small
+"Axminster, ENG",Axminster,ENG,5761,small
+"Ravenshead, ENG",Ravenshead,ENG,5759,small
+"Llanharan, WLS",Llanharan,WLS,5755,small
+"Borrowash, ENG",Borrowash,ENG,5746,small
+"Oundle, ENG",Oundle,ENG,5735,small
+"Dyce, SCT",Dyce,SCT,5730,small
+"Selkirk, SCT",Selkirk,SCT,5730,small
+"Coedpoeth, WLS",Coedpoeth,WLS,5723,small
+"Chipping Norton, ENG",Chipping Norton,ENG,5719,small
+"Frimley Green, ENG",Frimley Green,ENG,5717,small
+"Great Torrington, ENG",Great Torrington,ENG,5714,small
+"Hoylake, ENG",Hoylake,ENG,5710,small
+"Newmains, SCT",Newmains,SCT,5710,small
+"Eaton Socon, ENG",Eaton Socon,ENG,5704,small
+"Ballynahinch, NIR",Ballynahinch,NIR,5701,small
+"Alness, SCT",Alness,SCT,5700,small
+"Townsend, ENG",Townsend,ENG,5700,small
+"Manningtree, ENG",Manningtree,ENG,5696,small
+"Burpham, ENG",Burpham,ENG,5695,small
+"Brynamman, WLS",Brynamman,WLS,5693,small
+"Elderslie, SCT",Elderslie,SCT,5690,small
+"Ash Vale, ENG",Ash Vale,ENG,5686,small
+"Four Marks, ENG",Four Marks,ENG,5674,small
+"Cockenzie, SCT",Cockenzie,SCT,5660,small
+"Bracebridge Heath, ENG",Bracebridge Heath,ENG,5656,small
+"Ibstock, ENG",Ibstock,ENG,5650,small
+"Blaenavon, WLS",Blaenavon,WLS,5647,small
+"East Wittering, ENG",East Wittering,ENG,5647,small
+"Broseley, ENG",Broseley,ENG,5644,small
+"Audley, ENG",Audley,ENG,5638,small
+"Ruskington, ENG",Ruskington,ENG,5637,small
+"Wotton-under-Edge, ENG",Wotton-under-Edge,ENG,5627,small
+"Dunholme, ENG",Dunholme,ENG,5625,small
+"Ingatestone, ENG",Ingatestone,ENG,5620,small
+"Dartmouth, ENG",Dartmouth,ENG,5610,small
+"Uddingston, SCT",Uddingston,SCT,5610,small
+"Holmes Chapel, ENG",Holmes Chapel,ENG,5605,small
+"Arlesey, ENG",Arlesey,ENG,5584,small
+"Wheatley, ENG",Wheatley,ENG,5574,small
+"Askern, ENG",Askern,ENG,5570,small
+"Ballycastle, NIR",Ballycastle,NIR,5566,small
+"Aigburth, ENG",Aigburth,ENG,5560,small
+"Dalry, SCT",Dalry,SCT,5560,small
+"Halesworth, ENG",Halesworth,ENG,5558,small
+"Colnbrook, ENG",Colnbrook,ENG,5528,small
+"Wilsden, ENG",Wilsden,ENG,5524,small
+"Hemsby, ENG",Hemsby,ENG,5522,small
+"Hethersett, ENG",Hethersett,ENG,5520,small
+"Holbeck, ENG",Holbeck,ENG,5505,small
+"Chipping Sodbury, ENG",Chipping Sodbury,ENG,5500,small
+"Stonehouse, SCT",Stonehouse,SCT,5500,small
+"Jordanstown, NIR",Jordanstown,NIR,5494,small
+"West Kingsdown, ENG",West Kingsdown,ENG,5484,small
+"Blackburn, SCT",Blackburn,SCT,5480,small
+"Chinnor, ENG",Chinnor,ENG,5473,small
+"Tetbury, ENG",Tetbury,ENG,5472,small
+"East Tilbury, ENG",East Tilbury,ENG,5471,small
+"Thorpe, ENG",Thorpe,ENG,5465,small
+"Ruthin, WLS",Ruthin,WLS,5461,small
+"Shenfield, ENG",Shenfield,ENG,5460,small
+"Yapton, ENG",Yapton,ENG,5459,small
+"Barton on Sea, ENG",Barton on Sea,ENG,5454,small
+"New Stevenston, SCT",New Stevenston,SCT,5450,small
+"Shepley, ENG",Shepley,ENG,5444,small
+"Lyneham, ENG",Lyneham,ENG,5437,small
+"Wincanton, ENG",Wincanton,ENG,5435,small
+"New Alresford, ENG",New Alresford,ENG,5431,small
+"Bagshot, ENG",Bagshot,ENG,5430,small
+"Stansted Mountfitchet, ENG",Stansted Mountfitchet,ENG,5429,small
+"Pentre, WLS",Pentre,WLS,5424,small
+"Cookham, ENG",Cookham,ENG,5422,small
+"West Clandon, ENG",West Clandon,ENG,5422,small
+"Glyn-neath, WLS",Glyn-neath,WLS,5419,small
+"Creswell, ENG",Creswell,ENG,5417,small
+"St Ives, ENG",St Ives,ENG,5410,small
+"Great Wakering, ENG",Great Wakering,ENG,5400,small
+"Brotton, ENG",Brotton,ENG,5394,small
+"Nailsworth, ENG",Nailsworth,ENG,5394,small
+"Earls Barton, ENG",Earls Barton,ENG,5387,small
+"Barrowford, ENG",Barrowford,ENG,5378,small
+"Randalstown, NIR",Randalstown,NIR,5378,small
+"Hoo, ENG",Hoo,ENG,5377,small
+"Cranfield, ENG",Cranfield,ENG,5369,small
+"Preesall, ENG",Preesall,ENG,5367,small
+"Barnt Green, ENG",Barnt Green,ENG,5366,small
+"Pelton, ENG",Pelton,ENG,5366,small
+"Dingwall, SCT",Dingwall,SCT,5360,small
+"Shelley, ENG",Shelley,ENG,5359,small
+"Whitburn, ENG",Whitburn,ENG,5352,small
+"Cwmafan, WLS",Cwmafan,WLS,5336,small
+"Kelvedon, ENG",Kelvedon,ENG,5322,small
+"Bourne End, ENG",Bourne End,ENG,5320,small
+"Bridge of Allan, SCT",Bridge of Allan,SCT,5320,small
+"Neilston, SCT",Neilston,SCT,5310,small
+"Llandrindod Wells, WLS",Llandrindod Wells,WLS,5309,small
+"Cardigan, WLS",Cardigan,WLS,5301,small
+"New Ferry, ENG",New Ferry,ENG,5300,small
+"Bovingdon, ENG",Bovingdon,ENG,5295,small
+"Bonnybridge, SCT",Bonnybridge,SCT,5280,small
+"Radstock, ENG",Radstock,ENG,5275,small
+"Appley Bridge, ENG",Appley Bridge,ENG,5270,small
+"Manston, ENG",Manston,ENG,5261,small
+"Crofton, ENG",Crofton,ENG,5258,small
+"Long Ashton, ENG",Long Ashton,ENG,5254,small
+"Sawtry, ENG",Sawtry,ENG,5252,small
+"Brixworth, ENG",Brixworth,ENG,5228,small
+"Inverkeithing, SCT",Inverkeithing,SCT,5220,small
+"Measham, ENG",Measham,ENG,5209,small
+"Cheddar, ENG",Cheddar,ENG,5199,small
+"Barrow upon Soar, ENG",Barrow upon Soar,ENG,5196,small
+"Shevington, ENG",Shevington,ENG,5195,small
+"Edwinstowe, ENG",Edwinstowe,ENG,5188,small
+"Budleigh Salterton, ENG",Budleigh Salterton,ENG,5185,small
+"Helsby, ENG",Helsby,ENG,5166,small
+"Tillicoultry, SCT",Tillicoultry,SCT,5160,small
+"Ryhill, ENG",Ryhill,ENG,5150,small
+"Crumlin, NIR",Crumlin,NIR,5149,small
+"Whaley Bridge, ENG",Whaley Bridge,ENG,5140,small
+"Malton, ENG",Malton,ENG,5135,small
+"Wingate, ENG",Wingate,ENG,5134,small
+"Poringland, ENG",Poringland,ENG,5132,small
+"Bungay, ENG",Bungay,ENG,5127,small
+"Redbourn, ENG",Redbourn,ENG,5113,small
+"Looe, ENG",Looe,ENG,5112,small
+"South Molton, ENG",South Molton,ENG,5108,small
+"Hungerford, ENG",Hungerford,ENG,5100,small
+"Blackrod, ENG",Blackrod,ENG,5086,small
+"Holytown, SCT",Holytown,SCT,5080,small
+"Bayston Hill, ENG",Bayston Hill,ENG,5079,small
+"Woburn Sands, ENG",Woburn Sands,ENG,5074,small
+"Greenisland, NIR",Greenisland,NIR,5073,small
+"Quorndon, ENG",Quorndon,ENG,5071,small
+"Abercanaid, WLS",Abercanaid,WLS,5061,small
+"Turriff, SCT",Turriff,SCT,5060,small
+"Isle of Arran, SCT",Isle of Arran,SCT,5058,small
+"West Byfleet, ENG",West Byfleet,ENG,5054,small
+"Staplehurst, ENG",Staplehurst,ENG,5051,small
+"Earlswood, ENG",Earlswood,ENG,5049,small
+"Bidford-on-Avon, ENG",Bidford-on-Avon,ENG,5047,small
+"Hengoed, WLS",Hengoed,WLS,5044,small
+"Polmont, SCT",Polmont,SCT,5040,small
+"Shipston on Stour, ENG",Shipston on Stour,ENG,5038,small
+"Wirksworth, ENG",Wirksworth,ENG,5038,small
+"Faifley, SCT",Faifley,SCT,5030,small
+"Scone, SCT",Scone,SCT,5030,small
+"Pyrford, ENG",Pyrford,ENG,5022,small
+"Gresford, WLS",Gresford,WLS,5010,small
+"Cradley Heath, ENG",Cradley Heath,ENG,5001,small
+"Donington le Heath, ENG",Donington le Heath,ENG,5001,small
+"East Boldon, ENG",East Boldon,ENG,5001,small
+"Bilston, ENG",Bilston,ENG,5000,small
+"Copthorne, ENG",Copthorne,ENG,5000,small

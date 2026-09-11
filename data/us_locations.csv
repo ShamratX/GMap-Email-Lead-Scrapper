@@ -1,4 +1,4 @@
-location,city,state,population,tier
+﻿location,city,state,population,tier
 "New York City, NY",New York City,NY,8804190,large
 "Los Angeles, CA",Los Angeles,CA,3820914,large
 "Brooklyn, NY",Brooklyn,NY,2736074,large
@@ -1419,7 +1419,7 @@ location,city,state,population,tier
 "Richmond, IN",Richmond,IN,35854,small
 "Mount Pleasant, DC",Mount Pleasant,DC,35842,small
 "Oregon City, OR",Oregon City,OR,35831,small
-"'Ewa Gentry-West Loch, HI",'Ewa Gentry-West Loch,HI,35828,small
+"Ewa Gentry-West Loch, HI",Ewa Gentry-West Loch,HI,35828,small
 "Goldsboro, NC",Goldsboro,NC,35826,small
 "Manhattan Beach, CA",Manhattan Beach,CA,35818,small
 "Parkland, WA",Parkland,WA,35803,small
@@ -2320,7 +2320,7 @@ location,city,state,population,tier
 "Inglewood-Finn Hill, WA",Inglewood-Finn Hill,WA,22707,small
 "West Odessa, TX",West Odessa,TX,22707,small
 "Oak Harbor, WA",Oak Harbor,WA,22693,small
-"'Ewa Gentry, HI",'Ewa Gentry,HI,22690,small
+"Ewa Gentry, HI",Ewa Gentry,HI,22690,small
 "Oak Ridge, FL",Oak Ridge,FL,22685,small
 "Rosemont, CA",Rosemont,CA,22681,small
 "Auburn Hills, MI",Auburn Hills,MI,22672,small
@@ -2481,7 +2481,7 @@ location,city,state,population,tier
 "Saint Andrews, SC",Saint Andrews,SC,21151,small
 "Ashland, KY",Ashland,KY,21108,small
 "Hays, KS",Hays,KS,21092,small
-"'Ewa Beach-Iroquois Point, HI",'Ewa Beach-Iroquois Point,HI,21088,small
+"Ewa Beach-Iroquois Point, HI",Ewa Beach-Iroquois Point,HI,21088,small
 "Mililani Mauka, HI",Mililani Mauka,HI,21075,small
 "Ferguson, MO",Ferguson,MO,21059,small
 "Conway, SC",Conway,SC,21053,small
@@ -3133,7 +3133,7 @@ location,city,state,population,tier
 "Bethpage, NY",Bethpage,NY,16429,small
 "Concord, MO",Concord,MO,16421,small
 "Flowing Wells, AZ",Flowing Wells,AZ,16419,small
-"'Ewa Beach, HI",'Ewa Beach,HI,16415,small
+"Ewa Beach, HI",Ewa Beach,HI,16415,small
 "Bridgeview, IL",Bridgeview,IL,16407,small
 "Fairview Park, OH",Fairview Park,OH,16407,small
 "Laguna Woods, CA",Laguna Woods,CA,16406,small
@@ -4908,7 +4908,7 @@ location,city,state,population,tier
 "West Newton, MA",West Newton,MA,9347,small
 "Saint Pete Beach, FL",Saint Pete Beach,FL,9346,small
 "Kendall Park, NJ",Kendall Park,NJ,9339,small
-"'Aiea, HI",'Aiea,HI,9338,small
+"Aiea, HI",Aiea,HI,9338,small
 "Mound, MN",Mound,MN,9336,small
 "Jeannette, PA",Jeannette,PA,9335,small
 "Port Townsend, WA",Port Townsend,WA,9335,small
@@ -5132,7 +5132,7 @@ location,city,state,population,tier
 "Booneville, MS",Booneville,MS,8816,small
 "Cresskill, NJ",Cresskill,NJ,8812,small
 "Cloverdale, CA",Cloverdale,CA,8811,small
-"'Ahuimanu, HI",'Ahuimanu,HI,8810,small
+"Ahuimanu, HI",Ahuimanu,HI,8810,small
 "Picnic Point, WA",Picnic Point,WA,8809,small
 "Dunn Loring, VA",Dunn Loring,VA,8803,small
 "Itasca, IL",Itasca,IL,8798,small
@@ -6257,7 +6257,7 @@ location,city,state,population,tier
 "Farmington, AR",Farmington,AR,6701,small
 "Longwood - Winton Grove, CA",Longwood - Winton Grove,CA,6700,small
 "Millersville, TN",Millersville,TN,6700,small
-"'Ewa Villages-Honouliuli, HI",'Ewa Villages-Honouliuli,HI,6699,small
+"Ewa Villages-Honouliuli, HI",Ewa Villages-Honouliuli,HI,6699,small
 "Big Park, AZ",Big Park,AZ,6695,small
 "Lower Allen, PA",Lower Allen,PA,6694,small
 "Belle Isle, FL",Belle Isle,FL,6689,small
@@ -6632,7 +6632,7 @@ location,city,state,population,tier
 "Ontario, OH",Ontario,OH,6111,small
 "Monroeville, AL",Monroeville,AL,6110,small
 "Stone Mountain, GA",Stone Mountain,GA,6109,small
-"'Ewa Villages, HI",'Ewa Villages,HI,6108,small
+"Ewa Villages, HI",Ewa Villages,HI,6108,small
 "Munford, TN",Munford,TN,6108,small
 "Patterson, LA",Patterson,LA,6106,small
 "Oxford, MA",Oxford,MA,6103,small
@@ -7087,7 +7087,7 @@ location,city,state,population,tier
 "Glendive, MT",Glendive,MT,5490,small
 "Coal City, IL",Coal City,IL,5489,small
 "Rancho Murieta, CA",Rancho Murieta,CA,5488,small
-"'Aiea Heights, HI",'Aiea Heights,HI,5487,small
+"Aiea Heights, HI",Aiea Heights,HI,5487,small
 "Canal Fulton, OH",Canal Fulton,OH,5487,small
 "Fort Myers Shores, FL",Fort Myers Shores,FL,5487,small
 "Chester, SC",Chester,SC,5486,small

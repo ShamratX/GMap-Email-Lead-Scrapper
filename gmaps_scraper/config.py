@@ -4,17 +4,19 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any
 
 
-SUPPORTED_COUNTRIES = ("US", "CA", "UK")
+SUPPORTED_COUNTRIES = ("US", "CA", "UK", "AU")
 
 MAPS_BASE_URLS = {
     "US": "https://www.google.com/maps",
     "CA": "https://www.google.ca/maps",
     "UK": "https://www.google.co.uk/maps",
+    "AU": "https://www.google.com.au/maps",
 }
 
 
@@ -53,6 +55,15 @@ class OutputConfig:
     csv_path: str = "google_maps_leads.csv"
     xlsx_path: str = "google_maps_leads.xlsx"
     write_excel: bool = True
+    email_template: str = (
+        "Hi [Company Name],\n\n"
+        "I found your [business type] business in [city] through Google.\n\n"
+        "We notice that you have already [X] reviews with [x]-star rating. Which is a strong sign "
+        "for your business. However, with your local business presence you should improve your "
+        "Google Business Profile, reviews & website to build your consumer trust & opportunities "
+        "that may help to get more calls from Google.\n\n"
+        "If you want, I can send you a free instant audit, what things need to be improve."
+    )
 
 
 LOCATION_TIERS = ("small", "medium", "large")
@@ -61,6 +72,7 @@ LOCATION_TIERS = ("small", "medium", "large")
 @dataclass(frozen=True)
 class AppConfig:
     keywords: list[str]
+    country_keywords: dict[str, list[str]]
     countries: list[str]
     locations: dict[str, list[str]]
     location_tiers: dict[str, dict[str, list[str]]]
@@ -74,6 +86,10 @@ class AppConfig:
     def filters_for(self, country: str) -> FilterConfig:
         key = (country or "").upper()
         return self.country_filters.get(key, self.filters)
+
+    def keywords_for(self, country: str) -> list[str]:
+        key = (country or "").upper()
+        return list(self.country_keywords.get(key) or self.keywords)
 
 
 class ConfigError(ValueError):
@@ -90,7 +106,10 @@ def _as_str_list(value: Any, field_name: str) -> list[str]:
 
 
 def _load_filters(raw: dict[str, Any]) -> FilterConfig:
-    data = raw.get("filters", {})
+    """Optional top-level defaults. Per-country filters live under country.<CC>.filters."""
+    data = raw.get("filters")
+    if data is None:
+        data = {}
     if not isinstance(data, dict):
         raise ConfigError("'filters' must be an object.")
     min_reviews = int(data.get("min_reviews", 50))
@@ -108,10 +127,10 @@ def _load_filters(raw: dict[str, Any]) -> FilterConfig:
         min_rating=min_rating,
         max_rating=max_rating,
         require_phone=bool(data.get("require_phone", True)),
-        require_address=bool(data.get("require_address", True)),
+        require_address=bool(data.get("require_address", False)),
         require_open=bool(data.get("require_open", True)),
         exclude_franchises=bool(data.get("exclude_franchises", True)),
-        exclude_complex_web_needs=bool(data.get("exclude_complex_web_needs", True)),
+        exclude_complex_web_needs=bool(data.get("exclude_complex_web_needs", False)),
         prefer_min_photos=max(0, int(data.get("prefer_min_photos", 20))),
         prefer_review_max=int(data.get("prefer_review_max", 300)),
         prefer_min_rating=float(data.get("prefer_min_rating", 4.5)),
@@ -178,6 +197,71 @@ def _merge_filter_overrides(base: FilterConfig, overrides: dict[str, Any], label
     return merged
 
 
+def _country_block(raw: dict[str, Any], country: str) -> dict[str, Any]:
+    """Return nested country settings from `country` / `countries_config` if present."""
+    for key in ("country", "countries_config"):
+        block = raw.get(key)
+        if not isinstance(block, dict):
+            continue
+        value = block.get(country) or block.get(country.lower())
+        if isinstance(value, dict):
+            return value
+    return {}
+
+
+def _normalize_tier_order(order_raw: Any, field_name: str) -> tuple[str, ...]:
+    """Keep only listed tiers (order matters). Omitted tiers are skipped on purpose."""
+    if not isinstance(order_raw, list) or not order_raw:
+        raise ConfigError(f"'{field_name}' must be a non-empty list.")
+    order = [str(item).strip().lower() for item in order_raw]
+    unknown = [tier for tier in order if tier not in LOCATION_TIERS]
+    if unknown:
+        raise ConfigError(
+            f"Unknown tiers in {field_name} {unknown}. Allowed: {', '.join(LOCATION_TIERS)}"
+        )
+    # Preserve first occurrence order; allow intentionally omitting tiers.
+    seen: set[str] = set()
+    cleaned: list[str] = []
+    for tier in order:
+        if tier not in seen:
+            seen.add(tier)
+            cleaned.append(tier)
+    return tuple(cleaned)
+
+
+def _load_tier_orders(raw: dict[str, Any], countries: list[str]) -> dict[str, tuple[str, ...]]:
+    """Per-country tier order from nested country block or flat location_tier_order."""
+    order_raw = raw.get("location_tier_order")
+    default = LOCATION_TIERS
+    result: dict[str, tuple[str, ...]] = {}
+
+    for country in countries:
+        nested = _country_block(raw, country)
+        nested_order = nested.get("location_tier_order")
+        if nested_order is not None:
+            result[country] = _normalize_tier_order(
+                nested_order, f"country.{country}.location_tier_order"
+            )
+            continue
+
+        if isinstance(order_raw, dict):
+            country_order = order_raw.get(country) or order_raw.get(country.lower())
+            if country_order is None:
+                result[country] = default
+            else:
+                result[country] = _normalize_tier_order(
+                    country_order, f"location_tier_order.{country}"
+                )
+            continue
+
+        if order_raw is None:
+            result[country] = default
+        else:
+            result[country] = _normalize_tier_order(order_raw, "location_tier_order")
+
+    return result
+
+
 def _load_country_filters(
     raw: dict[str, Any],
     base: FilterConfig,
@@ -187,6 +271,8 @@ def _load_country_filters(
     overrides_raw = raw.get("country_filters") or {}
     if not isinstance(overrides_raw, dict):
         raise ConfigError("'country_filters' must be an object of country -> filter overrides.")
+
+    # Flat country_filters (legacy).
     for key, value in overrides_raw.items():
         country = str(key).upper()
         if country not in SUPPORTED_COUNTRIES:
@@ -197,11 +283,28 @@ def _load_country_filters(
         if not isinstance(value, dict):
             raise ConfigError(f"'country_filters.{country}' must be an object.")
         merged = _merge_filter_overrides(base, value, f"country_filters.{country}")
-        if country in result:
-            result[country] = merged
-        else:
-            # Keep unused overrides available if country is added later in-session.
-            result[country] = merged
+        result[country] = merged
+
+    # Nested country.<CC>.filters wins when present.
+    for country in list(result.keys()) + [
+        c for c in SUPPORTED_COUNTRIES if c not in result
+    ]:
+        nested = _country_block(raw, country)
+        nested_filters = nested.get("filters")
+        if nested_filters is None:
+            continue
+        if not isinstance(nested_filters, dict):
+            raise ConfigError(f"'country.{country}.filters' must be an object.")
+        if country not in SUPPORTED_COUNTRIES:
+            continue
+        prior = result.get(country, base)
+        result[country] = _merge_filter_overrides(
+            prior, nested_filters, f"country.{country}.filters"
+        )
+
+    # Ensure active countries always have an entry.
+    for country in countries:
+        result.setdefault(country, base)
     return result
 
 
@@ -232,11 +335,50 @@ def _load_output(raw: dict[str, Any]) -> OutputConfig:
     data = raw.get("output", {})
     if not isinstance(data, dict):
         raise ConfigError("'output' must be an object.")
+    template = data.get("email_template")
+    if template is None:
+        email_template = OutputConfig.email_template
+    else:
+        email_template = str(template).strip()
+        if not email_template:
+            raise ConfigError("'output.email_template' must be a non-empty string when set.")
     return OutputConfig(
         csv_path=str(data.get("csv_path", "google_maps_leads.csv")),
         xlsx_path=str(data.get("xlsx_path", "google_maps_leads.xlsx")),
         write_excel=bool(data.get("write_excel", True)),
+        email_template=email_template,
     )
+
+
+def _as_str_list_optional(value: Any, field_name: str) -> list[str] | None:
+    """Return cleaned string list, or None when the field is omitted."""
+    if value is None:
+        return None
+    return _as_str_list(value, field_name)
+
+
+def _load_country_keywords(
+    raw: dict[str, Any],
+    countries: list[str],
+    default_keywords: list[str],
+) -> dict[str, list[str]]:
+    """Per-country keywords from country.<CC>.keywords, else shared defaults."""
+    result: dict[str, list[str]] = {}
+    for country in countries:
+        nested = _country_block(raw, country)
+        nested_keywords = nested.get("keywords")
+        if nested_keywords is None:
+            if not default_keywords:
+                raise ConfigError(
+                    f"No keywords for {country}. Set top-level 'keywords' or "
+                    f"'country.{country}.keywords'."
+                )
+            result[country] = list(default_keywords)
+            continue
+        result[country] = _as_str_list(
+            nested_keywords, f"country.{country}.keywords"
+        )
+    return result
 
 
 def load_config(path: str | Path) -> AppConfig:
@@ -252,12 +394,28 @@ def load_config(path: str | Path) -> AppConfig:
     if not isinstance(raw, dict):
         raise ConfigError("Config root must be a JSON object.")
 
-    keywords = _as_str_list(raw.get("keywords"), "keywords")
     countries = [c.upper() for c in _as_str_list(raw.get("countries"), "countries")]
     unknown = [c for c in countries if c not in SUPPORTED_COUNTRIES]
     if unknown:
         raise ConfigError(
             f"Unsupported countries {unknown}. Allowed: {', '.join(SUPPORTED_COUNTRIES)}"
+        )
+
+    default_keywords = _as_str_list_optional(raw.get("keywords"), "keywords") or []
+    country_keywords = _load_country_keywords(raw, countries, default_keywords)
+    # Keep a flat union for logging/back-compat; prefer first country's order then others.
+    keywords: list[str] = []
+    seen: set[str] = set()
+    for country in countries:
+        for keyword in country_keywords[country]:
+            key = keyword.casefold()
+            if key in seen:
+                continue
+            seen.add(key)
+            keywords.append(keyword)
+    if not keywords:
+        raise ConfigError(
+            "No keywords found. Set top-level 'keywords' and/or country.*.keywords."
         )
 
     location_tiers = _load_location_tiers(raw, countries, config_path.parent)
@@ -268,6 +426,7 @@ def load_config(path: str | Path) -> AppConfig:
 
     return AppConfig(
         keywords=keywords,
+        country_keywords=country_keywords,
         countries=countries,
         locations=locations,
         location_tiers=location_tiers,
@@ -280,59 +439,123 @@ def load_config(path: str | Path) -> AppConfig:
     )
 
 
-def _normalize_tier_order(order_raw: Any, field_name: str) -> tuple[str, ...]:
-    if not isinstance(order_raw, list) or not order_raw:
-        raise ConfigError(f"'{field_name}' must be a non-empty list.")
-    order = [str(item).strip().lower() for item in order_raw]
-    unknown = [tier for tier in order if tier not in LOCATION_TIERS]
-    if unknown:
-        raise ConfigError(
-            f"Unknown tiers in {field_name} {unknown}. Allowed: {', '.join(LOCATION_TIERS)}"
-        )
-    missing = [tier for tier in LOCATION_TIERS if tier not in order]
-    if missing:
-        order.extend(missing)
-    return tuple(order)
-
-
-def _load_tier_orders(raw: dict[str, Any], countries: list[str]) -> dict[str, tuple[str, ...]]:
-    """Per-country tier order. Accepts a global list or a country->list object."""
-    order_raw = raw.get("location_tier_order")
-    default = LOCATION_TIERS
-    result: dict[str, tuple[str, ...]] = {}
-
-    if isinstance(order_raw, dict):
-        for country in countries:
-            country_order = order_raw.get(country) or order_raw.get(country.lower())
-            if country_order is None:
-                result[country] = default
-            else:
-                result[country] = _normalize_tier_order(
-                    country_order, f"location_tier_order.{country}"
-                )
-        return result
-
-    if order_raw is None:
-        shared = default
-    else:
-        shared = _normalize_tier_order(order_raw, "location_tier_order")
-    return {country: shared for country in countries}
-
-
-def _tier_from_population(population: int, small_max: int, medium_max: int) -> str:
-    if population >= medium_max + 1:
+def _tier_from_population(
+    population: int,
+    *,
+    small: tuple[int, int],
+    medium: tuple[int, int],
+    large_min: int,
+) -> str:
+    if population >= large_min:
         return "large"
-    if population >= small_max + 1:
+    if medium[0] <= population <= medium[1]:
+        return "medium"
+    if small[0] <= population <= small[1]:
+        return "small"
+    # Between gaps (should not happen with contiguous rules) — nearest bucket.
+    if population > medium[1]:
+        return "large"
+    if population > small[1]:
         return "medium"
     return "small"
+
+
+def _parse_population_range(
+    value: Any,
+    label: str,
+    *,
+    open_ended: bool = False,
+) -> tuple[int, int | None]:
+    """Parse '5000-49999', '250000+', or [5000, 49999]."""
+    if isinstance(value, (list, tuple)) and len(value) >= 1:
+        low = int(str(value[0]).replace(",", "").strip())
+        if open_ended or len(value) == 1 or value[1] in (None, "", "+"):
+            return low, None
+        high = int(str(value[1]).replace(",", "").strip())
+        return low, high
+
+    text = str(value or "").strip().replace(" ", "").replace(",", "")
+    if not text:
+        raise ConfigError(f"'{label}' must look like 5000-49999 or 250000+.")
+    if text.endswith("+"):
+        low = int(text[:-1])
+        return low, None
+    if "-" in text:
+        left, right = text.split("-", 1)
+        return int(left), int(right)
+    if open_ended:
+        return int(text), None
+    raise ConfigError(f"'{label}' must look like 5000-49999 or 250000+.")
+
+
+def _parse_tier_rules(
+    rules: Any,
+    label: str,
+    *,
+    defaults: tuple[tuple[int, int], tuple[int, int], int] | None = None,
+) -> tuple[int, tuple[int, int], tuple[int, int], int]:
+    """Return (min_population, small_range, medium_range, large_min)."""
+    default_small = (5000, 49999)
+    default_medium = (50000, 249999)
+    default_large_min = 250000
+    if defaults is not None:
+        default_small, default_medium, default_large_min = defaults
+
+    if rules is None:
+        return default_small[0], default_small, default_medium, default_large_min
+    if not isinstance(rules, dict):
+        raise ConfigError(f"'{label}' must be an object.")
+
+    # New clear form:
+    #   "small": "5000-49999", "medium": "50000-249999", "large": "250000+"
+    if "small" in rules or "medium" in rules or "large" in rules:
+        small_lo, small_hi = _parse_population_range(
+            rules.get("small", f"{default_small[0]}-{default_small[1]}"),
+            f"{label}.small",
+        )
+        medium_lo, medium_hi = _parse_population_range(
+            rules.get("medium", f"{default_medium[0]}-{default_medium[1]}"),
+            f"{label}.medium",
+        )
+        large_min, _ = _parse_population_range(
+            rules.get("large", f"{default_large_min}+"),
+            f"{label}.large",
+            open_ended=True,
+        )
+        if small_hi is None or medium_hi is None:
+            raise ConfigError(f"'{label}.small/medium' need both ends, e.g. 5000-49999.")
+        if not (small_lo <= small_hi < medium_lo <= medium_hi < large_min):
+            raise ConfigError(
+                f"'{label}' ranges must be in order: small then medium then large "
+                f"(got small {small_lo}-{small_hi}, medium {medium_lo}-{medium_hi}, "
+                f"large {large_min}+)."
+            )
+        return small_lo, (small_lo, small_hi), (medium_lo, medium_hi), large_min
+
+    # Legacy form (still accepted).
+    min_population = max(0, int(rules.get("min_population", default_small[0])))
+    small_max = int(rules.get("small_max_population", default_small[1]))
+    medium_max = int(rules.get("medium_max_population", default_medium[1]))
+    large_min = int(rules.get("large_min_population", medium_max + 1))
+    if "large_min_population" not in rules:
+        large_min = medium_max + 1
+    if small_max < min_population or medium_max < small_max or large_min <= medium_max:
+        raise ConfigError(f"'{label}' legacy populations are invalid.")
+    return (
+        min_population,
+        (min_population, small_max),
+        (small_max + 1, medium_max),
+        large_min,
+    )
 
 
 def _load_locations_csv(
     csv_path: Path,
     *,
-    min_population: int = 0,
-    small_max: int = 49999,
-    medium_max: int = 249999,
+    min_population: int = 5000,
+    small: tuple[int, int] = (5000, 49999),
+    medium: tuple[int, int] = (50000, 249999),
+    large_min: int = 250000,
 ) -> dict[str, list[str]]:
     """Load city list from CSV.
 
@@ -365,6 +588,10 @@ def _load_locations_csv(
                     location = f"{city}, {state}"
             if not location:
                 continue
+            # Hawaiian names often start with okina/' — strip for clean sheet/search labels.
+            location = re.sub(r"^[\u02BB\u02BC\u2018\u2019\u2032'ʻʼ]+", "", location).strip()
+            if not location:
+                continue
             if location.casefold() in seen:
                 continue
             seen.add(location.casefold())
@@ -382,11 +609,20 @@ def _load_locations_csv(
             if population < min_population:
                 continue
 
-            tier = ""
-            if "tier" in fields:
-                tier = (row.get(fields["tier"]) or "").strip().lower()
-            if tier not in LOCATION_TIERS:
-                tier = _tier_from_population(population, small_max, medium_max)
+            # Prefer live population cutoffs so per-country location_tier_rules apply.
+            if population > 0:
+                tier = _tier_from_population(
+                    population,
+                    small=small,
+                    medium=medium,
+                    large_min=large_min,
+                )
+            else:
+                tier = ""
+                if "tier" in fields:
+                    tier = (row.get(fields["tier"]) or "").strip().lower()
+                if tier not in LOCATION_TIERS:
+                    continue
 
             tiers[tier].append((population, location))
 
@@ -416,20 +652,31 @@ def _load_location_tiers(
     total = 0
 
     files_raw = raw.get("location_files") or {}
-    if not isinstance(files_raw, dict):
+    if files_raw and not isinstance(files_raw, dict):
         raise ConfigError("'location_files' must be an object of country -> csv path.")
+    if not isinstance(files_raw, dict):
+        files_raw = {}
 
-    tier_rules = raw.get("location_tier_rules") or {}
-    if not isinstance(tier_rules, dict):
-        raise ConfigError("'location_tier_rules' must be an object.")
-    min_population = max(0, int(tier_rules.get("min_population", 0)))
-    small_max = int(tier_rules.get("small_max_population", 49999))
-    medium_max = int(tier_rules.get("medium_max_population", 249999))
-    if small_max < 0 or medium_max < small_max:
-        raise ConfigError("'location_tier_rules' populations are invalid.")
+    _, global_small, global_medium, global_large = _parse_tier_rules(
+        raw.get("location_tier_rules"),
+        "location_tier_rules",
+    )
+    global_defaults = (global_small, global_medium, global_large)
 
     for country in countries:
-        file_value = files_raw.get(country) or files_raw.get(country.lower())
+        nested = _country_block(raw, country)
+        min_population, small, medium, large_min = _parse_tier_rules(
+            nested.get("location_tier_rules"),
+            f"country.{country}.location_tier_rules",
+            defaults=global_defaults,
+        )
+        # Country block fully defines ranges; min is always small low.
+        min_population = small[0]
+        file_value = (
+            nested.get("location_file")
+            or files_raw.get(country)
+            or files_raw.get(country.lower())
+        )
         if file_value:
             csv_path = Path(str(file_value))
             if not csv_path.is_absolute():
@@ -437,8 +684,9 @@ def _load_location_tiers(
             loaded = _load_locations_csv(
                 csv_path,
                 min_population=min_population,
-                small_max=small_max,
-                medium_max=medium_max,
+                small=small,
+                medium=medium,
+                large_min=large_min,
             )
             result[country] = loaded
             total += sum(len(v) for v in loaded.values())
@@ -446,7 +694,12 @@ def _load_location_tiers(
     tiers_raw = raw.get("location_tiers")
     if isinstance(tiers_raw, dict) and tiers_raw:
         for country in countries:
-            if files_raw.get(country) or files_raw.get(country.lower()):
+            nested = _country_block(raw, country)
+            if (
+                nested.get("location_file")
+                or files_raw.get(country)
+                or files_raw.get(country.lower())
+            ):
                 continue
             country_block = tiers_raw.get(country) or tiers_raw.get(country.lower()) or {}
             if not isinstance(country_block, dict):
@@ -474,7 +727,8 @@ def _load_location_tiers(
 
     if total == 0:
         raise ConfigError(
-            "No locations found. Provide location_files, location_tiers, or locations."
+            "No locations found. Provide country.*.location_file, location_files, "
+            "location_tiers, or locations."
         )
     return result
 

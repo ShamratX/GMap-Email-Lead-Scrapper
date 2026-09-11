@@ -152,6 +152,13 @@ UK_HINT_RE = re.compile(
     r"|[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}\b",
     re.I,
 )
+AU_HINT_RE = re.compile(
+    r"\b(Australia|Australian|NSW|VIC|QLD|SA|WA|TAS|NT|ACT|"
+    r"New South Wales|Victoria|Queensland|South Australia|"
+    r"Western Australia|Tasmania|Northern Territory|"
+    r"Australian Capital Territory)\b",
+    re.I,
+)
 
 
 def _norm(value: str) -> str:
@@ -213,7 +220,7 @@ def needs_complex_web(category: str, keyword: str) -> bool:
 def country_matches(address: str, country: str) -> bool:
     """Reject listings whose address clearly belongs to another country.
 
-    Searches are already scoped to US / CA / UK Maps + city, so a missing
+    Searches are already scoped to the selected country Maps + city, so a missing
     state/province hint is allowed; a conflicting country is not.
     """
     blob = address or ""
@@ -221,23 +228,39 @@ def country_matches(address: str, country: str) -> bool:
         CA_PROVINCE_RE.search(blob) and not US_STATE_RE.search(blob)
     ))
     has_uk = bool(UK_HINT_RE.search(blob))
+    has_au = bool(AU_HINT_RE.search(blob) or re.search(r"\bAustralia\b", blob, re.I))
     has_us = bool(
         re.search(r"\b(USA|United States)\b", blob, re.I) or US_STATE_RE.search(blob)
     )
     if country == "US":
-        return not (has_canada or (has_uk and not has_us))
+        return not (has_canada or has_au or (has_uk and not has_us))
     if country == "CA":
-        if re.search(r"\b(United Kingdom|England|Scotland|Wales)\b", blob, re.I):
+        if re.search(
+            r"\b(United Kingdom|England|Scotland|Wales|Australia)\b",
+            blob,
+            re.I,
+        ):
             return False
         if has_us and not has_canada:
             return False
         return True
     if country == "UK":
-        if re.search(r"\b(Canada|United States|USA)\b", blob, re.I):
+        if re.search(
+            r"\b(Canada|United States|USA|Australia)\b",
+            blob,
+            re.I,
+        ):
+            return False
+        return True
+    if country == "AU":
+        if re.search(
+            r"\b(Canada|United States|USA|United Kingdom|England|Scotland|Wales)\b",
+            blob,
+            re.I,
+        ):
             return False
         return True
     return False
-
 
 def is_independent(name: str) -> bool:
     if is_franchise(name):

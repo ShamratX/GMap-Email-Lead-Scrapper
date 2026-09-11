@@ -60,7 +60,12 @@ def launch_browser(playwright: Playwright, headless: bool, slow_mo_ms: int) -> B
 
 
 def new_context(browser: Browser, timeout_ms: int, country: str) -> BrowserContext:
-    locale = {"US": "en-US", "CA": "en-CA", "UK": "en-GB"}.get(country, "en-US")
+    locale = {
+        "US": "en-US",
+        "CA": "en-CA",
+        "UK": "en-GB",
+        "AU": "en-AU",
+    }.get(country, "en-US")
     context = browser.new_context(
         locale=locale,
         user_agent=random.choice(USER_AGENTS),
@@ -104,7 +109,12 @@ def dismiss_consent(page: Page) -> None:
 
 def open_search(page: Page, country: str, query: str) -> None:
     base = MAPS_BASE_URLS[country]
-    gl = {"US": "us", "CA": "ca", "UK": "uk"}.get(country, "us")
+    gl = {
+        "US": "us",
+        "CA": "ca",
+        "UK": "uk",
+        "AU": "au",
+    }.get(country, "us")
     url = f"{base}/search/{query}?hl=en&gl={gl}"
     page.goto(url, wait_until="domcontentloaded")
     dismiss_consent(page)

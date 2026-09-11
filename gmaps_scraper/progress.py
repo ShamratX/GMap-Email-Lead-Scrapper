@@ -40,12 +40,23 @@ class ProgressTracker:
         visited_raw = raw.get("visited") or {}
         self.visited = {key: set(values) for key, values in visited_raw.items()}
         logger.info(
-            "Resume loaded: %s searches already finished",
+            "Resume loaded: %s searches finished, %s in-progress searches with saved listings",
             len(self.completed),
+            len(self.visited),
         )
 
+    def flush(self) -> None:
+        """Force-save progress to disk (call on Ctrl+C / shutdown)."""
+        with self._lock:
+            self._dump(force=True)
+
+    def visited_count(self, keyword: str, country: str, location: str) -> int:
+        key = job_key(keyword, country, location)
+        with self._lock:
+            return len(self.visited.get(key) or ())
+
     def _dump(self, force: bool = False) -> None:
-        if not force and self._unsaved < 15:
+        if not force and self._unsaved < 2:
             return
         payload = {
             "completed_jobs": sorted(self.completed),
@@ -81,7 +92,8 @@ class ProgressTracker:
         with self._lock:
             self.visited.setdefault(key, set()).add(listing)
             self._unsaved += 1
-            self._dump(force=False)
+            # Save often so Ctrl+C mid-search still resumes past checked listings.
+            self._dump(force=self._unsaved >= 1)
 
     def mark_job_done(self, keyword: str, country: str, location: str) -> None:
         key = job_key(keyword, country, location)
