@@ -320,9 +320,13 @@ def _scrape_job(
             stats["skipped"] += 1
             logger.info("Feed skip: Website icon on card (no open)")
             continue
-        # Do not skip when review_count is missing on the feed card — open and re-check.
-        # Many good leads only show "(N)" reliably after the place panel loads.
-        if reviews is not None and (reviews < min_reviews or reviews > max_reviews):
+        # Skip without opening when rating/reviews are missing or out of range on the card.
+        if reviews is None:
+            progress.mark_listing_done(job.keyword, job.country, job.location, url)
+            stats["skipped"] += 1
+            logger.info("Feed skip: reviews missing on card (no open)")
+            continue
+        if reviews < min_reviews or reviews > max_reviews:
             progress.mark_listing_done(job.keyword, job.country, job.location, url)
             stats["skipped"] += 1
             logger.info(
@@ -332,7 +336,12 @@ def _scrape_job(
                 max_reviews,
             )
             continue
-        if rating is not None and (rating < min_rating or rating > max_rating):
+        if rating is None:
+            progress.mark_listing_done(job.keyword, job.country, job.location, url)
+            stats["skipped"] += 1
+            logger.info("Feed skip: rating missing on card (no open)")
+            continue
+        if rating < min_rating or rating > max_rating:
             progress.mark_listing_done(job.keyword, job.country, job.location, url)
             stats["skipped"] += 1
             logger.info(

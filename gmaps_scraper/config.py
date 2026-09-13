@@ -57,12 +57,13 @@ class OutputConfig:
     write_excel: bool = True
     email_template: str = (
         "Hi [Company Name],\n\n"
-        "I found your [business type] business in [city] through Google.\n\n"
+        "found your [business type] business in [city] through Google.\n\n"
         "We notice that you have already [X] reviews with [x]-star rating. Which is a strong sign "
         "for your business. However, with your local business presence you should improve your "
-        "Google Business Profile, reviews & website to build your consumer trust & opportunities "
-        "that may help to get more calls from Google.\n\n"
-        "If you want, I can send you a free instant audit, what things need to be improve."
+        "Google Business Profile, Google Review Removal with Management & build your website for "
+        "consumer trust and potentially generate more calls from Google\n\n"
+        "If you want, I can send you a free instant audit, what things need to be improve.\n\n"
+        "Townloc Digital Marketing Agency"
     )
 
 

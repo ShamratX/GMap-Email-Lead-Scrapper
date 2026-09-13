@@ -59,14 +59,23 @@ def clean_place_label(value: str) -> str:
 
 
 def sheet_safe_email_text(value: str) -> str:
-    """Single-line message so Excel/Sheets copy does not wrap text in quotes."""
+    """Clean email text; keep blank-line section spacing for Sheets/Excel."""
     text = (value or "").strip().strip('"').strip("'")
     text = text.replace("\r\n", "\n").replace("\r", "\n")
     # Fix already-filled messages that still contain a leading city okina/quote.
     text = re.sub(r"\bin [\u02BB\u02BC\u2018\u2019\u2032\u0060'ʻʼ`]+\s*", "in ", text)
-    text = re.sub(r"\n+", " ", text)
-    text = re.sub(r" {2,}", " ", text)
-    return text.strip().strip('"')
+    lines = [re.sub(r" {2,}", " ", line).strip() for line in text.split("\n")]
+    parts: list[str] = []
+    blank_pending = False
+    for line in lines:
+        if not line:
+            blank_pending = True
+            continue
+        if parts and blank_pending:
+            parts.append("")
+        parts.append(line)
+        blank_pending = False
+    return "\n".join(parts).strip().strip('"')
 
 
 def sanitize_export_row(row: dict[str, str]) -> dict[str, str]:
@@ -490,11 +499,15 @@ class LeadExporter:
 
         for row_index, row in enumerate(rows, start=2):
             clean = sanitize_export_row(row)
-            sheet.row_dimensions[row_index].height = 18
+            email_lines = (clean.get("email_template") or "").count("\n") + 1
+            sheet.row_dimensions[row_index].height = max(18, min(120, email_lines * 15))
             for col, name in enumerate(FIELDNAMES, start=1):
                 value = clean.get(name, "")
                 cell = sheet.cell(row=row_index, column=col, value=value)
-                cell.alignment = Alignment(vertical="center", wrap_text=False)
+                if name == "email_template":
+                    cell.alignment = Alignment(vertical="top", wrap_text=True)
+                else:
+                    cell.alignment = Alignment(vertical="center", wrap_text=False)
                 if name == "phone":
                     cell.number_format = "@"
                     cell.value = str(value or "")
