@@ -222,7 +222,12 @@ def _force_english_maps_url(url: str, country: str) -> str:
     return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), parts.fragment))
 
 
-def _to_export_row(lead: dict[str, Any], job: SearchJob, email_template: str = "") -> dict[str, str]:
+def _to_export_row(
+    lead: dict[str, Any],
+    job: SearchJob,
+    email_template: str = "",
+    email_template_2: str = "",
+) -> dict[str, str]:
     rating = lead.get("star_rating")
     reviews = lead.get("review_count")
     rating_out = ""
@@ -232,13 +237,14 @@ def _to_export_row(lead: dict[str, Any], job: SearchJob, email_template: str = "
         except (TypeError, ValueError):
             rating_out = str(rating)
     phone = str(lead.get("phone") or "").strip()
-    if phone and not phone.startswith("+"):
+    if phone:
         phone = _normalize_phone(phone, job.country)
     address = _english_address(lead.get("address") or "")
     row = {
         "business_name": lead.get("business_name") or "",
         "phone": phone,
         "whatsapp": lead.get("whatsapp") or "Unknown",
+        "website": (lead.get("website") or "").strip(),
         "address": address,
         "star_rating": rating_out,
         "review_count": "" if reviews is None else str(reviews),
@@ -251,6 +257,7 @@ def _to_export_row(lead: dict[str, Any], job: SearchJob, email_template: str = "
         "business_status": lead.get("business_status") or "",
     }
     row["email_template"] = fill_email_template(email_template, row)
+    row["email_template_2"] = fill_email_template(email_template_2, row)
     return row
 
 
@@ -405,7 +412,12 @@ def _scrape_job(
         score, priority = score_lead(extracted, job_filters)
         extracted["lead_score"] = score
         extracted["priority"] = priority
-        row = _to_export_row(extracted, job, config.output.email_template)
+        row = _to_export_row(
+            extracted,
+            job,
+            config.output.email_template,
+            config.output.email_template_2,
+        )
         if exporter.append(row):
             stats["qualified"] += 1
             logger.info(

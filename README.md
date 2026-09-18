@@ -211,7 +211,9 @@ UK.filters
 The shared configuration includes:
 
 * `scraper` → workers, delays, headless mode, retries
-* `output` → base file names and email template
+* `output` → base file names and email templates (`email_template`, `email_template_2`)
+
+Both templates are filled per lead and written as separate sheet columns.
 
 Supported email template placeholders:
 
@@ -402,3 +404,15 @@ python main.py --clean-start
 ## Project
 
 **Repository:** `google-map-lead-scraper-bot`
+
+
+
+
+
+# removal template only.
+# "email_template": "Hi [Company Name] — checked your [city] Google listing: [X] reviews at [x]★. A few low-star reviews are likely hurting trust and costing you calls. Want me to check which ones can be actioned?"
+
+# "email_template": "Hi [Company Name] — checked your [city] Google listing: [X] reviews at [x]★. A few low-star reviews and weak profile setup are likely cutting your calls. Can I send you a quick free audit?"
+
+# if reply yes
+# Sure — 2 main gaps: 1) low-star reviews hurting trust 2) weak Google profile setup. We can help with review removal/management + profile optimize.

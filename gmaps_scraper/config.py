@@ -65,6 +65,11 @@ class OutputConfig:
         "If you want, I can send you a free instant audit, what things need to be improve.\n\n"
         "Townloc Digital Marketing Agency"
     )
+    email_template_2: str = (
+        "Hi [Company Name] — checked your [city] Google listing: [X] reviews at [x]-rating. "
+        "A few low-star reviews, weak profile setup & no website usually cuts calls, and nearby "
+        "higher-rated listings are likely taking some of those. Can I send you a quick free audit?"
+    )
 
 
 LOCATION_TIERS = ("small", "medium", "large")
@@ -343,11 +348,19 @@ def _load_output(raw: dict[str, Any]) -> OutputConfig:
         email_template = str(template).strip()
         if not email_template:
             raise ConfigError("'output.email_template' must be a non-empty string when set.")
+    template_2 = data.get("email_template_2")
+    if template_2 is None:
+        email_template_2 = OutputConfig.email_template_2
+    else:
+        email_template_2 = str(template_2).strip()
+        if not email_template_2:
+            raise ConfigError("'output.email_template_2' must be a non-empty string when set.")
     return OutputConfig(
         csv_path=str(data.get("csv_path", "google_maps_leads.csv")),
         xlsx_path=str(data.get("xlsx_path", "google_maps_leads.xlsx")),
         write_excel=bool(data.get("write_excel", True)),
         email_template=email_template,
+        email_template_2=email_template_2,
     )
 
 

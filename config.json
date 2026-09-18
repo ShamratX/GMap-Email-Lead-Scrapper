@@ -9,8 +9,8 @@
     "US": {
       "location_file": "data/us_locations.csv",
       "keywords": [
-        "Pressure washing",
-        "Car detailing"
+        "Plumber",
+        "HVAC"
       ],
       "location_tier_order": [
         "small",
@@ -23,10 +23,10 @@
         "large": "100000+"
       },
       "filters": {
-        "min_reviews": 30,
-        "max_reviews": 500,
+        "min_reviews": 20,
+        "max_reviews": 150,
         "min_rating": 3,
-        "max_rating": 4.9,
+        "max_rating": 4.3,
         "require_no_website": true,
         "require_phone": true,
         "require_address": false,
@@ -52,10 +52,10 @@
         "large": "100000+"
       },
       "filters": {
-        "min_reviews": 30,
-        "max_reviews": 500,
+        "min_reviews": 20,
+        "max_reviews": 150,
         "min_rating": 3,
-        "max_rating": 4.9,
+        "max_rating": 4.3,
         "require_no_website": true,
         "require_phone": true,
         "require_address": false,
@@ -81,10 +81,10 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 30,
-        "max_reviews": 500,
+        "min_reviews": 20,
+        "max_reviews": 150,
         "min_rating": 3,
-        "max_rating": 4.9,
+        "max_rating": 4.3,
         "require_no_website": true,
         "require_phone": true,
         "require_address": false,
@@ -110,10 +110,10 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 30,
-        "max_reviews": 500,
+        "min_reviews": 20,
+        "max_reviews": 150,
         "min_rating": 3,
-        "max_rating": 4.9,
+        "max_rating": 4.3,
         "require_no_website": true,
         "require_phone": true,
         "require_address": false,
@@ -137,6 +137,7 @@
     "csv_path": "google_maps_leads.csv",
     "xlsx_path": "google_maps_leads.xlsx",
     "write_excel": true,
-    "email_template": "Hi [Company Name],\n\nfound your [business type] business in [city] through Google.\n\nWe notice that you have already [X] reviews with [x]-star rating. Which is a strong sign for your business. However, with your local business presence you should improve your Google Business Profile, Google Review Removal with Management & build your website for consumer trust and potentially generate more calls from Google\n\nIf you want, I can send you a free instant audit, what things need to be improve.\n\nTownloc Digital Marketing Agency"
+    "email_template": "Hi [Business Name] — checked your [City] Google listing: [X] reviews at [x]-rating. A few low-star reviews, weak profile setup & no website usually cut calls. I help local businesses fix these Google issues so they get more calls. Can I send you a quick free audit?",
+    "email_template_2": "Hi [Company Name] — checked your [city] Google listing: [X] reviews at [x]-rating. A few low-star reviews, weak profile setup & no website usually cut calls, and nearby higher-rated listings are likely taking some of those. I help local businesses fix these Google issues so they get more calls. Can I send you a quick free audit?"
   }
 }

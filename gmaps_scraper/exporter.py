@@ -21,7 +21,11 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-from gmaps_scraper.extractor import extract_place_id, listing_dedupe_key
+from gmaps_scraper.extractor import (
+    _normalize_phone,
+    extract_place_id,
+    listing_dedupe_key,
+)
 from gmaps_scraper.config import OutputConfig
 
 logger = logging.getLogger("gmaps_scraper")
@@ -30,6 +34,7 @@ FIELDNAMES = [
     "business_name",
     "phone",
     "whatsapp",
+    "website",
     "address",
     "star_rating",
     "review_count",
@@ -41,6 +46,7 @@ FIELDNAMES = [
     "priority",
     "business_status",
     "email_template",
+    "email_template_2",
 ]
 
 
@@ -83,8 +89,14 @@ def sanitize_export_row(row: dict[str, str]) -> dict[str, str]:
     out = {field: (row.get(field) or "") for field in FIELDNAMES}
     out["search_location"] = clean_place_label(out.get("search_location") or "")
     out["email_template"] = sheet_safe_email_text(out.get("email_template") or "")
-    out["phone"] = (out.get("phone") or "").strip()
+    out["email_template_2"] = sheet_safe_email_text(out.get("email_template_2") or "")
     out["country"] = (out.get("country") or "").strip().upper()
+    phone = _phone_from_csv(out.get("phone") or "")
+    if phone:
+        # Re-apply E.164 so Excel/Sheets save/reload cannot leave bare digits.
+        out["phone"] = _normalize_phone(phone, out["country"])
+    else:
+        out["phone"] = ""
     return out
 
 
@@ -118,18 +130,29 @@ def fill_email_template(template: str, values: dict[str, str]) -> str:
 def _phone_for_csv(phone: str) -> str:
     """Keep leading + when Excel opens the CSV (otherwise + is stripped)."""
     value = (phone or "").strip()
+    if not value:
+        return ""
+    if not value.startswith("+"):
+        # Digits-only cells still need formula wrap after later normalize.
+        value = f"+{value}" if value[:1].isdigit() else value
     if value.startswith("+"):
         return f'="{value}"'
     return value
 
 
 def _phone_from_csv(phone: str) -> str:
+    """Undo Excel/Sheets CSV protections and recover a dialable phone string."""
     value = (phone or "").strip()
-    match = re.match(r'^="(\+[^"]+)"$', value)
+    if not value:
+        return ""
+    # Common Excel text/formula forms: =" +1...", ="+1...", '+1...
+    match = re.match(r'^="(\+?[^"]+)"$', value)
     if match:
-        return match.group(1)
-    if value.startswith("=") and value[1:].startswith("+"):
-        return value[1:].strip('"')
+        value = match.group(1).strip()
+    elif value.startswith("="):
+        value = value[1:].strip().strip('"').strip()
+    if value.startswith("'"):
+        value = value[1:].strip()
     return value
 
 
@@ -264,34 +287,41 @@ class LeadExporter:
             )
             return False
 
-    def _load_csv_rows(self, csv_path: Path) -> tuple[list[dict[str, str]], list[str]]:
+    def _load_csv_rows(self, csv_path: Path) -> tuple[list[dict[str, str]], list[str], bool]:
         loaded: list[dict[str, str]] = []
         existing_fields: list[str] = []
+        needs_rewrite = False
         if not csv_path.exists():
-            return loaded, existing_fields
+            return loaded, existing_fields, needs_rewrite
         try:
             with csv_path.open("r", newline="", encoding="utf-8-sig") as handle:
                 reader = csv.DictReader(handle)
                 existing_fields = list(reader.fieldnames or [])
                 for row in reader:
                     normalized = {field: (row.get(field) or "") for field in FIELDNAMES}
-                    normalized["phone"] = _phone_from_csv(row.get("phone") or "")
+                    raw_phone = row.get("phone") or ""
+                    normalized["phone"] = _phone_from_csv(raw_phone)
                     normalized = sanitize_export_row(normalized)
-                    normalized["phone"] = _phone_from_csv(
-                        row.get("phone") or normalized.get("phone") or ""
-                    )
                     if not (normalized.get("email_template") or "").strip():
                         normalized["email_template"] = fill_email_template(
                             OutputConfig.email_template, normalized
                         )
+                    if not (normalized.get("email_template_2") or "").strip():
+                        normalized["email_template_2"] = fill_email_template(
+                            OutputConfig.email_template_2, normalized
+                        )
+                    # Rewrite when Excel stripped + or dropped the ="..." protect wrap.
+                    expected_phone_csv = _phone_for_csv(normalized.get("phone") or "")
+                    if (raw_phone or "").strip() != expected_phone_csv:
+                        needs_rewrite = True
                     loaded.append(normalized)
         except PermissionError:
             logger.warning(
                 "Could not read %s (locked). Continuing with in-memory leads only.",
                 csv_path.name,
             )
-            return [], []
-        return loaded, existing_fields
+            return [], [], False
+        return loaded, existing_fields, needs_rewrite
 
     def _init_country(self, country: str, *, force_empty: bool) -> None:
         code = self._ensure_country(country)
@@ -303,13 +333,17 @@ class LeadExporter:
             self._write_csv_snapshot(code, [])
             return
 
-        loaded, existing_fields = self._load_csv_rows(csv_path)
+        loaded, existing_fields, phones_need_rewrite = self._load_csv_rows(csv_path)
         for row in loaded:
             row["country"] = code
             self._remember_row(row)
         self._rows_by_country[code] = loaded
 
-        if not csv_path.exists() or existing_fields != FIELDNAMES:
+        if (
+            not csv_path.exists()
+            or existing_fields != FIELDNAMES
+            or phones_need_rewrite
+        ):
             self._must_rewrite[code] = True
             self._write_csv_snapshot(code, self._rows_by_country[code])
             return
@@ -335,7 +369,7 @@ class LeadExporter:
             if csv_path.exists():
                 return
 
-        loaded, _ = self._load_csv_rows(self.base_csv_path)
+        loaded, _, _ = self._load_csv_rows(self.base_csv_path)
         if not loaded:
             return
 
@@ -484,6 +518,7 @@ class LeadExporter:
             "business_name": 28,
             "phone": 16,
             "whatsapp": 12,
+            "website": 28,
             "address": 36,
             "star_rating": 11,
             "review_count": 12,
@@ -495,16 +530,20 @@ class LeadExporter:
             "priority": 10,
             "business_status": 14,
             "email_template": 60,
+            "email_template_2": 60,
         }
 
         for row_index, row in enumerate(rows, start=2):
             clean = sanitize_export_row(row)
-            email_lines = (clean.get("email_template") or "").count("\n") + 1
+            email_lines = max(
+                (clean.get("email_template") or "").count("\n") + 1,
+                (clean.get("email_template_2") or "").count("\n") + 1,
+            )
             sheet.row_dimensions[row_index].height = max(18, min(120, email_lines * 15))
             for col, name in enumerate(FIELDNAMES, start=1):
                 value = clean.get(name, "")
                 cell = sheet.cell(row=row_index, column=col, value=value)
-                if name == "email_template":
+                if name in ("email_template", "email_template_2"):
                     cell.alignment = Alignment(vertical="top", wrap_text=True)
                 else:
                     cell.alignment = Alignment(vertical="center", wrap_text=False)
@@ -543,15 +582,9 @@ class LeadExporter:
             return False
 
     def finalize_excel(self) -> None:
+        # Keep discovery/append order so Excel row numbers stay stable.
         with self._lock:
-            snapshot = {
-                code: sorted(
-                    list(rows),
-                    key=lambda row: int(float(row.get("lead_score") or 0)),
-                    reverse=True,
-                )
-                for code, rows in self._rows_by_country.items()
-            }
+            snapshot = {code: list(rows) for code, rows in self._rows_by_country.items()}
 
         for attempt in range(6):
             all_ok = True
