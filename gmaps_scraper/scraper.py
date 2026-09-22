@@ -7,7 +7,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from typing import Any
-from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urljoin, urlparse, urlsplit, urlunsplit
 
 from playwright.sync_api import TimeoutError as PlaywrightTimeoutError, sync_playwright
 
@@ -15,7 +15,13 @@ from gmaps_scraper.browser import dismiss_consent, launch_browser, new_context, 
 from gmaps_scraper.config import AppConfig, MAPS_BASE_URLS, LOCATION_TIERS
 from gmaps_scraper.location_stats import LocationYieldTracker
 from gmaps_scraper.delays import DelayRotator
+from gmaps_scraper.email_finder import (
+    find_email_from_website,
+    is_deliverable_email,
+    unwrap_website_url,
+)
 from gmaps_scraper.exporter import LeadExporter, clean_place_label, fill_email_template
+from gmaps_scraper.web_search import find_websites_for_business
 from gmaps_scraper.extractor import (
     _english_address,
     _normalize_phone,
@@ -222,6 +228,16 @@ def _force_english_maps_url(url: str, country: str) -> str:
     return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), parts.fragment))
 
 
+def _website_host(url: str) -> str:
+    try:
+        host = (urlparse(unwrap_website_url(url)).netloc or "").lower()
+    except ValueError:
+        return ""
+    if host.startswith("www."):
+        host = host[4:]
+    return host
+
+
 def _to_export_row(
     lead: dict[str, Any],
     job: SearchJob,
@@ -245,6 +261,7 @@ def _to_export_row(
         "phone": phone,
         "whatsapp": lead.get("whatsapp") or "Unknown",
         "website": (lead.get("website") or "").strip(),
+        "email": (lead.get("email") or "").strip(),
         "address": address,
         "star_rating": rating_out,
         "review_count": "" if reviews is None else str(reviews),
@@ -252,8 +269,6 @@ def _to_export_row(
         "country": job.country,
         "search_location": clean_place_label(job.location),
         "maps_url": lead.get("maps_url") or "",
-        "lead_score": str(lead.get("lead_score") or 0),
-        "priority": lead.get("priority") or "Low",
         "business_status": lead.get("business_status") or "",
     }
     row["email_template"] = fill_email_template(email_template, row)
@@ -322,11 +337,8 @@ def _scrape_job(
         url = _absolute_maps_url(job.country, card["url"])
         reviews = card.get("review_count")
         rating = card.get("rating")
-        if job_filters.require_no_website and card.get("has_website"):
-            progress.mark_listing_done(job.keyword, job.country, job.location, url)
-            stats["skipped"] += 1
-            logger.info("Feed skip: Website icon on card (no open)")
-            continue
+        # Do not skip on missing feed website icon — detail page or name search
+        # may still yield a real website + email.
         # Skip without opening when rating/reviews are missing or out of range on the card.
         if reviews is None:
             progress.mark_listing_done(job.keyword, job.country, job.location, url)
@@ -389,7 +401,6 @@ def _scrape_job(
             stats["errors"] += 1
             continue
 
-        progress.mark_listing_done(job.keyword, job.country, job.location, url)
         stats["inspected"] += 1
         extracted["keyword"] = job.keyword
         extracted["country"] = job.country
@@ -399,6 +410,58 @@ def _scrape_job(
             extracted["review_count"] = card.get("review_count")
         if extracted.get("star_rating") is None and card.get("rating") is not None:
             extracted["star_rating"] = card.get("rating")
+
+        try:
+            website = unwrap_website_url(extracted.get("website") or "")
+            extracted["website"] = website
+            maps_website = website
+            email = (extracted.get("email") or "").strip()
+            if email and not is_deliverable_email(email):
+                logger.info(
+                    "Maps email failed MX/format (%s): %s",
+                    extracted.get("business_name"),
+                    email,
+                )
+                email = ""
+                extracted["email"] = ""
+
+            if website and not email:
+                email = find_email_from_website(website)
+                extracted["email"] = email
+
+            # Name search when Maps has no site, or Maps site had no usable email.
+            if not email:
+                city = clean_place_label(job.location)
+                name = (extracted.get("business_name") or "").strip()
+                maps_host = _website_host(maps_website)
+                for candidate in find_websites_for_business(name, city):
+                    if maps_host and _website_host(candidate) == maps_host:
+                        continue
+                    found = find_email_from_website(candidate)
+                    if found:
+                        website = candidate
+                        email = found
+                        extracted["website"] = website
+                        extracted["email"] = email
+                        logger.info(
+                            "Website+email via search: %s -> %s | %s",
+                            name,
+                            website,
+                            email,
+                        )
+                        break
+        except Exception as exc:
+            logger.warning(
+                "Website/email resolve failed for %s: %s",
+                extracted.get("business_name") or url,
+                exc,
+            )
+            stats["errors"] += 1
+            continue
+
+        # Mark done only after a completed resolve attempt (not on transient errors above).
+        progress.mark_listing_done(job.keyword, job.country, job.location, url)
+
         accepted, reason = qualifies(extracted, job_filters)
         if not accepted:
             stats["skipped"] += 1
@@ -412,6 +475,22 @@ def _scrape_job(
         score, priority = score_lead(extracted, job_filters)
         extracted["lead_score"] = score
         extracted["priority"] = priority
+        email = (extracted.get("email") or "").strip()
+        if email and not is_deliverable_email(email):
+            logger.info(
+                "Skipped %s (email_failed_mx_or_format: %s)",
+                extracted.get("business_name"),
+                email,
+            )
+            extracted["email"] = ""
+            email = ""
+        if not email:
+            stats["skipped"] += 1
+            logger.info(
+                "Skipped %s (missing_email)",
+                extracted.get("business_name"),
+            )
+            continue
         row = _to_export_row(
             extracted,
             job,
@@ -422,8 +501,8 @@ def _scrape_job(
             stats["qualified"] += 1
             logger.info(
                 "Lead [%s/%s]: %s | %s | %s reviews",
-                row["priority"],
-                row["lead_score"],
+                priority,
+                score,
                 row["business_name"],
                 row["phone"],
                 row["review_count"],

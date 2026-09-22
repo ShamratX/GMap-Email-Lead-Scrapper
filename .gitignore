@@ -11,4 +11,7 @@ logs/
 screenshots/
 google_maps_leads.csv
 google_maps_leads.xlsx
+google_maps_leads_*.csv
+google_maps_leads_*.xlsx
+*_clean.csv
 debug-*.png

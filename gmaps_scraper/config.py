@@ -22,19 +22,18 @@ MAPS_BASE_URLS = {
 
 @dataclass(frozen=True)
 class FilterConfig:
-    require_no_website: bool = True
-    min_reviews: int = 50
-    max_reviews: int = 300
-    min_rating: float = 4.5
-    max_rating: float = 4.9
+    require_website: bool = True
+    # Unrestricted until config.json sets real limits.
+    min_reviews: int = 0
+    max_reviews: int = 10_000_000
+    min_rating: float = 0.0
+    max_rating: float = 5.0
     require_phone: bool = True
     require_address: bool = True
     require_open: bool = True
     exclude_franchises: bool = True
     exclude_complex_web_needs: bool = True
     prefer_min_photos: int = 20
-    prefer_review_max: int = 300
-    prefer_min_rating: float = 4.5
     recent_review_days: int = 90
 
 
@@ -118,16 +117,16 @@ def _load_filters(raw: dict[str, Any]) -> FilterConfig:
         data = {}
     if not isinstance(data, dict):
         raise ConfigError("'filters' must be an object.")
-    min_reviews = int(data.get("min_reviews", 50))
-    max_reviews = int(data.get("max_reviews", 300))
+    min_reviews = int(data.get("min_reviews", 0))
+    max_reviews = int(data.get("max_reviews", 10_000_000))
     if min_reviews < 0 or max_reviews < min_reviews:
         raise ConfigError("'filters.min_reviews' must be <= 'filters.max_reviews' and >= 0.")
-    min_rating = float(data.get("min_rating", 4.5))
-    max_rating = float(data.get("max_rating", 4.9))
+    min_rating = float(data.get("min_rating", 0))
+    max_rating = float(data.get("max_rating", 5))
     if min_rating < 0 or max_rating < min_rating:
         raise ConfigError("'filters.min_rating' must be <= 'filters.max_rating' and >= 0.")
     return FilterConfig(
-        require_no_website=bool(data.get("require_no_website", True)),
+        require_website=bool(data.get("require_website", True)),
         min_reviews=min_reviews,
         max_reviews=max_reviews,
         min_rating=min_rating,
@@ -138,15 +137,13 @@ def _load_filters(raw: dict[str, Any]) -> FilterConfig:
         exclude_franchises=bool(data.get("exclude_franchises", True)),
         exclude_complex_web_needs=bool(data.get("exclude_complex_web_needs", False)),
         prefer_min_photos=max(0, int(data.get("prefer_min_photos", 20))),
-        prefer_review_max=int(data.get("prefer_review_max", 300)),
-        prefer_min_rating=float(data.get("prefer_min_rating", 4.5)),
         recent_review_days=max(1, int(data.get("recent_review_days", 90))),
     )
 
 
 def _merge_filter_overrides(base: FilterConfig, overrides: dict[str, Any], label: str) -> FilterConfig:
     allowed = {
-        "require_no_website",
+        "require_website",
         "min_reviews",
         "max_reviews",
         "min_rating",
@@ -157,8 +154,6 @@ def _merge_filter_overrides(base: FilterConfig, overrides: dict[str, Any], label
         "exclude_franchises",
         "exclude_complex_web_needs",
         "prefer_min_photos",
-        "prefer_review_max",
-        "prefer_min_rating",
         "recent_review_days",
     }
     unknown = [key for key in overrides if key not in allowed]
@@ -166,8 +161,8 @@ def _merge_filter_overrides(base: FilterConfig, overrides: dict[str, Any], label
         raise ConfigError(f"Unknown keys in {label}: {unknown}")
 
     updates: dict[str, Any] = {}
-    if "require_no_website" in overrides:
-        updates["require_no_website"] = bool(overrides["require_no_website"])
+    if "require_website" in overrides:
+        updates["require_website"] = bool(overrides["require_website"])
     if "min_reviews" in overrides:
         updates["min_reviews"] = int(overrides["min_reviews"])
     if "max_reviews" in overrides:
@@ -188,10 +183,6 @@ def _merge_filter_overrides(base: FilterConfig, overrides: dict[str, Any], label
         updates["exclude_complex_web_needs"] = bool(overrides["exclude_complex_web_needs"])
     if "prefer_min_photos" in overrides:
         updates["prefer_min_photos"] = max(0, int(overrides["prefer_min_photos"]))
-    if "prefer_review_max" in overrides:
-        updates["prefer_review_max"] = int(overrides["prefer_review_max"])
-    if "prefer_min_rating" in overrides:
-        updates["prefer_min_rating"] = float(overrides["prefer_min_rating"])
     if "recent_review_days" in overrides:
         updates["recent_review_days"] = max(1, int(overrides["recent_review_days"]))
 

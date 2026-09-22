@@ -271,8 +271,8 @@ def is_independent(name: str) -> bool:
 def qualifies(lead: dict[str, Any], filters: FilterConfig) -> tuple[bool, str]:
     """Hard filters. Only True means the lead may be scored and exported."""
     website = (lead.get("website") or "").strip()
-    if filters.require_no_website and website:
-        return False, "has_website"
+    if filters.require_website and not website:
+        return False, "missing_website"
 
     phone = (lead.get("phone") or "").strip()
     if filters.require_phone and not phone:
@@ -330,14 +330,8 @@ def score_lead(lead: dict[str, Any], filters: FilterConfig) -> tuple[int, str]:
         score += 10
 
     reviews = _as_int(lead.get("review_count")) or 0
-    if reviews <= filters.prefer_review_max:
-        score += 20
-    elif reviews <= filters.max_reviews:
+    if reviews <= filters.max_reviews:
         score += 5
-
-    rating = _as_float(lead.get("star_rating")) or 0.0
-    if rating >= filters.prefer_min_rating:
-        score += 15
 
     days = parse_relative_days(lead.get("latest_review_relative") or "")
     if days is not None and days <= filters.recent_review_days:

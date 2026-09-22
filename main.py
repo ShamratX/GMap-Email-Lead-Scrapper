@@ -28,7 +28,10 @@ from gmaps_scraper.scraper import (
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Google Maps B2B lead scraper (no website, rating 4.5-4.9, reviews 50-300).",
+        description=(
+            "Google Maps B2B lead scraper "
+            "(website+email required, filters from config.json)."
+        ),
     )
     parser.add_argument(
         "--config",
@@ -354,7 +357,7 @@ def main() -> int:
         filters = config.filters_for(country)
         keywords = config.keywords_for(country)
         print(
-            f"Filters [{country}]: no website={filters.require_no_website}, reviews "
+            f"Filters [{country}]: require website={filters.require_website}, reviews "
             f"{filters.min_reviews}-{filters.max_reviews}, rating "
             f"{filters.min_rating}-{filters.max_rating}, keywords={len(keywords)}"
         )

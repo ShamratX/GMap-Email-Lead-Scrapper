@@ -27,7 +27,7 @@
         "max_reviews": 150,
         "min_rating": 3,
         "max_rating": 4.3,
-        "require_no_website": true,
+        "require_website": true,
         "require_phone": true,
         "require_address": false,
         "require_open": true,
@@ -56,7 +56,7 @@
         "max_reviews": 150,
         "min_rating": 3,
         "max_rating": 4.3,
-        "require_no_website": true,
+        "require_website": true,
         "require_phone": true,
         "require_address": false,
         "require_open": true,
@@ -85,7 +85,7 @@
         "max_reviews": 150,
         "min_rating": 3,
         "max_rating": 4.3,
-        "require_no_website": true,
+        "require_website": true,
         "require_phone": true,
         "require_address": false,
         "require_open": true,
@@ -114,7 +114,7 @@
         "max_reviews": 150,
         "min_rating": 3,
         "max_rating": 4.3,
-        "require_no_website": true,
+        "require_website": true,
         "require_phone": true,
         "require_address": false,
         "require_open": true,
@@ -126,7 +126,7 @@
   "scraper": {
     "max_workers": 1,
     "max_results_per_search": 0,
-    "headless": false,
+    "headless": true,
     "min_delay_seconds": 0.6,
     "max_delay_seconds": 1.2,
     "max_retries": 3,
@@ -138,6 +138,6 @@
     "xlsx_path": "google_maps_leads.xlsx",
     "write_excel": true,
     "email_template": "Hi [Business Name] — checked your [City] Google listing: [X] reviews at [x]-rating. A few low-star reviews, weak profile setup & no website usually cut calls. I help local businesses fix these Google issues so they get more calls. Can I send you a quick free audit?",
-    "email_template_2": "Hi [Company Name] — checked your [city] Google listing: [X] reviews at [x]-rating. A few low-star reviews, weak profile setup & no website usually cut calls, and nearby higher-rated listings are likely taking some of those. I help local businesses fix these Google issues so they get more calls. Can I send you a quick free audit?"
+    "email_template_2": "Hi [Business Name],\n\nI checked your Google listing in [City] — [X] reviews at [x] rating.\n\nNegative reviews and a poorly optimized Google Business Profile can make it harder for local customers to choose your business.\n\nWe help local businesses with:\n• Negative review removal & review generation\n• Google Business Profile optimization\n• Local SEO\n• Website improvements/Creation\n• Google Ads (if you want faster leads)\n\nIf you’d like, I’m happy to share a quick free audit of your Google listing.\n\nRegards,\nTownloc LLC\nCall/Text/WhatsApp: +1 (332) 253-9828\ncontact@townloc.com\nhttps://townloc.com"
   }
 }

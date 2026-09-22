@@ -50,6 +50,13 @@ EXTRACT_PLACE_JS = """
   const website = first('a[data-item-id="authority"]');
   const websiteUrl = website ? (website.href || "") : "";
 
+  let email = "";
+  const mailLink = first('a[href^="mailto:"]');
+  if (mailLink) {
+    email = (mailLink.getAttribute("href") || "").replace(/^mailto:/i, "").split("?")[0].trim();
+    try { email = decodeURIComponent(email); } catch (e) {}
+  }
+
   let rating = null;
   const ratingHidden = first("div.F7nice span[aria-hidden='true']");
   if (ratingHidden) {
@@ -182,6 +189,7 @@ EXTRACT_PLACE_JS = """
     address,
     phone,
     websiteUrl,
+    email,
     rating,
     reviewCount,
     mapsUrl: location.href,
@@ -458,6 +466,7 @@ def extract_place(page: Page, country: str = "") -> dict[str, Any]:
         "star_rating": rating,
         "review_count": raw.get("reviewCount"),
         "website": website,
+        "email": (raw.get("email") or "").strip(),
         "maps_url": raw.get("mapsUrl") or page.url,
         "business_status": status,
         "category": (raw.get("category") or "").strip(),

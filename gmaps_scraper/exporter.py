@@ -35,6 +35,7 @@ FIELDNAMES = [
     "phone",
     "whatsapp",
     "website",
+    "email",
     "address",
     "star_rating",
     "review_count",
@@ -42,8 +43,6 @@ FIELDNAMES = [
     "country",
     "search_location",
     "maps_url",
-    "lead_score",
-    "priority",
     "business_status",
     "email_template",
     "email_template_2",
@@ -115,6 +114,8 @@ def fill_email_template(template: str, values: dict[str, str]) -> str:
     replacements = {
         "[Company Name]": company,
         "[company name]": company,
+        "[Business Name]": company,
+        "[business name]": company,
         "[business type]": business_type,
         "[Business Type]": business_type,
         "[city]": city,
@@ -484,8 +485,14 @@ class LeadExporter:
             return True
 
     def append(self, lead: dict[str, str]) -> bool:
-        """Write one qualified lead. Returns False if duplicate."""
+        """Write one qualified lead. Returns False if duplicate or incomplete."""
         lead = sanitize_export_row(lead)
+        if not (lead.get("website") or "").strip() or not (lead.get("email") or "").strip():
+            logger.info(
+                "Export skip incomplete lead (need website+email): %s",
+                lead.get("business_name") or "",
+            )
+            return False
         code = self._ensure_country(lead.get("country") or "")
         lead["country"] = code
         keys = self._all_keys(lead)
@@ -519,6 +526,7 @@ class LeadExporter:
             "phone": 16,
             "whatsapp": 12,
             "website": 28,
+            "email": 28,
             "address": 36,
             "star_rating": 11,
             "review_count": 12,
@@ -526,8 +534,6 @@ class LeadExporter:
             "country": 9,
             "search_location": 18,
             "maps_url": 28,
-            "lead_score": 11,
-            "priority": 10,
             "business_status": 14,
             "email_template": 60,
             "email_template_2": 60,
