@@ -355,35 +355,31 @@ def _load_output(raw: dict[str, Any]) -> OutputConfig:
     )
 
 
-def _as_str_list_optional(value: Any, field_name: str) -> list[str] | None:
-    """Return cleaned string list, or None when the field is omitted."""
-    if value is None:
-        return None
-    return _as_str_list(value, field_name)
+KEYWORDS_FILENAME = "keywords.json"
 
 
-def _load_country_keywords(
-    raw: dict[str, Any],
-    countries: list[str],
-    default_keywords: list[str],
-) -> dict[str, list[str]]:
-    """Per-country keywords from country.<CC>.keywords, else shared defaults."""
-    result: dict[str, list[str]] = {}
-    for country in countries:
-        nested = _country_block(raw, country)
-        nested_keywords = nested.get("keywords")
-        if nested_keywords is None:
-            if not default_keywords:
-                raise ConfigError(
-                    f"No keywords for {country}. Set top-level 'keywords' or "
-                    f"'country.{country}.keywords'."
-                )
-            result[country] = list(default_keywords)
+def _load_keywords_file(base_dir: Path) -> list[str]:
+    """Shared keywords for every country: a JSON list of strings in keywords.json."""
+    path = base_dir / KEYWORDS_FILENAME
+    if not path.exists():
+        raise ConfigError(f"Keywords file not found: {path}")
+    try:
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
+    except json.JSONDecodeError as exc:
+        raise ConfigError(f"Invalid JSON in {path}: {exc}") from exc
+    if not isinstance(data, list):
+        raise ConfigError(f"{path} must be a JSON list of strings.")
+    keywords: list[str] = []
+    seen: set[str] = set()
+    for item in data:
+        keyword = str(item).strip()
+        if not keyword or keyword.casefold() in seen:
             continue
-        result[country] = _as_str_list(
-            nested_keywords, f"country.{country}.keywords"
-        )
-    return result
+        seen.add(keyword.casefold())
+        keywords.append(keyword)
+    if not keywords:
+        raise ConfigError(f"{path} must contain at least one keyword.")
+    return keywords
 
 
 def load_config(path: str | Path) -> AppConfig:
@@ -406,22 +402,8 @@ def load_config(path: str | Path) -> AppConfig:
             f"Unsupported countries {unknown}. Allowed: {', '.join(SUPPORTED_COUNTRIES)}"
         )
 
-    default_keywords = _as_str_list_optional(raw.get("keywords"), "keywords") or []
-    country_keywords = _load_country_keywords(raw, countries, default_keywords)
-    # Keep a flat union for logging/back-compat; prefer first country's order then others.
-    keywords: list[str] = []
-    seen: set[str] = set()
-    for country in countries:
-        for keyword in country_keywords[country]:
-            key = keyword.casefold()
-            if key in seen:
-                continue
-            seen.add(key)
-            keywords.append(keyword)
-    if not keywords:
-        raise ConfigError(
-            "No keywords found. Set top-level 'keywords' and/or country.*.keywords."
-        )
+    keywords = _load_keywords_file(config_path.parent)
+    country_keywords = {country: list(keywords) for country in countries}
 
     location_tiers = _load_location_tiers(raw, countries, config_path.parent)
     location_tier_orders = _load_tier_orders(raw, countries)

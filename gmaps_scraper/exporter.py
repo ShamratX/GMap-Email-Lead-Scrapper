@@ -122,6 +122,15 @@ def fill_email_template(template: str, values: dict[str, str]) -> str:
         "[City]": city,
         "[X]": reviews,
         "[x]": rating,
+        "[business_name]": company,
+        "[search_location]": city,
+        "[review_count]": reviews,
+        "[rating]": rating,
+        "{{business_name}}": company,
+        "{{keyword}}": business_type,
+        "{{search_location}}": city,
+        "{{star_rating}}": rating,
+        "{{review_count}}": reviews,
     }
     for token, value in replacements.items():
         text = text.replace(token, value)
@@ -224,6 +233,16 @@ class LeadExporter:
         self._csv_dirty: dict[str, bool] = {}
         self._must_rewrite: dict[str, bool] = {}
         self._init_outputs()
+        threading.Thread(target=self._retry_locked_loop, daemon=True).start()
+
+    def _retry_locked_loop(self, interval: float = 10.0) -> None:
+        """Flush leads held in memory while a CSV was locked, as soon as it unlocks."""
+        while True:
+            time.sleep(interval)
+            with self._lock:
+                for code, rows in self._rows_by_country.items():
+                    if self._csv_dirty.get(code) or self._must_rewrite.get(code):
+                        self._write_csv_snapshot(code, rows)
 
     def output_paths(self, country: str) -> tuple[Path, Path]:
         return country_output_paths(self.base_csv_path, self.base_xlsx_path, country)
