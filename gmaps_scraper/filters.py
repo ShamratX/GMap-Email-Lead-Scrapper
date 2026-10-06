@@ -152,6 +152,19 @@ UK_HINT_RE = re.compile(
     r"|[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}\b",
     re.I,
 )
+COUNTRY_NAME_RE = {
+    "IE": re.compile(r"(?<!Northern )\bIreland\b", re.I),
+    "NL": re.compile(r"\bNetherlands\b", re.I),
+    "DK": re.compile(r"\bDenmark\b", re.I),
+    "SE": re.compile(r"\bSweden\b", re.I),
+    "BE": re.compile(r"\bBelgium\b", re.I),
+    "FI": re.compile(r"\bFinland\b", re.I),
+    "SG": re.compile(r"\bSingapore\b", re.I),
+    "OTHER": re.compile(
+        r"\b(United States|USA|Canada|United Kingdom|England|Scotland|Wales|Northern Ireland|Australia)\b",
+        re.I,
+    ),
+}
 AU_HINT_RE = re.compile(
     r"\b(Australia|Australian|NSW|VIC|QLD|SA|WA|TAS|NT|ACT|"
     r"New South Wales|Victoria|Queensland|South Australia|"
@@ -232,6 +245,13 @@ def country_matches(address: str, country: str) -> bool:
     has_us = bool(
         re.search(r"\b(USA|United States)\b", blob, re.I) or US_STATE_RE.search(blob)
     )
+    if country in COUNTRY_NAME_RE:
+        # Newer countries: only reject an address that names a different country.
+        if COUNTRY_NAME_RE[country].search(blob):
+            return True
+        return not any(
+            pattern.search(blob) for code, pattern in COUNTRY_NAME_RE.items() if code != country
+        )
     if country == "US":
         return not (has_canada or has_au or (has_uk and not has_us))
     if country == "CA":

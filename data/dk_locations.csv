@@ -1,0 +1,172 @@
+location,city,state,population,tier
+"Copenhagen, Capital Region",Copenhagen,Capital Region,1153615,large
+"Arhus, Central Jutland",Arhus,Central Jutland,285273,large
+"Odense, South Denmark",Odense,South Denmark,180863,large
+"Aalborg, North Denmark",Aalborg,North Denmark,142937,large
+"Frederiksberg, Capital Region",Frederiksberg,Capital Region,95029,large
+"Esbjerg, South Denmark",Esbjerg,South Denmark,71698,medium
+"Randers, Central Jutland",Randers,Central Jutland,62802,medium
+"Kolding, South Denmark",Kolding,South Denmark,61638,medium
+"Horsens, Central Jutland",Horsens,Central Jutland,61074,medium
+"Vejle, South Denmark",Vejle,South Denmark,60231,medium
+"Hvidovre, Capital Region",Hvidovre,Capital Region,53527,medium
+"Avedore, Capital Region",Avedore,Capital Region,53443,medium
+"Klinteby Frihed, Zealand",Klinteby Frihed,Zealand,53443,medium
+"Roskilde, Zealand",Roskilde,Zealand,51916,medium
+"Herning, Central Jutland",Herning,Central Jutland,50565,medium
+"Silkeborg, Central Jutland",Silkeborg,Central Jutland,49747,medium
+"Horsholm, Capital Region",Horsholm,Capital Region,47680,medium
+"Greve, Zealand",Greve,Zealand,47671,medium
+"Hedensted, Central Jutland",Hedensted,Central Jutland,47099,medium
+"Valby, Capital Region",Valby,Capital Region,46161,medium
+"Naestved, Zealand",Naestved,Zealand,44331,medium
+"Viborg, Central Jutland",Viborg,Central Jutland,41239,medium
+"Fredericia, South Denmark",Fredericia,South Denmark,40886,medium
+"Rodovre, Capital Region",Rodovre,Capital Region,40652,medium
+"Ballerup, Capital Region",Ballerup,Capital Region,40000,medium
+"Charlottenlund, Capital Region",Charlottenlund,Capital Region,40000,medium
+"Koge, Zealand",Koge,Zealand,38304,medium
+"Vanlose, Capital Region",Vanlose,Capital Region,37115,medium
+"Hillerod, Capital Region",Hillerod,Capital Region,35357,medium
+"Taastrup, Capital Region",Taastrup,Capital Region,35238,medium
+"Helsingor, Capital Region",Helsingor,Capital Region,35048,medium
+"Holstebro, Central Jutland",Holstebro,Central Jutland,32072,medium
+"Slagelse, Zealand",Slagelse,Zealand,31896,medium
+"Viby, Central Jutland",Viby,Central Jutland,31756,medium
+"Albertslund, Capital Region",Albertslund,Capital Region,30000,medium
+"Holbaek, Zealand",Holbaek,Zealand,29608,medium
+"Sonderborg, South Denmark",Sonderborg,South Denmark,27766,medium
+"Svendborg, South Denmark",Svendborg,South Denmark,27300,medium
+"Indre By, Capital Region",Indre By,Capital Region,26223,medium
+"Allerod, Capital Region",Allerod,Capital Region,25867,medium
+"Hjorring, North Denmark",Hjorring,North Denmark,25644,medium
+"Norresundby, North Denmark",Norresundby,North Denmark,24831,medium
+"Glostrup, Capital Region",Glostrup,Capital Region,23128,medium
+"Ringsted, Zealand",Ringsted,Zealand,23086,medium
+"Frederikshavn, North Denmark",Frederikshavn,North Denmark,22672,medium
+"Haderslev, South Denmark",Haderslev,South Denmark,22011,medium
+"Birkerod, Capital Region",Birkerod,Capital Region,21242,medium
+"Farum, Capital Region",Farum,Capital Region,20312,medium
+"Skive, Central Jutland",Skive,Central Jutland,20190,medium
+"Brondbyvester, Capital Region",Brondbyvester,Capital Region,20000,medium
+"Stenlose, Capital Region",Stenlose,Capital Region,19998,small
+"Nykobing Falster, Zealand",Nykobing Falster,Zealand,19976,small
+"Ishoj, Capital Region",Ishoj,Capital Region,19453,small
+"Karlebo, Capital Region",Karlebo,Capital Region,19163,small
+"Hedehusene, Capital Region",Hedehusene,Capital Region,17953,small
+"Vordingborg, Zealand",Vordingborg,Zealand,17868,small
+"Nyborg, South Denmark",Nyborg,South Denmark,17525,small
+"Solrod Strand, Zealand",Solrod Strand,Zealand,17337,small
+"Frederikssund, Capital Region",Frederikssund,Capital Region,16850,small
+"Lillerod, Capital Region",Lillerod,Capital Region,16741,small
+"Vallensbaek, Capital Region",Vallensbaek,Capital Region,16515,small
+"Aabenraa, South Denmark",Aabenraa,South Denmark,16401,small
+"Tonder, South Denmark",Tonder,South Denmark,16401,small
+"Middelfart, South Denmark",Middelfart,South Denmark,16277,small
+"Kalundborg, Zealand",Kalundborg,Zealand,16211,small
+"Tilst, Central Jutland",Tilst,Central Jutland,15617,small
+"Virum, Capital Region",Virum,Capital Region,15200,small
+"Gammel Virum, Capital Region",Gammel Virum,Capital Region,15000,small
+"Skovlunde, Capital Region",Skovlunde,Capital Region,14757,small
+"Ikast, Central Jutland",Ikast,Central Jutland,14692,small
+"Korsor, Zealand",Korsor,Zealand,14290,small
+"Grenaa, Central Jutland",Grenaa,Central Jutland,14176,small
+"Varde, South Denmark",Varde,South Denmark,14039,small
+"Ronne, Capital Region",Ronne,Capital Region,13807,small
+"Skanderborg, Central Jutland",Skanderborg,Central Jutland,13543,small
+"Thisted, North Denmark",Thisted,North Denmark,13461,small
+"Vaerlose, Capital Region",Vaerlose,Capital Region,13197,small
+"Frederiksvaerk, Capital Region",Frederiksvaerk,Capital Region,12718,small
+"Bronderslev, North Denmark",Bronderslev,North Denmark,12549,small
+"Odder, Central Jutland",Odder,Central Jutland,12454,small
+"Dragor, Capital Region",Dragor,Capital Region,12401,small
+"Losning, Central Jutland",Losning,Central Jutland,12220,small
+"Haslev, Zealand",Haslev,Zealand,12119,small
+"Hobro, North Denmark",Hobro,North Denmark,12071,small
+"Nakskov, Zealand",Nakskov,Zealand,11969,small
+"Brondby Strand, Capital Region",Brondby Strand,Capital Region,11915,small
+"Tranekaer, South Denmark",Tranekaer,South Denmark,11841,small
+"Espergaerde, Capital Region",Espergaerde,Capital Region,11524,small
+"Gjellerup, Central Jutland",Gjellerup,Central Jutland,11406,small
+"Struer, Central Jutland",Struer,Central Jutland,11317,small
+"Flong, Capital Region",Flong,Capital Region,11108,small
+"Jyllinge, Zealand",Jyllinge,Zealand,10920,small
+"Kongens Lyngby, Capital Region",Kongens Lyngby,Capital Region,10600,small
+"Christianshavn, Capital Region",Christianshavn,Capital Region,10140,small
+"Lystrup, Central Jutland",Lystrup,Central Jutland,10116,small
+"Morkhoj, Capital Region",Morkhoj,Capital Region,10000,small
+"Skodstrup, Central Jutland",Skodstrup,Central Jutland,10000,small
+"Tarnby, Capital Region",Tarnby,Capital Region,10000,small
+"Ringkobing, Central Jutland",Ringkobing,Central Jutland,9894,small
+"Alholm, Zealand",Alholm,Zealand,9848,small
+"Grindsted, South Denmark",Grindsted,South Denmark,9750,small
+"Smorumnedre, Capital Region",Smorumnedre,Capital Region,9507,small
+"Beder, Central Jutland",Beder,Central Jutland,9430,small
+"Stovring, North Denmark",Stovring,North Denmark,9089,small
+"Nykobing Mors, North Denmark",Nykobing Mors,North Denmark,9033,small
+"Saeby, North Denmark",Saeby,North Denmark,9012,small
+"Humlebaek, Capital Region",Humlebaek,Capital Region,8965,small
+"Fredensborg, Capital Region",Fredensborg,Capital Region,8941,small
+"Lokken, North Denmark",Lokken,North Denmark,8828,small
+"Malov, Capital Region",Malov,Capital Region,8663,small
+"Hinnerup, Central Jutland",Hinnerup,Central Jutland,8628,small
+"Logten, Central Jutland",Logten,Central Jutland,8623,small
+"Helsinge, Capital Region",Helsinge,Capital Region,8616,small
+"Hundested, Capital Region",Hundested,Capital Region,8609,small
+"Trorod, Capital Region",Trorod,Capital Region,8576,small
+"Horning, Central Jutland",Horning,Central Jutland,8572,small
+"Vejen, South Denmark",Vejen,South Denmark,8525,small
+"Aars, North Denmark",Aars,North Denmark,8474,small
+"Ribe, South Denmark",Ribe,South Denmark,8403,small
+"Hadsten, Central Jutland",Hadsten,Central Jutland,8254,small
+"Svenstrup, North Denmark",Svenstrup,North Denmark,8002,small
+"Soro, Zealand",Soro,Zealand,7999,small
+"Niva, Capital Region",Niva,Capital Region,7997,small
+"Vigerslev, Capital Region",Vigerslev,Capital Region,7526,small
+"Vojens, South Denmark",Vojens,South Denmark,7475,small
+"Billund, South Denmark",Billund,South Denmark,7446,small
+"Ebeltoft, Central Jutland",Ebeltoft,Central Jutland,7437,small
+"Hasselager, Central Jutland",Hasselager,Central Jutland,7437,small
+"Bjerringbro, Central Jutland",Bjerringbro,Central Jutland,7407,small
+"Hammel, Central Jutland",Hammel,Central Jutland,7373,small
+"Lemvig, Central Jutland",Lemvig,Central Jutland,7330,small
+"Tranbjerg, Central Jutland",Tranbjerg,Central Jutland,7307,small
+"Brande, Central Jutland",Brande,Central Jutland,7289,small
+"Skagen, North Denmark",Skagen,North Denmark,7250,small
+"Ry, Central Jutland",Ry,Central Jutland,7151,small
+"Skjern, Central Jutland",Skjern,Central Jutland,7145,small
+"Bramming, South Denmark",Bramming,South Denmark,7111,small
+"Slangerup, Capital Region",Slangerup,Capital Region,6953,small
+"Faaborg, South Denmark",Faaborg,South Denmark,6822,small
+"Gilleleje, Capital Region",Gilleleje,Capital Region,6598,small
+"Svinninge, Zealand",Svinninge,Zealand,6588,small
+"Ringe, South Denmark",Ringe,South Denmark,6474,small
+"Hornslet, Central Jutland",Hornslet,Central Jutland,6446,small
+"Skaelskor, Zealand",Skaelskor,Zealand,6334,small
+"Abybro, North Denmark",Abybro,North Denmark,6318,small
+"Malling, Central Jutland",Malling,Central Jutland,6194,small
+"Rodekro, South Denmark",Rodekro,South Denmark,6182,small
+"Assens, South Denmark",Assens,South Denmark,6050,small
+"Bellinge, South Denmark",Bellinge,South Denmark,5881,small
+"Hellebaek, Capital Region",Hellebaek,Capital Region,5790,small
+"Alsgarde, Capital Region",Alsgarde,Capital Region,5765,small
+"Kerteminde, South Denmark",Kerteminde,South Denmark,5748,small
+"Klarup, North Denmark",Klarup,North Denmark,5745,small
+"Maribo, Zealand",Maribo,Zealand,5722,small
+"Nibe, North Denmark",Nibe,North Denmark,5703,small
+"Tune, Zealand",Tune,Zealand,5681,small
+"Nordborg, South Denmark",Nordborg,South Denmark,5661,small
+"Stavnsholt, Capital Region",Stavnsholt,Capital Region,5658,small
+"Neder Holluf, South Denmark",Neder Holluf,South Denmark,5612,small
+"Munkebo, South Denmark",Munkebo,South Denmark,5538,small
+"Olstykke, Capital Region",Olstykke,Capital Region,5348,small
+"Strib, South Denmark",Strib,South Denmark,5285,small
+"Hirtshals, North Denmark",Hirtshals,North Denmark,5265,small
+"Otterup, South Denmark",Otterup,South Denmark,5264,small
+"Viby, Zealand",Viby,Zealand,5227,small
+"Give, South Denmark",Give,South Denmark,5215,small
+"Marslet, Central Jutland",Marslet,Central Jutland,5176,small
+"Hadsund, North Denmark",Hadsund,North Denmark,5066,small
+"Borup, Zealand",Borup,Zealand,5063,small
+"Kolt, Central Jutland",Kolt,Central Jutland,5061,small
+"Nykobing Sjaelland, Zealand",Nykobing Sjaelland,Zealand,5002,small

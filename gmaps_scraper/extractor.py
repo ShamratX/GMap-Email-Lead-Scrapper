@@ -490,7 +490,17 @@ COUNTRY_CALLING_CODES = {
     "CA": "1",
     "UK": "44",
     "AU": "61",
+    "IE": "353",
+    "NL": "31",
+    "DK": "45",
+    "SE": "46",
+    "BE": "32",
+    "FI": "358",
+    "SG": "65",
 }
+
+# Countries added after US/CA/UK/AU: generic national-number handling.
+EUROPE_ASIA_CODES = {"IE", "NL", "DK", "SE", "BE", "FI", "SG"}
 
 
 def _normalize_phone(value: str, country: str = "") -> str:
@@ -507,6 +517,12 @@ def _normalize_phone(value: str, country: str = "") -> str:
 
     country = (country or "").upper()
     code = COUNTRY_CALLING_CODES.get(country, "")
+
+    if country in EUROPE_ASIA_CODES:
+        # Strip the calling code when present (7+ national digits follow), then any trunk 0.
+        national = digits[len(code):] if digits.startswith(code) and len(digits) >= len(code) + 7 else digits
+        national = national.lstrip("0")
+        return f"+{code}{national}" if national else ""
 
     if digits.startswith("1") and len(digits) == 11:
         return f"+{digits}"

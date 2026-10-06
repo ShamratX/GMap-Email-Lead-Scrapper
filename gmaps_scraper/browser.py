@@ -65,6 +65,13 @@ def new_context(browser: Browser, timeout_ms: int, country: str) -> BrowserConte
         "CA": "en-CA",
         "UK": "en-GB",
         "AU": "en-AU",
+        "IE": "en-IE",
+        "NL": "en-NL",
+        "DK": "en-DK",
+        "SE": "en-SE",
+        "BE": "en-BE",
+        "FI": "en-FI",
+        "SG": "en-SG",
     }.get(country, "en-US")
     context = browser.new_context(
         locale=locale,
@@ -114,6 +121,13 @@ def open_search(page: Page, country: str, query: str) -> None:
         "CA": "ca",
         "UK": "uk",
         "AU": "au",
+        "IE": "ie",
+        "NL": "nl",
+        "DK": "dk",
+        "SE": "se",
+        "BE": "be",
+        "FI": "fi",
+        "SG": "sg",
     }.get(country, "us")
     url = f"{base}/search/{query}?hl=en&gl={gl}"
     page.goto(url, wait_until="domcontentloaded")

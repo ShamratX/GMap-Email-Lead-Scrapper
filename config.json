@@ -3,7 +3,14 @@
     "US",
     "CA",
     "UK",
-    "AU"
+    "AU",
+    "IE",
+    "NL",
+    "DK",
+    "SE",
+    "BE",
+    "FI",
+    "SG"
   ],
   "country": {
     "US": {
@@ -90,6 +97,181 @@
       ],
       "location_tier_rules": {
         "small": "5000-19999",
+        "medium": "20000-74999",
+        "large": "75000+"
+      },
+      "filters": {
+        "min_reviews": 20,
+        "max_reviews": 300,
+        "min_rating": 2.5,
+        "max_rating": 4.3,
+        "require_website": true,
+        "require_phone": true,
+        "require_address": false,
+        "require_open": true,
+        "exclude_franchises": true,
+        "exclude_complex_web_needs": false
+      }
+    },
+    "IE": {
+      "location_file": "data/ie_locations.csv",
+      "location_tier_order": [
+        "medium",
+        "large",
+        "small"
+      ],
+      "location_tier_rules": {
+        "small": "4000-19999",
+        "medium": "20000-74999",
+        "large": "75000+"
+      },
+      "filters": {
+        "min_reviews": 20,
+        "max_reviews": 300,
+        "min_rating": 2.5,
+        "max_rating": 4.3,
+        "require_website": true,
+        "require_phone": true,
+        "require_address": false,
+        "require_open": true,
+        "exclude_franchises": true,
+        "exclude_complex_web_needs": false
+      }
+    },
+    "NL": {
+      "location_file": "data/nl_locations.csv",
+      "location_tier_order": [
+        "medium",
+        "large",
+        "small"
+      ],
+      "location_tier_rules": {
+        "small": "4000-19999",
+        "medium": "20000-74999",
+        "large": "75000+"
+      },
+      "filters": {
+        "min_reviews": 20,
+        "max_reviews": 300,
+        "min_rating": 2.5,
+        "max_rating": 4.3,
+        "require_website": true,
+        "require_phone": true,
+        "require_address": false,
+        "require_open": true,
+        "exclude_franchises": true,
+        "exclude_complex_web_needs": false
+      }
+    },
+    "DK": {
+      "location_file": "data/dk_locations.csv",
+      "location_tier_order": [
+        "medium",
+        "large",
+        "small"
+      ],
+      "location_tier_rules": {
+        "small": "4000-19999",
+        "medium": "20000-74999",
+        "large": "75000+"
+      },
+      "filters": {
+        "min_reviews": 20,
+        "max_reviews": 300,
+        "min_rating": 2.5,
+        "max_rating": 4.3,
+        "require_website": true,
+        "require_phone": true,
+        "require_address": false,
+        "require_open": true,
+        "exclude_franchises": true,
+        "exclude_complex_web_needs": false
+      }
+    },
+    "SE": {
+      "location_file": "data/se_locations.csv",
+      "location_tier_order": [
+        "medium",
+        "large",
+        "small"
+      ],
+      "location_tier_rules": {
+        "small": "4000-19999",
+        "medium": "20000-74999",
+        "large": "75000+"
+      },
+      "filters": {
+        "min_reviews": 20,
+        "max_reviews": 300,
+        "min_rating": 2.5,
+        "max_rating": 4.3,
+        "require_website": true,
+        "require_phone": true,
+        "require_address": false,
+        "require_open": true,
+        "exclude_franchises": true,
+        "exclude_complex_web_needs": false
+      }
+    },
+    "BE": {
+      "location_file": "data/be_locations.csv",
+      "location_tier_order": [
+        "medium",
+        "large",
+        "small"
+      ],
+      "location_tier_rules": {
+        "small": "4000-19999",
+        "medium": "20000-74999",
+        "large": "75000+"
+      },
+      "filters": {
+        "min_reviews": 20,
+        "max_reviews": 300,
+        "min_rating": 2.5,
+        "max_rating": 4.3,
+        "require_website": true,
+        "require_phone": true,
+        "require_address": false,
+        "require_open": true,
+        "exclude_franchises": true,
+        "exclude_complex_web_needs": false
+      }
+    },
+    "FI": {
+      "location_file": "data/fi_locations.csv",
+      "location_tier_order": [
+        "medium",
+        "large",
+        "small"
+      ],
+      "location_tier_rules": {
+        "small": "4000-19999",
+        "medium": "20000-74999",
+        "large": "75000+"
+      },
+      "filters": {
+        "min_reviews": 20,
+        "max_reviews": 300,
+        "min_rating": 2.5,
+        "max_rating": 4.3,
+        "require_website": true,
+        "require_phone": true,
+        "require_address": false,
+        "require_open": true,
+        "exclude_franchises": true,
+        "exclude_complex_web_needs": false
+      }
+    },
+    "SG": {
+      "location_file": "data/sg_locations.csv",
+      "location_tier_order": [
+        "medium",
+        "large",
+        "small"
+      ],
+      "location_tier_rules": {
+        "small": "4000-19999",
         "medium": "20000-74999",
         "large": "75000+"
       },

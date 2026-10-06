@@ -1,0 +1,343 @@
+location,city,state,population,tier
+"Helsinki, Uusimaa",Helsinki,Uusimaa,658864,large
+"Espoo, Uusimaa",Espoo,Uusimaa,323910,large
+"Tampere, Pirkanmaa",Tampere,Pirkanmaa,260646,large
+"Vantaa, Uusimaa",Vantaa,Uusimaa,252724,large
+"Oulu, North Ostrobothnia",Oulu,North Ostrobothnia,216066,large
+"Turku, Southwest Finland",Turku,Southwest Finland,206655,large
+"East Helsinki, Uusimaa",East Helsinki,Uusimaa,170557,large
+"Jyvaeskylae, Central Finland",Jyvaeskylae,Central Finland,148744,large
+"Kuopio, North Savo",Kuopio,North Savo,125462,large
+"Lahti, Paijat-Hame",Lahti,Paijat-Hame,121622,large
+"Pori, Satakunta",Pori,Satakunta,83157,large
+"Joensuu, North Karelia",Joensuu,North Karelia,78398,large
+"Kouvola, Kymenlaakso",Kouvola,Kymenlaakso,78094,large
+"Lappeenranta, South Karelia",Lappeenranta,South Karelia,72909,medium
+"Vaasa, Ostrobothnia",Vaasa,Ostrobothnia,69819,medium
+"Haemeenlinna, Kanta-Haeme",Haemeenlinna,Kanta-Haeme,68473,medium
+"Seinaejoki, South Ostrobothnia",Seinaejoki,South Ostrobothnia,66848,medium
+"Rovaniemi, Lapland",Rovaniemi,Lapland,65670,medium
+"Porvoo, Uusimaa",Porvoo,Uusimaa,51853,medium
+"Mikkeli, South Savo",Mikkeli,South Savo,51661,medium
+"Salo, Southwest Finland",Salo,Southwest Finland,50794,medium
+"Kotka, Kymenlaakso",Kotka,Kymenlaakso,50157,medium
+"Kokkola, Central Ostrobothnia",Kokkola,Central Ostrobothnia,48361,medium
+"Jaervenpaeae, Uusimaa",Jaervenpaeae,Uusimaa,46942,medium
+"Lohja, Uusimaa",Lohja,Uusimaa,45686,medium
+"Nurmijaervi, Uusimaa",Nurmijaervi,Uusimaa,45356,medium
+"Hyvinge, Uusimaa",Hyvinge,Uusimaa,43515,medium
+"Tuusula, Uusimaa",Tuusula,Uusimaa,42624,medium
+"Kirkkonummi, Uusimaa",Kirkkonummi,Uusimaa,41821,medium
+"Vuosaari, Uusimaa",Vuosaari,Uusimaa,38961,medium
+"Rauma, Satakunta",Rauma,Satakunta,38909,medium
+"Kerava, Uusimaa",Kerava,Uusimaa,38535,medium
+"Kaarina, Southwest Finland",Kaarina,Southwest Finland,36631,medium
+"Nokia, Pirkanmaa",Nokia,Pirkanmaa,36486,medium
+"Kajaani, Kainuu",Kajaani,Kainuu,36458,medium
+"Mellunkylae, Uusimaa",Mellunkylae,Uusimaa,36360,medium
+"Kangasala, Pirkanmaa",Kangasala,Pirkanmaa,34315,medium
+"Yloejaervi, Pirkanmaa",Yloejaervi,Pirkanmaa,33731,medium
+"Savonlinna, South Savo",Savonlinna,South Savo,31283,medium
+"Vartiokylae, Uusimaa",Vartiokylae,Uusimaa,30244,medium
+"Vihti, Uusimaa",Vihti,Uusimaa,28864,medium
+"Riihimaeki, Kanta-Haeme",Riihimaeki,Kanta-Haeme,28610,medium
+"Leppaevaara, Uusimaa",Leppaevaara,Uusimaa,28409,medium
+"Haaga, Uusimaa",Haaga,Uusimaa,27761,medium
+"Kallio, Uusimaa",Kallio,Uusimaa,27051,medium
+"Raseborg, Uusimaa",Raseborg,Uusimaa,26982,medium
+"Kaarela, Uusimaa",Kaarela,Uusimaa,26414,medium
+"Herttoniemi, Uusimaa",Herttoniemi,Uusimaa,26047,medium
+"Raisio, Southwest Finland",Raisio,Southwest Finland,25846,medium
+"Hervanta, Pirkanmaa",Hervanta,Pirkanmaa,25231,medium
+"Lempaeaelae, Pirkanmaa",Lempaeaelae,Pirkanmaa,25036,medium
+"Imatra, South Karelia",Imatra,South Karelia,24581,medium
+"Sastamala, Pirkanmaa",Sastamala,Pirkanmaa,24495,medium
+"Oulunkylae, Uusimaa",Oulunkylae,Uusimaa,23854,medium
+"Raahe, North Ostrobothnia",Raahe,North Ostrobothnia,23566,medium
+"Sibbo, Uusimaa",Sibbo,Uusimaa,22903,medium
+"Karhula, Kymenlaakso",Karhula,Kymenlaakso,22867,medium
+"Hollola, Paijat-Hame",Hollola,Paijat-Hame,22843,medium
+"Matinkylae, Uusimaa",Matinkylae,Uusimaa,22688,medium
+"Laajasalo, Uusimaa",Laajasalo,Uusimaa,22419,medium
+"Siilinjaervi, North Savo",Siilinjaervi,North Savo,21383,medium
+"Pirkkala, Pirkanmaa",Pirkkala,Pirkanmaa,21204,medium
+"Klaukkala, Uusimaa",Klaukkala,Uusimaa,21019,medium
+"Maentsaelae, Uusimaa",Maentsaelae,Uusimaa,20966,medium
+"Tornio, Lapland",Tornio,Lapland,20932,medium
+"Valkeakoski, Pirkanmaa",Valkeakoski,Pirkanmaa,20859,medium
+"Lieto, Southwest Finland",Lieto,Southwest Finland,20694,medium
+"Iisalmi, North Savo",Iisalmi,North Savo,20330,medium
+"Naantali, Southwest Finland",Naantali,Southwest Finland,20312,medium
+"Lauttasaari, Uusimaa",Lauttasaari,Uusimaa,20000,medium
+"Suutarila, Uusimaa",Suutarila,Uusimaa,19690,small
+"Jakobstad, Ostrobothnia",Jakobstad,Ostrobothnia,19668,small
+"Varkaus, North Savo",Varkaus,North Savo,19603,small
+"Kurikka, South Ostrobothnia",Kurikka,South Ostrobothnia,19474,small
+"Kemi, Lapland",Kemi,Lapland,19332,small
+"Hamina, Kymenlaakso",Hamina,Kymenlaakso,19305,small
+"Jaemsae, Central Finland",Jaemsae,Central Finland,19209,small
+"Laukaa, Central Finland",Laukaa,Central Finland,18876,small
+"Myyrmaeki, Uusimaa",Myyrmaeki,Uusimaa,18393,small
+"Pitaejaenmaeki, Uusimaa",Pitaejaenmaeki,Uusimaa,18016,small
+"Heinola, Paijat-Hame",Heinola,Paijat-Hame,17746,small
+"Espoonlahti, Uusimaa",Espoonlahti,Uusimaa,17697,small
+"AEaenekoski, Central Finland",AEaenekoski,Central Finland,17614,small
+"Munkkiniemi, Uusimaa",Munkkiniemi,Uusimaa,17334,small
+"Haukipudas, North Ostrobothnia",Haukipudas,North Ostrobothnia,17298,small
+"Pieksaemaeki, South Savo",Pieksaemaeki,South Savo,17243,small
+"Korsholm, Ostrobothnia",Korsholm,Ostrobothnia,17176,small
+"Olari, Uusimaa",Olari,Uusimaa,16929,small
+"Anjala, Kymenlaakso",Anjala,Kymenlaakso,16779,small
+"Vammala, Pirkanmaa",Vammala,Pirkanmaa,16635,small
+"Suurmetsae, Uusimaa",Suurmetsae,Uusimaa,16452,small
+"Forssa, Kanta-Haeme",Forssa,Kanta-Haeme,16368,small
+"Pohjois-Hervanta, Pirkanmaa",Pohjois-Hervanta,Pirkanmaa,16053,small
+"Janakkala, Kanta-Haeme",Janakkala,Kanta-Haeme,15995,small
+"Orimattila, Paijat-Hame",Orimattila,Paijat-Hame,15628,small
+"Vaestaboland, Southwest Finland",Vaestaboland,Southwest Finland,15498,small
+"Ylivieska, North Ostrobothnia",Ylivieska,North Ostrobothnia,15375,small
+"Taka-Toeoeloe, Uusimaa",Taka-Toeoeloe,Uusimaa,15343,small
+"Loimaa, Southwest Finland",Loimaa,Southwest Finland,15248,small
+"Viikki, Uusimaa",Viikki,Uusimaa,15177,small
+"Kontiolahti, North Karelia",Kontiolahti,North Karelia,15092,small
+"Kauhava, South Ostrobothnia",Kauhava,South Ostrobothnia,15066,small
+"Soernaeinen, Uusimaa",Soernaeinen,Uusimaa,14999,small
+"Nastola, Paijat-Hame",Nastola,Paijat-Hame,14911,small
+"Kuusamo, North Ostrobothnia",Kuusamo,North Ostrobothnia,14784,small
+"Uusikaupunki, Southwest Finland",Uusikaupunki,Southwest Finland,14750,small
+"Etu-Toeoeloe, Uusimaa",Etu-Toeoeloe,Uusimaa,14728,small
+"Jaetkaesaari, Uusimaa",Jaetkaesaari,Uusimaa,14718,small
+"Laensisatama, Uusimaa",Laensisatama,Uusimaa,14542,small
+"Ekenaes, Uusimaa",Ekenaes,Uusimaa,14377,small
+"Lovisa, Uusimaa",Lovisa,Uusimaa,14362,small
+"Tapaninkylae, Uusimaa",Tapaninkylae,Uusimaa,14313,small
+"Kempele, North Ostrobothnia",Kempele,North Ostrobothnia,14293,small
+"Kontula, Uusimaa",Kontula,Uusimaa,14108,small
+"Lapua, South Ostrobothnia",Lapua,South Ostrobothnia,14016,small
+"Martinlaakso, Uusimaa",Martinlaakso,Uusimaa,13992,small
+"Tapiola, Uusimaa",Tapiola,Uusimaa,13617,small
+"Yliskylae, Uusimaa",Yliskylae,Uusimaa,13563,small
+"Kannelmaeki, Uusimaa",Kannelmaeki,Uusimaa,13272,small
+"Pasila, Uusimaa",Pasila,Uusimaa,12921,small
+"Myllypuro, Uusimaa",Myllypuro,Uusimaa,12821,small
+"Kaukajaervi, Pirkanmaa",Kaukajaervi,Pirkanmaa,12779,small
+"Kankaanpaeae, Satakunta",Kankaanpaeae,Satakunta,12571,small
+"Etelae-Haaga, Uusimaa",Etelae-Haaga,Uusimaa,12555,small
+"Kauhajoki, South Ostrobothnia",Kauhajoki,South Ostrobothnia,12500,small
+"Ilmajoki, South Ostrobothnia",Ilmajoki,South Ostrobothnia,12473,small
+"Hakunila, Uusimaa",Hakunila,Uusimaa,12435,small
+"Ulvila, Satakunta",Ulvila,Satakunta,12345,small
+"Kalajoki, North Ostrobothnia",Kalajoki,North Ostrobothnia,12231,small
+"Kamppi, Uusimaa",Kamppi,Uusimaa,12098,small
+"Kiiminki, North Ostrobothnia",Kiiminki,North Ostrobothnia,12069,small
+"Pargas, Southwest Finland",Pargas,Southwest Finland,11962,small
+"Liperi, North Karelia",Liperi,North Karelia,11927,small
+"Alppiharju, Uusimaa",Alppiharju,Uusimaa,11481,small
+"Hervanta luode, Pirkanmaa",Hervanta luode,Pirkanmaa,11451,small
+"Pedersoere, Ostrobothnia",Pedersoere,Ostrobothnia,11330,small
+"Laaksolahti, Uusimaa",Laaksolahti,Uusimaa,11320,small
+"Paimio, Southwest Finland",Paimio,Southwest Finland,11241,small
+"Kivistoe, Uusimaa",Kivistoe,Uusimaa,11125,small
+"Saunalahti, Uusimaa",Saunalahti,Uusimaa,11114,small
+"Eura, Satakunta",Eura,Satakunta,11093,small
+"Noeykkioe, Uusimaa",Noeykkioe,Uusimaa,11063,small
+"Ullanlinna, Uusimaa",Ullanlinna,Uusimaa,10774,small
+"Pakila, Uusimaa",Pakila,Uusimaa,10730,small
+"Alavus, South Ostrobothnia",Alavus,South Ostrobothnia,10722,small
+"Muurame, Central Finland",Muurame,Central Finland,10662,small
+"Joutseno, South Karelia",Joutseno,South Karelia,10603,small
+"Kilo, Uusimaa",Kilo,Uusimaa,10554,small
+"Lintuvaara, Uusimaa",Lintuvaara,Uusimaa,10554,small
+"Nivala, North Ostrobothnia",Nivala,North Ostrobothnia,10397,small
+"Vallila, Uusimaa",Vallila,Uusimaa,10375,small
+"Patola, Uusimaa",Patola,Uusimaa,10352,small
+"Haemeenkyroe, Pirkanmaa",Haemeenkyroe,Pirkanmaa,10351,small
+"AElajaervi, South Ostrobothnia",AElajaervi,South Ostrobothnia,10308,small
+"Runosmaeki, Southwest Finland",Runosmaeki,Southwest Finland,10296,small
+"Kauniainen, Uusimaa",Kauniainen,Uusimaa,10200,small
+"Liminka, North Ostrobothnia",Liminka,North Ostrobothnia,10166,small
+"Sotkamo, Kainuu",Sotkamo,Kainuu,10164,small
+"Pakkala, Uusimaa",Pakkala,Uusimaa,10160,small
+"Lieksa, North Karelia",Lieksa,North Karelia,10002,small
+"Hanko, Uusimaa",Hanko,Uusimaa,9962,small
+"Ii, North Ostrobothnia",Ii,North Ostrobothnia,9800,small
+"Pohjois-Haaga, Uusimaa",Pohjois-Haaga,Uusimaa,9691,small
+"Masku, Southwest Finland",Masku,Southwest Finland,9628,small
+"Huittinen, Satakunta",Huittinen,Satakunta,9618,small
+"Latokartano, Uusimaa",Latokartano,Uusimaa,9606,small
+"Linjat, Uusimaa",Linjat,Uusimaa,9562,small
+"Naerpes, Ostrobothnia",Naerpes,Ostrobothnia,9559,small
+"Oulunsalo, North Ostrobothnia",Oulunsalo,North Ostrobothnia,9556,small
+"Kitee, North Karelia",Kitee,North Karelia,9483,small
+"Herttoniemenranta, Uusimaa",Herttoniemenranta,Uusimaa,9414,small
+"Halikko, Southwest Finland",Halikko,Southwest Finland,9344,small
+"Mellunmaeki, Uusimaa",Mellunmaeki,Uusimaa,9297,small
+"Vanha munkkiniemi, Uusimaa",Vanha munkkiniemi,Uusimaa,9280,small
+"Punavuori, Uusimaa",Punavuori,Uusimaa,9258,small
+"Etelae-Hervanta, Pirkanmaa",Etelae-Hervanta,Pirkanmaa,9178,small
+"Keuruu, Central Finland",Keuruu,Central Finland,9088,small
+"Eurajoki, Satakunta",Eurajoki,Satakunta,9000,small
+"Saarenkylae, Lapland",Saarenkylae,Lapland,9000,small
+"Leppaevirta, North Savo",Leppaevirta,North Savo,8974,small
+"Niittykumpu, Uusimaa",Niittykumpu,Uusimaa,8934,small
+"Nurmes, North Karelia",Nurmes,North Karelia,8924,small
+"Lapinlahti, North Savo",Lapinlahti,North Savo,8856,small
+"Karis, Uusimaa",Karis,Uusimaa,8853,small
+"Orivesi, Pirkanmaa",Orivesi,Pirkanmaa,8846,small
+"Saarijaervi, Central Finland",Saarijaervi,Central Finland,8831,small
+"Tikkurila, Uusimaa",Tikkurila,Uusimaa,8815,small
+"Alajaervi, South Ostrobothnia",Alajaervi,South Ostrobothnia,8793,small
+"Varissuo, Southwest Finland",Varissuo,Southwest Finland,8760,small
+"Elimaeki, Kymenlaakso",Elimaeki,Kymenlaakso,8751,small
+"Toukola, Uusimaa",Toukola,Uusimaa,8750,small
+"Tapulikaupunki, Uusimaa",Tapulikaupunki,Uusimaa,8741,small
+"Jalasjaervi, South Ostrobothnia",Jalasjaervi,South Ostrobothnia,8662,small
+"Laensi-Herttoniemi, Uusimaa",Laensi-Herttoniemi,Uusimaa,8626,small
+"Tuomarinkylae, Uusimaa",Tuomarinkylae,Uusimaa,8623,small
+"Havukoski, Uusimaa",Havukoski,Uusimaa,8581,small
+"Pukinmaeki, Uusimaa",Pukinmaeki,Uusimaa,8573,small
+"Vattuniemi, Uusimaa",Vattuniemi,Uusimaa,8509,small
+"Malminkartano, Uusimaa",Malminkartano,Uusimaa,8495,small
+"Laitila, Southwest Finland",Laitila,Southwest Finland,8492,small
+"Mankkaa, Uusimaa",Mankkaa,Uusimaa,8468,small
+"Haemeenkylae, Uusimaa",Haemeenkylae,Uusimaa,8437,small
+"Somero, Southwest Finland",Somero,Southwest Finland,8423,small
+"Kivenlahti, Uusimaa",Kivenlahti,Uusimaa,8397,small
+"Karkkila, Uusimaa",Karkkila,Uusimaa,8391,small
+"Toijala, Pirkanmaa",Toijala,Pirkanmaa,8300,small
+"Akaa, Pirkanmaa",Akaa,Pirkanmaa,8258,small
+"Siltamaeki, Uusimaa",Siltamaeki,Uusimaa,8241,small
+"Muhos, North Ostrobothnia",Muhos,North Ostrobothnia,8232,small
+"Simonkylae, Uusimaa",Simonkylae,Uusimaa,8191,small
+"I kaupunginosa, Southwest Finland",I kaupunginosa,Southwest Finland,8101,small
+"Kaepylae, Uusimaa",Kaepylae,Uusimaa,8099,small
+"Soukka, Uusimaa",Soukka,Uusimaa,8069,small
+"Sodankylae, Lapland",Sodankylae,Lapland,8067,small
+"Aurinkolahti, Uusimaa",Aurinkolahti,Uusimaa,8033,small
+"Laihia, Ostrobothnia",Laihia,Ostrobothnia,8020,small
+"Poeytyae, Southwest Finland",Poeytyae,Southwest Finland,8000,small
+"Viertola, Uusimaa",Viertola,Uusimaa,7974,small
+"Tapaninvainio, Uusimaa",Tapaninvainio,Uusimaa,7945,small
+"Hausjaervi, Kanta-Haeme",Hausjaervi,Kanta-Haeme,7923,small
+"Asikkala, Paijat-Hame",Asikkala,Paijat-Hame,7870,small
+"Roihuvuori, Uusimaa",Roihuvuori,Uusimaa,7869,small
+"Nurmijaerven kirkonkylae, Uusimaa",Nurmijaerven kirkonkylae,Uusimaa,7841,small
+"Tuira, North Ostrobothnia",Tuira,North Ostrobothnia,7805,small
+"Henttaa, Uusimaa",Henttaa,Uusimaa,7759,small
+"Kotkavuori, Uusimaa",Kotkavuori,Uusimaa,7695,small
+"Toppila, North Ostrobothnia",Toppila,North Ostrobothnia,7656,small
+"Loppi, Kanta-Haeme",Loppi,Kanta-Haeme,7622,small
+"Maunula, Uusimaa",Maunula,Uusimaa,7618,small
+"Keminmaa, Lapland",Keminmaa,Lapland,7591,small
+"Vesala, Uusimaa",Vesala,Uusimaa,7531,small
+"VI kaupunginosa, Southwest Finland",VI kaupunginosa,Southwest Finland,7475,small
+"Nykarleby, Ostrobothnia",Nykarleby,Ostrobothnia,7462,small
+"Vuores, Pirkanmaa",Vuores,Pirkanmaa,7449,small
+"Jaemsaenkoski, Central Finland",Jaemsaenkoski,Central Finland,7442,small
+"Kuhmo, Kainuu",Kuhmo,Kainuu,7413,small
+"Pihlajamaeki, Uusimaa",Pihlajamaeki,Uusimaa,7406,small
+"Korso, Uusimaa",Korso,Uusimaa,7368,small
+"Kiuruvesi, North Savo",Kiuruvesi,North Savo,7338,small
+"Hervanta lounas, Pirkanmaa",Hervanta lounas,Pirkanmaa,7288,small
+"Arabianranta, Uusimaa",Arabianranta,Uusimaa,7278,small
+"Pudasjaervi, North Ostrobothnia",Pudasjaervi,North Ostrobothnia,7226,small
+"Kruununhaka, Uusimaa",Kruununhaka,Uusimaa,7222,small
+"Pyhaeselkae, North Karelia",Pyhaeselkae,North Karelia,7210,small
+"Maentyharju, South Savo",Maentyharju,South Savo,7076,small
+"Inari, Lapland",Inari,Lapland,7049,small
+"Pohjois-Tapiola, Uusimaa",Pohjois-Tapiola,Uusimaa,7029,small
+"Nummi, Southwest Finland",Nummi,Southwest Finland,7011,small
+"Laensi-Pakila, Uusimaa",Laensi-Pakila,Uusimaa,7001,small
+"Suomussalmi, Kainuu",Suomussalmi,Kainuu,7001,small
+"Ruskeasuo, Uusimaa",Ruskeasuo,Uusimaa,6922,small
+"Kemijaervi, Lapland",Kemijaervi,Lapland,6918,small
+"Kaitaa, Uusimaa",Kaitaa,Uusimaa,6911,small
+"Eno, North Karelia",Eno,North Karelia,6891,small
+"Oulainen, North Ostrobothnia",Oulainen,North Ostrobothnia,6887,small
+"Kallahti, Uusimaa",Kallahti,Uusimaa,6854,small
+"Puistola, Uusimaa",Puistola,Uusimaa,6718,small
+"Ikaalinen, Pirkanmaa",Ikaalinen,Pirkanmaa,6713,small
+"Pikku-Huopalahti, Uusimaa",Pikku-Huopalahti,Uusimaa,6706,small
+"Kokemaeki, Satakunta",Kokemaeki,Satakunta,6662,small
+"Kittilae, Lapland",Kittilae,Lapland,6658,small
+"Ylae-Malmi, Uusimaa",Ylae-Malmi,Uusimaa,6623,small
+"Suonenjoki, North Savo",Suonenjoki,North Savo,6615,small
+"Harjavalta, Satakunta",Harjavalta,Satakunta,6605,small
+"Kaakkuri, North Ostrobothnia",Kaakkuri,North Ostrobothnia,6559,small
+"Piikkioe, Southwest Finland",Piikkioe,Southwest Finland,6553,small
+"Hermanni, Uusimaa",Hermanni,Uusimaa,6547,small
+"Tyrnaevae, North Ostrobothnia",Tyrnaevae,North Ostrobothnia,6538,small
+"Jokela, Uusimaa",Jokela,Uusimaa,6500,small
+"Haapajaervi, North Ostrobothnia",Haapajaervi,North Ostrobothnia,6482,small
+"Nilsiae, North Savo",Nilsiae,North Savo,6474,small
+"Maenttae, Pirkanmaa",Maenttae,Pirkanmaa,6459,small
+"Linnainmaa, Pirkanmaa",Linnainmaa,Pirkanmaa,6453,small
+"Konala, Uusimaa",Konala,Uusimaa,6438,small
+"Port Arthur, Southwest Finland",Port Arthur,Southwest Finland,6423,small
+"Iitti, Paijat-Hame",Iitti,Paijat-Hame,6410,small
+"Outokumpu, North Karelia",Outokumpu,North Karelia,6404,small
+"Rusko, Southwest Finland",Rusko,Southwest Finland,6397,small
+"Jokiniemi, Uusimaa",Jokiniemi,Uusimaa,6363,small
+"Haapavesi, North Ostrobothnia",Haapavesi,North Ostrobothnia,6347,small
+"Kronoby, Ostrobothnia",Kronoby,Ostrobothnia,6318,small
+"Mynaemaeki, Southwest Finland",Mynaemaeki,Southwest Finland,6271,small
+"Voera, Ostrobothnia",Voera,Ostrobothnia,6264,small
+"Siuntio, Uusimaa",Siuntio,Uusimaa,6251,small
+"Saekylae, Satakunta",Saekylae,Satakunta,6237,small
+"Paelkaene, Pirkanmaa",Paelkaene,Pirkanmaa,6203,small
+"Tapanila, Uusimaa",Tapanila,Uusimaa,6193,small
+"Vuokatti, Kainuu",Vuokatti,Kainuu,6183,small
+"Virrat, Pirkanmaa",Virrat,Pirkanmaa,6165,small
+"Metsola, Uusimaa",Metsola,Uusimaa,6144,small
+"Kristinestad, Ostrobothnia",Kristinestad,Ostrobothnia,6131,small
+"Kauklahti, Uusimaa",Kauklahti,Uusimaa,6119,small
+"Pyhaejaervi, Lapland",Pyhaejaervi,Lapland,6094,small
+"Parkano, Pirkanmaa",Parkano,Pirkanmaa,6092,small
+"Noormarkku, Satakunta",Noormarkku,Satakunta,6076,small
+"Kello, North Ostrobothnia",Kello,North Ostrobothnia,6030,small
+"Vartioharju, Uusimaa",Vartioharju,Uusimaa,6015,small
+"Kaivoksela, Uusimaa",Kaivoksela,Uusimaa,5963,small
+"Tammela, Pirkanmaa",Tammela,Pirkanmaa,5955,small
+"Larsmo, Ostrobothnia",Larsmo,Ostrobothnia,5934,small
+"Paloheinae, Uusimaa",Paloheinae,Uusimaa,5905,small
+"Haukilahti, Uusimaa",Haukilahti,Uusimaa,5873,small
+"Laensimaeki, Uusimaa",Laensimaeki,Uusimaa,5865,small
+"Kerimaeki, South Savo",Kerimaeki,South Savo,5841,small
+"Tammela, Kanta-Haeme",Tammela,Kanta-Haeme,5810,small
+"Pernioe, Southwest Finland",Pernioe,Southwest Finland,5809,small
+"Viitasaari, Central Finland",Viitasaari,Central Finland,5787,small
+"Koivukylae, Uusimaa",Koivukylae,Uusimaa,5702,small
+"Ala-Malmi, Uusimaa",Ala-Malmi,Uusimaa,5678,small
+"Kalasatama, Uusimaa",Kalasatama,Uusimaa,5671,small
+"Karakallio, Uusimaa",Karakallio,Uusimaa,5668,small
+"Lammi, Kanta-Haeme",Lammi,Kanta-Haeme,5634,small
+"Juva, South Savo",Juva,South Savo,5628,small
+"Jakomaeki, Uusimaa",Jakomaeki,Uusimaa,5625,small
+"Tampella, Pirkanmaa",Tampella,Pirkanmaa,5590,small
+"Asola, Uusimaa",Asola,Uusimaa,5522,small
+"Malax, Ostrobothnia",Malax,Ostrobothnia,5517,small
+"Juankoski, North Savo",Juankoski,North Savo,5514,small
+"Ylaestoe, Uusimaa",Ylaestoe,Uusimaa,5509,small
+"Viiala, Pirkanmaa",Viiala,Pirkanmaa,5472,small
+"Lentaevaenniemi, Pirkanmaa",Lentaevaenniemi,Pirkanmaa,5433,small
+"Vilppula, Pirkanmaa",Vilppula,Pirkanmaa,5422,small
+"Inga, Uusimaa",Inga,Uusimaa,5416,small
+"Laensi-Pasila, Uusimaa",Laensi-Pasila,Uusimaa,5413,small
+"Suolahti, Central Finland",Suolahti,Central Finland,5399,small
+"Espoonlahden keskus, Uusimaa",Espoonlahden keskus,Uusimaa,5359,small
+"Amuri, Pirkanmaa",Amuri,Pirkanmaa,5353,small
+"Hiekkaharju, Uusimaa",Hiekkaharju,Uusimaa,5333,small
+"Meri-Rastila, Uusimaa",Meri-Rastila,Uusimaa,5327,small
+"Pojo, Uusimaa",Pojo,Uusimaa,5257,small
+"Kannus, Central Ostrobothnia",Kannus,Central Ostrobothnia,5255,small
+"Meilahti, Uusimaa",Meilahti,Uusimaa,5223,small
+"Viherlaakso, Uusimaa",Viherlaakso,Uusimaa,5206,small
+"AEhtaeri, South Ostrobothnia",AEhtaeri,South Ostrobothnia,5180,small
+"Ristiina, South Savo",Ristiina,South Savo,5171,small
+"Kaleva, Pirkanmaa",Kaleva,Pirkanmaa,5117,small
+"Vanhatulli, North Ostrobothnia",Vanhatulli,North Ostrobothnia,5095,small
+"Kangasniemi, South Savo",Kangasniemi,South Savo,5057,small
+"Korpilahti, Central Finland",Korpilahti,Central Finland,5050,small
+"Munkkivuori, Uusimaa",Munkkivuori,Uusimaa,5048,small
+"Kivikko, Uusimaa",Kivikko,Uusimaa,5035,small
+"Jaeaeli, North Ostrobothnia",Jaeaeli,North Ostrobothnia,5022,small

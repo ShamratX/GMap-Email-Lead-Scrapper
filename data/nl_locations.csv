@@ -1,0 +1,565 @@
+location,city,state,population,tier
+"Rotterdam, South Holland",Rotterdam,South Holland,868135,large
+"Amsterdam, North Holland",Amsterdam,North Holland,741636,large
+"The Hague, South Holland",The Hague,South Holland,474292,large
+"Utrecht, Utrecht",Utrecht,Utrecht,376435,large
+"Groningen, Groningen",Groningen,Groningen,244807,large
+"Eindhoven, North Brabant",Eindhoven,North Brabant,235691,large
+"Tilburg, North Brabant",Tilburg,North Brabant,221947,large
+"Breda, North Brabant",Breda,North Brabant,184126,large
+"Nijmegen, Gelderland",Nijmegen,Gelderland,177359,large
+"Almere Stad, Flevoland",Almere Stad,Flevoland,176432,large
+"Haarlem, North Holland",Haarlem,North Holland,162543,large
+"Arnhem, Gelderland",Arnhem,Gelderland,162424,large
+"s-Hertogenbosch, North Brabant",s-Hertogenbosch,North Brabant,160783,large
+"Enschede, Overijssel",Enschede,Overijssel,153655,large
+"Amsterdam Nieuw-West, North Holland",Amsterdam Nieuw-West,North Holland,151677,large
+"Amsterdam-Zuid, North Holland",Amsterdam-Zuid,North Holland,144432,large
+"Amsterdam-West, North Holland",Amsterdam-West,North Holland,143842,large
+"Zaanstad, North Holland",Zaanstad,North Holland,140085,large
+"Amersfoort, Utrecht",Amersfoort,Utrecht,139914,large
+"Apeldoorn, Gelderland",Apeldoorn,Gelderland,136670,large
+"Amsterdam-Oost, North Holland",Amsterdam-Oost,North Holland,135767,large
+"Hoofddorp, North Holland",Hoofddorp,North Holland,132734,large
+"Zwolle, Overijssel",Zwolle,Overijssel,129840,large
+"Leeuwarden, Friesland",Leeuwarden,Friesland,124481,large
+"Maastricht, Limburg",Maastricht,Limburg,122378,large
+"Leiden, South Holland",Leiden,South Holland,119713,large
+"Dordrecht, South Holland",Dordrecht,South Holland,119260,large
+"Noord, North Holland",Noord,North Holland,116777,large
+"Zoetermeer, South Holland",Zoetermeer,South Holland,115845,large
+"Venlo, Limburg",Venlo,Limburg,101988,large
+"Deventer, Overijssel",Deventer,Overijssel,97331,large
+"Delft, South Holland",Delft,South Holland,95060,large
+"Alkmaar, North Holland",Alkmaar,North Holland,94853,large
+"Heerlen, Limburg",Heerlen,Limburg,93084,large
+"Amsterdam-Zuidoost, North Holland",Amsterdam-Zuidoost,North Holland,87854,large
+"Amsterdam-Centrum, North Holland",Amsterdam-Centrum,North Holland,86422,large
+"Hilversum, North Holland",Hilversum,North Holland,83640,large
+"Hengelo, Overijssel",Hengelo,Overijssel,82311,large
+"Purmerend, North Holland",Purmerend,North Holland,80117,large
+"Lelystad, Flevoland",Lelystad,Flevoland,79811,large
+"Amstelveen, North Holland",Amstelveen,North Holland,79639,large
+"Roosendaal, North Brabant",Roosendaal,North Brabant,77725,large
+"Oss, North Brabant",Oss,North Brabant,76430,large
+"Schiedam, South Holland",Schiedam,South Holland,75438,large
+"Spijkenisse, South Holland",Spijkenisse,South Holland,74988,medium
+"Helmond, North Brabant",Helmond,North Brabant,74740,medium
+"Vlaardingen, South Holland",Vlaardingen,South Holland,73798,medium
+"Almelo, Overijssel",Almelo,Overijssel,72725,medium
+"Gouda, South Holland",Gouda,South Holland,71952,medium
+"Zaandam, North Holland",Zaandam,North Holland,71708,medium
+"Alphen aan den Rijn, South Holland",Alphen aan den Rijn,South Holland,70251,medium
+"Hoorn, North Holland",Hoorn,North Holland,68852,medium
+"Assen, Drenthe",Assen,Drenthe,68836,medium
+"Velsen-Zuid, North Holland",Velsen-Zuid,North Holland,67758,medium
+"Ede, Gelderland",Ede,Gelderland,67670,medium
+"Bergen op Zoom, North Brabant",Bergen op Zoom,North Brabant,66256,medium
+"Capelle aan den IJssel, South Holland",Capelle aan den IJssel,South Holland,65255,medium
+"Nieuwegein, Utrecht",Nieuwegein,Utrecht,61489,medium
+"Veenendaal, Utrecht",Veenendaal,Utrecht,61271,medium
+"Zeist, Utrecht",Zeist,Utrecht,60949,medium
+"Den Helder, North Holland",Den Helder,North Holland,59569,medium
+"Hardenberg, Overijssel",Hardenberg,Overijssel,57909,medium
+"Emmen, Drenthe",Emmen,Drenthe,57010,medium
+"Oosterhout, North Brabant",Oosterhout,North Brabant,53107,medium
+"Doetinchem, Gelderland",Doetinchem,Gelderland,49906,medium
+"Kerkrade, Limburg",Kerkrade,Limburg,49777,medium
+"Leidsche Rijn, Utrecht",Leidsche Rijn,Utrecht,49307,medium
+"Kampen, Overijssel",Kampen,Overijssel,48980,medium
+"Weert, Limburg",Weert,Limburg,48662,medium
+"Woerden, Utrecht",Woerden,Utrecht,48431,medium
+"Sittard, Limburg",Sittard,Limburg,48400,medium
+"Heerhugowaard, North Holland",Heerhugowaard,North Holland,47580,medium
+"Rijswijk, South Holland",Rijswijk,South Holland,47299,medium
+"Middelburg, Zeeland",Middelburg,Zeeland,46485,medium
+"Emmeloord, Flevoland",Emmeloord,Flevoland,46409,medium
+"Zwijndrecht, South Holland",Zwijndrecht,South Holland,45696,medium
+"Waalwijk, North Brabant",Waalwijk,North Brabant,45610,medium
+"Vlissingen, Zeeland",Vlissingen,Zeeland,45273,medium
+"Ridderkerk, South Holland",Ridderkerk,South Holland,45189,medium
+"Drachten, Friesland",Drachten,Friesland,45186,medium
+"Soest, Utrecht",Soest,Utrecht,45021,medium
+"Roermond, Limburg",Roermond,Limburg,44975,medium
+"Heerenveen, Friesland",Heerenveen,Friesland,43094,medium
+"Medemblik, North Holland",Medemblik,North Holland,41500,medium
+"Huizen, North Holland",Huizen,North Holland,41273,medium
+"Tiel, Gelderland",Tiel,Gelderland,40702,medium
+"Harderwijk, Gelderland",Harderwijk,Gelderland,40516,medium
+"Maarssen, Utrecht",Maarssen,Utrecht,39675,medium
+"Heemskerk, North Holland",Heemskerk,North Holland,39191,medium
+"Venray, Limburg",Venray,Limburg,39047,medium
+"Hoogeveen, Drenthe",Hoogeveen,Drenthe,38754,medium
+"Barendrecht, South Holland",Barendrecht,South Holland,38672,medium
+"Nijkerk, Gelderland",Nijkerk,Gelderland,38335,medium
+"Voorburg, South Holland",Voorburg,South Holland,38000,medium
+"Beverwijk, North Holland",Beverwijk,North Holland,37585,medium
+"Goes, Zeeland",Goes,Zeeland,36931,medium
+"Zutphen, Gelderland",Zutphen,Gelderland,36188,medium
+"Wageningen, Gelderland",Wageningen,Gelderland,35433,medium
+"Castricum, North Holland",Castricum,North Holland,35256,medium
+"Barneveld, Gelderland",Barneveld,Gelderland,35095,medium
+"Hoogvliet, South Holland",Hoogvliet,South Holland,34950,medium
+"Gorinchem, South Holland",Gorinchem,South Holland,34736,medium
+"Uden, North Brabant",Uden,North Brabant,34601,medium
+"IJsselstein, Utrecht",IJsselstein,Utrecht,33886,medium
+"Epe, Gelderland",Epe,Gelderland,33385,medium
+"Sneek, Friesland",Sneek,Friesland,32811,medium
+"Geleen, Limburg",Geleen,Limburg,32790,medium
+"Maassluis, South Holland",Maassluis,South Holland,32780,medium
+"Wijchen, Gelderland",Wijchen,Gelderland,32693,medium
+"IJmuiden, North Holland",IJmuiden,North Holland,31925,medium
+"Papendrecht, South Holland",Papendrecht,South Holland,31621,medium
+"Nieuw-Vennep, North Holland",Nieuw-Vennep,North Holland,31415,medium
+"Oldenzaal, Overijssel",Oldenzaal,Overijssel,31410,medium
+"Bussum, North Holland",Bussum,North Holland,31334,medium
+"Valkenswaard, North Brabant",Valkenswaard,North Brabant,31071,medium
+"Meppel, Drenthe",Meppel,Drenthe,30697,medium
+"Ypenburg, South Holland",Ypenburg,South Holland,30000,medium
+"Bergen, North Holland",Bergen,North Holland,29715,medium
+"Winterswijk, Gelderland",Winterswijk,Gelderland,29623,medium
+"Boxtel, North Brabant",Boxtel,North Brabant,29511,medium
+"Brunssum, Limburg",Brunssum,Limburg,29254,medium
+"Leusden, Utrecht",Leusden,Utrecht,29215,medium
+"Best, North Brabant",Best,North Brabant,29074,medium
+"Krimpen aan den IJssel, South Holland",Krimpen aan den IJssel,South Holland,29017,medium
+"Delfzijl, Groningen",Delfzijl,Groningen,28649,medium
+"Veendam, Groningen",Veendam,Groningen,28155,medium
+"Groot IJsselmonde, South Holland",Groot IJsselmonde,South Holland,28120,medium
+"Dronten, Flevoland",Dronten,Flevoland,28073,medium
+"Terneuzen, Zeeland",Terneuzen,Zeeland,27930,medium
+"Geldrop, North Brabant",Geldrop,North Brabant,27900,medium
+"Rijssen, Overijssel",Rijssen,Overijssel,27740,medium
+"Uithoorn, North Holland",Uithoorn,North Holland,26846,medium
+"Culemborg, Gelderland",Culemborg,Gelderland,26826,medium
+"Dalfsen, Overijssel",Dalfsen,Overijssel,26575,medium
+"Zaltbommel, Gelderland",Zaltbommel,Gelderland,26383,medium
+"Zevenaar, Gelderland",Zevenaar,Gelderland,26063,medium
+"Oisterwijk, North Brabant",Oisterwijk,North Brabant,25980,medium
+"Leiderdorp, South Holland",Leiderdorp,South Holland,25966,medium
+"Geldermalsen, Gelderland",Geldermalsen,Gelderland,25734,medium
+"Heemstede, North Holland",Heemstede,North Holland,25562,medium
+"Beuningen, Gelderland",Beuningen,Gelderland,25557,medium
+"Duiven, Gelderland",Duiven,Gelderland,25469,medium
+"Dongen, North Brabant",Dongen,North Brabant,25464,medium
+"Wassenaar, South Holland",Wassenaar,South Holland,25353,medium
+"Veghel, North Brabant",Veghel,North Brabant,25352,medium
+"Wierden, Overijssel",Wierden,Overijssel,25342,medium
+"Waddinxveen, South Holland",Waddinxveen,South Holland,25338,medium
+"Ommoord, South Holland",Ommoord,South Holland,25150,medium
+"Vught, North Brabant",Vught,North Brabant,25043,medium
+"Hoensbroek, Limburg",Hoensbroek,Limburg,25000,medium
+"Nijverdal, Overijssel",Nijverdal,Overijssel,25000,medium
+"Baarn, Utrecht",Baarn,Utrecht,24584,medium
+"Noordwijk-Binnen, South Holland",Noordwijk-Binnen,South Holland,24363,medium
+"Diemen, North Holland",Diemen,North Holland,24361,medium
+"Assendelft, North Holland",Assendelft,North Holland,24230,medium
+"Heiloo, North Holland",Heiloo,North Holland,24144,medium
+"Haaksbergen, Overijssel",Haaksbergen,Overijssel,24137,medium
+"Borne, Overijssel",Borne,Overijssel,23877,medium
+"Sliedrecht, South Holland",Sliedrecht,South Holland,23854,medium
+"Steenbergen, North Brabant",Steenbergen,North Brabant,23582,medium
+"Oud-Beijerland, South Holland",Oud-Beijerland,South Holland,23569,medium
+"Bilthoven, Utrecht",Bilthoven,Utrecht,23248,medium
+"Schijndel, North Brabant",Schijndel,North Brabant,23239,medium
+"Nuenen, North Brabant",Nuenen,North Brabant,23223,medium
+"Putten, Gelderland",Putten,Gelderland,23168,medium
+"Loon op Zand, North Brabant",Loon op Zand,North Brabant,23000,medium
+"Scheveningen, South Holland",Scheveningen,South Holland,23000,medium
+"Aalsmeer, North Holland",Aalsmeer,North Holland,22991,medium
+"Goirle, North Brabant",Goirle,North Brabant,22646,medium
+"Voorschoten, South Holland",Voorschoten,South Holland,22468,medium
+"Losser, Overijssel",Losser,Overijssel,22431,medium
+"Lisse, South Holland",Lisse,South Holland,22321,medium
+"Borssele, Zeeland",Borssele,Zeeland,22285,medium
+"Urk, Flevoland",Urk,Flevoland,22173,medium
+"De Meern, Utrecht",De Meern,Utrecht,22116,medium
+"Volendam, North Holland",Volendam,North Holland,22000,medium
+"Hellevoetsluis, South Holland",Hellevoetsluis,South Holland,21927,medium
+"Elburg, Gelderland",Elburg,Gelderland,21844,medium
+"Hoogezand, Groningen",Hoogezand,Groningen,21480,medium
+"Brummen, Gelderland",Brummen,Gelderland,21344,medium
+"Oegstgeest, South Holland",Oegstgeest,South Holland,21149,medium
+"Hendrik-Ido-Ambacht, South Holland",Hendrik-Ido-Ambacht,South Holland,21027,medium
+"Geertruidenberg, North Brabant",Geertruidenberg,North Brabant,20941,medium
+"Leerdam, Utrecht",Leerdam,Utrecht,20758,medium
+"Elst, Gelderland",Elst,Gelderland,20488,medium
+"Tubbergen, Overijssel",Tubbergen,Overijssel,20334,medium
+"Tegelen, Limburg",Tegelen,Limburg,20190,medium
+"Berkel en Rodenrijs, South Holland",Berkel en Rodenrijs,South Holland,20189,medium
+"Raalte, Overijssel",Raalte,Overijssel,20015,medium
+"Katwijk aan Zee, South Holland",Katwijk aan Zee,South Holland,20010,medium
+"Stadskanaal, Groningen",Stadskanaal,Groningen,20000,medium
+"Cranendonck, North Brabant",Cranendonck,North Brabant,19966,small
+"Vianen, Utrecht",Vianen,Utrecht,19931,small
+"Schagen, North Holland",Schagen,North Holland,19890,small
+"Huissen, Gelderland",Huissen,Gelderland,19725,small
+"Tongelre, North Brabant",Tongelre,North Brabant,19680,small
+"Leek, Groningen",Leek,Groningen,19651,small
+"Lichtenvoorde, Gelderland",Lichtenvoorde,Gelderland,19590,small
+"Nunspeet, Gelderland",Nunspeet,Gelderland,19496,small
+"Wisch, Gelderland",Wisch,Gelderland,19496,small
+"Jordaan, North Holland",Jordaan,North Holland,19485,small
+"Bodegraven, South Holland",Bodegraven,South Holland,19395,small
+"s-Gravenzande, South Holland",s-Gravenzande,South Holland,19190,small
+"Aalten, Gelderland",Aalten,Gelderland,19141,small
+"Zeewolde, Flevoland",Zeewolde,Flevoland,19022,small
+"Nootdorp, South Holland",Nootdorp,South Holland,19020,small
+"Benthuizen, South Holland",Benthuizen,South Holland,18959,small
+"Groesbeek, Gelderland",Groesbeek,Gelderland,18741,small
+"Pijnacker, South Holland",Pijnacker,South Holland,18695,small
+"Driebergen-Rijsenburg, Utrecht",Driebergen-Rijsenburg,Utrecht,18553,small
+"Winschoten, Groningen",Winschoten,Groningen,18506,small
+"Hillegom, South Holland",Hillegom,South Holland,18419,small
+"Alblasserdam, South Holland",Alblasserdam,South Holland,18348,small
+"Drunen, North Brabant",Drunen,North Brabant,18320,small
+"Rhoon, South Holland",Rhoon,South Holland,18250,small
+"Eersel, North Brabant",Eersel,North Brabant,18185,small
+"Bergeyk, North Brabant",Bergeyk,North Brabant,18181,small
+"Rhenen, Utrecht",Rhenen,Utrecht,18061,small
+"Didam, Gelderland",Didam,Gelderland,17812,small
+"Weesp, North Holland",Weesp,North Holland,17802,small
+"Naaldwijk, South Holland",Naaldwijk,South Holland,17753,small
+"Velp, Gelderland",Velp,Gelderland,17669,small
+"Middelharnis, South Holland",Middelharnis,South Holland,17554,small
+"Wijk bij Duurstede, Utrecht",Wijk bij Duurstede,Utrecht,17465,small
+"Enkhuizen, North Holland",Enkhuizen,North Holland,17365,small
+"Glanerbrug, Overijssel",Glanerbrug,Overijssel,17260,small
+"Krommenie, North Holland",Krommenie,North Holland,17240,small
+"Steenwijk, Overijssel",Steenwijk,Overijssel,17138,small
+"Naarden, North Holland",Naarden,North Holland,17115,small
+"Sint-Oedenrode, North Brabant",Sint-Oedenrode,North Brabant,16931,small
+"Zandvoort, North Holland",Zandvoort,North Holland,16868,small
+"Korrewegwijk, Groningen",Korrewegwijk,Groningen,16710,small
+"Gennep, Limburg",Gennep,Limburg,16642,small
+"Bergschenhoek, South Holland",Bergschenhoek,South Holland,16579,small
+"Merenwijk, South Holland",Merenwijk,South Holland,16500,small
+"Eibergen, Gelderland",Eibergen,Gelderland,16493,small
+"Schiebroek, South Holland",Schiebroek,South Holland,16305,small
+"Rijen, North Brabant",Rijen,North Brabant,16230,small
+"Maaspoort, North Brabant",Maaspoort,North Brabant,16150,small
+"Lindenholt, Gelderland",Lindenholt,Gelderland,16121,small
+"Harlingen, Friesland",Harlingen,Friesland,16119,small
+"Hoge Vucht, North Brabant",Hoge Vucht,North Brabant,16000,small
+"Gemert, North Brabant",Gemert,North Brabant,15995,small
+"Blerick, Limburg",Blerick,Limburg,15820,small
+"Staphorst, Overijssel",Staphorst,Overijssel,15765,small
+"Sassenheim, South Holland",Sassenheim,South Holland,15510,small
+"Velserbroek, North Holland",Velserbroek,North Holland,15420,small
+"Mijdrecht, Utrecht",Mijdrecht,Utrecht,15230,small
+"Boskoop, South Holland",Boskoop,South Holland,15222,small
+"Bennekom, Gelderland",Bennekom,Gelderland,15160,small
+"Julianadorp, North Holland",Julianadorp,North Holland,15135,small
+"Badhoevedorp, North Holland",Badhoevedorp,North Holland,15080,small
+"Dieren, Gelderland",Dieren,Gelderland,14842,small
+"Coevorden, Drenthe",Coevorden,Drenthe,14600,small
+"Veldhuizen, Gelderland",Veldhuizen,Gelderland,14585,small
+"Breukelen, Utrecht",Breukelen,Utrecht,14498,small
+"Lopik, Utrecht",Lopik,Utrecht,14013,small
+"Wezep, Gelderland",Wezep,Gelderland,13885,small
+"Lombardijen, South Holland",Lombardijen,South Holland,13785,small
+"Vreewijk, South Holland",Vreewijk,South Holland,13745,small
+"Bloemhof, South Holland",Bloemhof,South Holland,13715,small
+"Twello, Gelderland",Twello,Gelderland,13500,small
+"Oudenbosch, North Brabant",Oudenbosch,North Brabant,13380,small
+"Aalanden, Overijssel",Aalanden,Overijssel,13375,small
+"Horst, Limburg",Horst,Limburg,13365,small
+"Wormer, North Holland",Wormer,North Holland,13175,small
+"Dedemsvaart, Overijssel",Dedemsvaart,Overijssel,13090,small
+"Joure, Friesland",Joure,Friesland,13090,small
+"Wolvega, Friesland",Wolvega,Friesland,13090,small
+"Grave, North Brabant",Grave,North Brabant,12999,small
+"Franeker, Friesland",Franeker,Friesland,12996,small
+"Reeuwijk, South Holland",Reeuwijk,South Holland,12817,small
+"Heesch, North Brabant",Heesch,North Brabant,12810,small
+"Vaassen, Gelderland",Vaassen,Gelderland,12719,small
+"IJsselmuiden, Overijssel",IJsselmuiden,Overijssel,12670,small
+"Dokkum, Friesland",Dokkum,Friesland,12669,small
+"Korvel, North Brabant",Korvel,North Brabant,12520,small
+"Lunteren, Gelderland",Lunteren,Gelderland,12510,small
+"Zuidwijk, South Holland",Zuidwijk,South Holland,12490,small
+"Rozenburg, South Holland",Rozenburg,South Holland,12420,small
+"Boxmeer, North Brabant",Boxmeer,North Brabant,12407,small
+"Appingedam, Groningen",Appingedam,Groningen,12364,small
+"Lochem, Gelderland",Lochem,Gelderland,12360,small
+"Schoonhoven, South Holland",Schoonhoven,South Holland,12352,small
+"Vriezenveen, Overijssel",Vriezenveen,Overijssel,12310,small
+"Marsdijk, Drenthe",Marsdijk,Drenthe,12241,small
+"Bemmel, Gelderland",Bemmel,Gelderland,12020,small
+"Klazienaveen, Drenthe",Klazienaveen,Drenthe,11919,small
+"Pendrecht, South Holland",Pendrecht,South Holland,11885,small
+"Hattem, Gelderland",Hattem,Gelderland,11876,small
+"Noordwijkerhout, South Holland",Noordwijkerhout,South Holland,11875,small
+"De Lier, South Holland",De Lier,South Holland,11823,small
+"Ommen, Overijssel",Ommen,Overijssel,11820,small
+"Eijsden, Limburg",Eijsden,Limburg,11795,small
+"Made, North Brabant",Made,North Brabant,11795,small
+"Uitgeest, North Holland",Uitgeest,North Holland,11794,small
+"Lunetten, Utrecht",Lunetten,Utrecht,11679,small
+"Goedereede, South Holland",Goedereede,South Holland,11597,small
+"Monster, South Holland",Monster,South Holland,11580,small
+"Laren, North Holland",Laren,North Holland,11508,small
+"Camminghaburen, Friesland",Camminghaburen,Friesland,11500,small
+"Doesburg, Gelderland",Doesburg,Gelderland,11480,small
+"Goor, Overijssel",Goor,Overijssel,11460,small
+"Hoogkerk, Groningen",Hoogkerk,Groningen,11405,small
+"Koog aan de Zaan, North Holland",Koog aan de Zaan,North Holland,11306,small
+"Woudenberg, Utrecht",Woudenberg,Utrecht,11305,small
+"Stein, Limburg",Stein,Limburg,11290,small
+"Carnisse, South Holland",Carnisse,South Holland,11225,small
+"Werkendam, North Brabant",Werkendam,North Brabant,11204,small
+"Opmeer, North Holland",Opmeer,North Holland,11183,small
+"Oosterbeek, Gelderland",Oosterbeek,Gelderland,11138,small
+"Prinsenbeek, North Brabant",Prinsenbeek,North Brabant,10720,small
+"Someren, North Brabant",Someren,North Brabant,10690,small
+"Hoogland, Utrecht",Hoogland,Utrecht,10587,small
+"Oosterpark, Groningen",Oosterpark,Groningen,10550,small
+"Bleiswijk, South Holland",Bleiswijk,South Holland,10549,small
+"Zierikzee, Zeeland",Zierikzee,Zeeland,10483,small
+"Ulft, Gelderland",Ulft,Gelderland,10440,small
+"Landsmeer, North Holland",Landsmeer,North Holland,10438,small
+"Oirschot, North Brabant",Oirschot,North Brabant,10393,small
+"Borculo, Gelderland",Borculo,Gelderland,10373,small
+"Doorn, Utrecht",Doorn,Utrecht,10330,small
+"Spangen, South Holland",Spangen,South Holland,10285,small
+"Ermelo, Gelderland",Ermelo,Gelderland,10255,small
+"Hatert, Gelderland",Hatert,Gelderland,10210,small
+"Eerbeek, Gelderland",Eerbeek,Gelderland,10103,small
+"Lemmer, Friesland",Lemmer,Friesland,10050,small
+"Groenlo, Gelderland",Groenlo,Gelderland,10000,small
+"Leesten, Gelderland",Leesten,Gelderland,10000,small
+"Nieuwerkerk aan den IJssel, South Holland",Nieuwerkerk aan den IJssel,South Holland,10000,small
+"s-Gravenland, South Holland",s-Gravenland,South Holland,10000,small
+"Nieuwmarkt/Lastage, North Holland",Nieuwmarkt/Lastage,North Holland,9973,small
+"Heeze, North Brabant",Heeze,North Brabant,9945,small
+"Haelen, Limburg",Haelen,Limburg,9935,small
+"Bloemendaal, South Holland",Bloemendaal,South Holland,9900,small
+"Halsteren, North Brabant",Halsteren,North Brabant,9850,small
+"Oudewater, Utrecht",Oudewater,Utrecht,9836,small
+"Hoevelaken, Gelderland",Hoevelaken,Gelderland,9800,small
+"Bladel, North Brabant",Bladel,North Brabant,9785,small
+"Oostzaan, North Holland",Oostzaan,North Holland,9778,small
+"Liesveld, South Holland",Liesveld,South Holland,9767,small
+"Dapperbuurt, North Holland",Dapperbuurt,North Holland,9755,small
+"Burgum, Friesland",Burgum,Friesland,9720,small
+"Voorthuizen, Gelderland",Voorthuizen,Gelderland,9710,small
+"Genemuiden, Overijssel",Genemuiden,Overijssel,9700,small
+"Ter Aar, South Holland",Ter Aar,South Holland,9630,small
+"Asten, North Brabant",Asten,North Brabant,9535,small
+"Nieuw-Lekkerland, South Holland",Nieuw-Lekkerland,South Holland,9535,small
+"Beilen, Drenthe",Beilen,Drenthe,9495,small
+"Veldhuizen, Utrecht",Veldhuizen,Utrecht,9460,small
+"Renkum, Gelderland",Renkum,Gelderland,9421,small
+"Mierlo, North Brabant",Mierlo,North Brabant,9405,small
+"Hoek van Holland, South Holland",Hoek van Holland,South Holland,9400,small
+"Haren, Groningen",Haren,Groningen,9375,small
+"Strijen, South Holland",Strijen,South Holland,9371,small
+"Statenkwartier, South Holland",Statenkwartier,South Holland,9300,small
+"Kudelstaart, North Holland",Kudelstaart,North Holland,9250,small
+"Oosterwolde, Friesland",Oosterwolde,Friesland,9245,small
+"Warnsveld, Gelderland",Warnsveld,Gelderland,9200,small
+"Bolsward, Friesland",Bolsward,Friesland,9160,small
+"Lent, Gelderland",Lent,Gelderland,9160,small
+"Haarlemmerbuurt, North Holland",Haarlemmerbuurt,North Holland,9145,small
+"Denekamp, Overijssel",Denekamp,Overijssel,9125,small
+"Bargeres, Drenthe",Bargeres,Drenthe,9060,small
+"Huizum, Friesland",Huizum,Friesland,9000,small
+"s-Gravendeel, South Holland",s-Gravendeel,South Holland,9000,small
+"De Bilt, Utrecht",De Bilt,Utrecht,8945,small
+"Zaandijk, North Holland",Zaandijk,North Holland,8868,small
+"Heerde, Gelderland",Heerde,Gelderland,8850,small
+"Scherpenzeel, Gelderland",Scherpenzeel,Gelderland,8820,small
+"Anna Paulowna, North Holland",Anna Paulowna,North Holland,8795,small
+"Arcen, Limburg",Arcen,Limburg,8793,small
+"Slikkerveer, South Holland",Slikkerveer,South Holland,8750,small
+"Kapelle, Zeeland",Kapelle,Zeeland,8670,small
+"Sint Willebrord, North Brabant",Sint Willebrord,North Brabant,8655,small
+"Loosdrecht, North Holland",Loosdrecht,North Holland,8600,small
+"Princenhage, North Brabant",Princenhage,North Brabant,8535,small
+"Vroomshoop, Overijssel",Vroomshoop,Overijssel,8480,small
+"Beek, Limburg",Beek,Limburg,8415,small
+"Harmelen, Utrecht",Harmelen,Utrecht,8374,small
+"Sappemeer, Groningen",Sappemeer,Groningen,8298,small
+"Dinxperlo, Gelderland",Dinxperlo,Gelderland,8240,small
+"Loenen aan de Vecht, Utrecht",Loenen aan de Vecht,Utrecht,8222,small
+"Axel, Zeeland",Axel,Zeeland,8149,small
+"Emmer-Compascuum, Drenthe",Emmer-Compascuum,Drenthe,8130,small
+"Lindenheuvel, Limburg",Lindenheuvel,Limburg,8040,small
+"De Kruiskamp, North Brabant",De Kruiskamp,North Brabant,8025,small
+"Rijnsburg, South Holland",Rijnsburg,South Holland,7990,small
+"Heeswijk-Dinther, North Brabant",Heeswijk-Dinther,North Brabant,7985,small
+"Ouderkerk aan de Amstel, North Holland",Ouderkerk aan de Amstel,North Holland,7955,small
+"Zwanenburg, North Holland",Zwanenburg,North Holland,7935,small
+"Budel, North Brabant",Budel,North Brabant,7895,small
+"Hilvarenbeek, North Brabant",Hilvarenbeek,North Brabant,7855,small
+"Angelslo, Drenthe",Angelslo,Drenthe,7840,small
+"Oosteinde, North Holland",Oosteinde,North Holland,7780,small
+"Bedum, Groningen",Bedum,Groningen,7765,small
+"Echt, Limburg",Echt,Limburg,7760,small
+"Neede, Gelderland",Neede,Gelderland,7730,small
+"Groenewoud, North Brabant",Groenewoud,North Brabant,7710,small
+"Bolnes, South Holland",Bolnes,South Holland,7650,small
+"Udenhout, North Brabant",Udenhout,North Brabant,7650,small
+"Heer, Limburg",Heer,Limburg,7615,small
+"Oude Pekela, Groningen",Oude Pekela,Groningen,7580,small
+"Enter, Overijssel",Enter,Overijssel,7545,small
+"Soesterberg, Utrecht",Soesterberg,Utrecht,7535,small
+"Tholen, Zeeland",Tholen,Zeeland,7475,small
+"De Greiden, Friesland",De Greiden,Friesland,7470,small
+"Broekhoven, North Brabant",Broekhoven,North Brabant,7420,small
+"Rheden, Gelderland",Rheden,Gelderland,7400,small
+"Edam, North Holland",Edam,North Holland,7380,small
+"Emmerhout, Drenthe",Emmerhout,Drenthe,7375,small
+"Honselersdijk, South Holland",Honselersdijk,South Holland,7366,small
+"Musselkanaal, Groningen",Musselkanaal,Groningen,7350,small
+"Limmen, North Holland",Limmen,North Holland,7300,small
+"Stiens, Friesland",Stiens,Friesland,7300,small
+"Feijenoord, South Holland",Feijenoord,South Holland,7275,small
+"Teteringen, North Brabant",Teteringen,North Brabant,7230,small
+"Elsloo, Limburg",Elsloo,Limburg,7220,small
+"Delfshaven, South Holland",Delfshaven,South Holland,7215,small
+"Nederweert, Limburg",Nederweert,Limburg,7205,small
+"Meerhoven, North Brabant",Meerhoven,North Brabant,7175,small
+"Randenbroek, Utrecht",Randenbroek,Utrecht,7131,small
+"Zuidhorn, Groningen",Zuidhorn,Groningen,7075,small
+"Reusel, North Brabant",Reusel,North Brabant,7055,small
+"Gorredijk, Friesland",Gorredijk,Friesland,7040,small
+"Wehl, Gelderland",Wehl,Gelderland,7035,small
+"Roden, Drenthe",Roden,Drenthe,7030,small
+"Hengstdal, Gelderland",Hengstdal,Gelderland,7010,small
+"Andijk, North Holland",Andijk,North Holland,7005,small
+"Vaals, Limburg",Vaals,Limburg,6970,small
+"Hasselt, Overijssel",Hasselt,Overijssel,6959,small
+"Vleuten, Utrecht",Vleuten,Utrecht,6945,small
+"Beneden-Leeuwen, Gelderland",Beneden-Leeuwen,Gelderland,6925,small
+"Abcoude, Utrecht",Abcoude,Utrecht,6920,small
+"Delden, Overijssel",Delden,Overijssel,6920,small
+"Baarle-Nassau, North Brabant",Baarle-Nassau,North Brabant,6845,small
+"Zundert, North Brabant",Zundert,North Brabant,6835,small
+"Panningen, Limburg",Panningen,Limburg,6710,small
+"Overschie, South Holland",Overschie,South Holland,6685,small
+"t Harde, Gelderland",t Harde,Gelderland,6685,small
+"Peelo, Drenthe",Peelo,Drenthe,6635,small
+"Raamsdonksveer, North Brabant",Raamsdonksveer,North Brabant,6590,small
+"Aalburg, North Brabant",Aalburg,North Brabant,6588,small
+"Kerkdriel, Gelderland",Kerkdriel,Gelderland,6580,small
+"Yerseke, Zeeland",Yerseke,Zeeland,6541,small
+"Scharn, Limburg",Scharn,Limburg,6540,small
+"Amby, Limburg",Amby,Limburg,6535,small
+"Selwerd, Groningen",Selwerd,Groningen,6525,small
+"Grachtengordel West, North Holland",Grachtengordel West,North Holland,6505,small
+"Berghem, North Brabant",Berghem,North Brabant,6500,small
+"Den Burg, North Holland",Den Burg,North Holland,6485,small
+"Swifterbant, Flevoland",Swifterbant,Flevoland,6475,small
+"Heino, Overijssel",Heino,Overijssel,6459,small
+"Eelde, Drenthe",Eelde,Drenthe,6450,small
+"Waalre, North Brabant",Waalre,North Brabant,6445,small
+"Heythuysen, Limburg",Heythuysen,Limburg,6420,small
+"Leersum, Utrecht",Leersum,Utrecht,6385,small
+"Orden, Gelderland",Orden,Gelderland,6385,small
+"Woudhuis, Gelderland",Woudhuis,Gelderland,6375,small
+"De Doornakkers, North Brabant",De Doornakkers,North Brabant,6345,small
+"Bunnik, Utrecht",Bunnik,Utrecht,6315,small
+"De Drait, Friesland",De Drait,Friesland,6310,small
+"Gilze, North Brabant",Gilze,North Brabant,6300,small
+"Mill, North Brabant",Mill,North Brabant,6289,small
+"Druten, Gelderland",Druten,Gelderland,6270,small
+"De Heeg, Limburg",De Heeg,Limburg,6255,small
+"Driemanspolder, South Holland",Driemanspolder,South Holland,6250,small
+"Kortenhoef, North Holland",Kortenhoef,North Holland,6250,small
+"Muiden, North Holland",Muiden,North Holland,6223,small
+"Dauwendaele, Zeeland",Dauwendaele,Zeeland,6220,small
+"Zuid-Scharwoude, North Holland",Zuid-Scharwoude,North Holland,6165,small
+"Frankhuis, Overijssel",Frankhuis,Overijssel,6145,small
+"Reuver, Limburg",Reuver,Limburg,6140,small
+"Bilgaard, Friesland",Bilgaard,Friesland,6105,small
+"De Reit, North Brabant",De Reit,North Brabant,6105,small
+"Nistelrode, North Brabant",Nistelrode,North Brabant,6090,small
+"Helpman, Groningen",Helpman,Groningen,6050,small
+"Sint Pancras, North Holland",Sint Pancras,North Holland,6050,small
+"Warmenhuizen, North Holland",Warmenhuizen,North Holland,6030,small
+"De Blaak, North Brabant",De Blaak,North Brabant,6005,small
+"Palenstein, South Holland",Palenstein,South Holland,6000,small
+"Emmermeer, Drenthe",Emmermeer,Drenthe,5995,small
+"Nieuw-Loosdrecht, North Holland",Nieuw-Loosdrecht,North Holland,5970,small
+"Schaijk, North Brabant",Schaijk,North Brabant,5970,small
+"Katwijk aan den Rijn, South Holland",Katwijk aan den Rijn,South Holland,5940,small
+"Ruurlo, Gelderland",Ruurlo,Gelderland,5940,small
+"Duindorp, South Holland",Duindorp,South Holland,5935,small
+"Ouddorp, South Holland",Ouddorp,South Holland,5930,small
+"Terheijden, North Brabant",Terheijden,North Brabant,5910,small
+"Matenveld, Gelderland",Matenveld,Gelderland,5895,small
+"Sleeuwijk, North Brabant",Sleeuwijk,North Brabant,5859,small
+"Bathmen, Overijssel",Bathmen,Overijssel,5815,small
+"Hoogerheide, North Brabant",Hoogerheide,North Brabant,5810,small
+"Poeldijk, South Holland",Poeldijk,South Holland,5800,small
+"Zuiderburen, Friesland",Zuiderburen,Friesland,5790,small
+"Zelhem, Gelderland",Zelhem,Gelderland,5760,small
+"Wilnis, Utrecht",Wilnis,Utrecht,5715,small
+"Broek op Langedijk, North Holland",Broek op Langedijk,North Holland,5695,small
+"Obdam, North Holland",Obdam,North Holland,5690,small
+"Maasbracht, Limburg",Maasbracht,Limburg,5680,small
+"Noord-Scharwoude, North Holland",Noord-Scharwoude,North Holland,5665,small
+"Grou, Friesland",Grou,Friesland,5655,small
+"Kerkelanden, North Holland",Kerkelanden,North Holland,5655,small
+"Meerssen, Limburg",Meerssen,Limburg,5650,small
+"Wijhe, Overijssel",Wijhe,Overijssel,5640,small
+"Westervoort, Gelderland",Westervoort,Gelderland,5635,small
+"Gendt, Gelderland",Gendt,Gelderland,5590,small
+"Belfeld, Limburg",Belfeld,Limburg,5575,small
+"Gaanderen, Gelderland",Gaanderen,Gelderland,5575,small
+"Damwald, Friesland",Damwald,Friesland,5560,small
+"Surhuisterveen, Friesland",Surhuisterveen,Friesland,5550,small
+"Generalenbuurt, North Brabant",Generalenbuurt,North Brabant,5545,small
+"Velden, Limburg",Velden,Limburg,5535,small
+"Helden, Limburg",Helden,Limburg,5530,small
+"Kollum, Friesland",Kollum,Friesland,5529,small
+"Bunde, Limburg",Bunde,Limburg,5500,small
+"Montfoort, Utrecht",Montfoort,Utrecht,5500,small
+"Boekel, North Brabant",Boekel,North Brabant,5480,small
+"Odijk, Utrecht",Odijk,Utrecht,5480,small
+"Opheusden, Gelderland",Opheusden,Gelderland,5460,small
+"Varsseveld, Gelderland",Varsseveld,Gelderland,5450,small
+"Noord-Hofland, South Holland",Noord-Hofland,South Holland,5445,small
+"Klundert, North Brabant",Klundert,North Brabant,5405,small
+"Doornsteeg, Gelderland",Doornsteeg,Gelderland,5400,small
+"Grasrijk, North Brabant",Grasrijk,North Brabant,5375,small
+"Ginneken, North Brabant",Ginneken,North Brabant,5370,small
+"Bavel, North Brabant",Bavel,North Brabant,5360,small
+"Malberg, Limburg",Malberg,Limburg,5345,small
+"Veldhoven, North Brabant",Veldhoven,North Brabant,5340,small
+"Neder-Hardinxveld, South Holland",Neder-Hardinxveld,South Holland,5335,small
+"Oud Gastel, North Brabant",Oud Gastel,North Brabant,5305,small
+"Zandberg, North Brabant",Zandberg,North Brabant,5300,small
+"Coevering, North Brabant",Coevering,North Brabant,5290,small
+"Zeelst, North Brabant",Zeelst,North Brabant,5280,small
+"Nieuw-Bergen, Limburg",Nieuw-Bergen,Limburg,5270,small
+"Giessendam, South Holland",Giessendam,South Holland,5235,small
+"Matendonk, Gelderland",Matendonk,Gelderland,5225,small
+"Baarlo, Limburg",Baarlo,Limburg,5215,small
+"Leusden-Zuid, Utrecht",Leusden-Zuid,Utrecht,5210,small
+"Woenselse Heide, North Brabant",Woenselse Heide,North Brabant,5205,small
+"Vaartbroek, North Brabant",Vaartbroek,North Brabant,5200,small
+"Beek, North Brabant",Beek,North Brabant,5185,small
+"Meijel, Limburg",Meijel,Limburg,5180,small
+"Marum, Groningen",Marum,Groningen,5170,small
+"Groenswaard, South Holland",Groenswaard,South Holland,5160,small
+"Heusdenhout, North Brabant",Heusdenhout,North Brabant,5160,small
+"Vogelwijk, South Holland",Vogelwijk,South Holland,5155,small
+"Bennebroek, North Holland",Bennebroek,North Holland,5140,small
+"Westzaan, North Holland",Westzaan,North Holland,5131,small
+"Aarle-Rixtel, North Brabant",Aarle-Rixtel,North Brabant,5125,small
+"Buitenpost, Friesland",Buitenpost,Friesland,5120,small
+"Waspik, North Brabant",Waspik,North Brabant,5120,small
+"Dinteloord, North Brabant",Dinteloord,North Brabant,5105,small
+"Krakeel, Drenthe",Krakeel,Drenthe,5105,small
+"Amerongen, Utrecht",Amerongen,Utrecht,5085,small
+"Arnemuiden, Zeeland",Arnemuiden,Zeeland,5075,small
+"Blaricum, North Holland",Blaricum,North Holland,5060,small
+"Hoge Mors, South Holland",Hoge Mors,South Holland,5050,small
+"Maasbree, Limburg",Maasbree,Limburg,5045,small
+"Sevenum, Limburg",Sevenum,Limburg,5035,small
+"De Westereen, Friesland",De Westereen,Friesland,5030,small
+"Akersloot, North Holland",Akersloot,North Holland,5010,small
+"Biddinghuizen, Flevoland",Biddinghuizen,Flevoland,5010,small
+"Maasdijk, South Holland",Maasdijk,South Holland,5000,small

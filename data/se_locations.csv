@@ -1,0 +1,282 @@
+location,city,state,population,tier
+"Stockholm, Stockholm",Stockholm,Stockholm,1515017,large
+"Gothenburg, Vaestra Goetaland",Gothenburg,Vaestra Goetaland,608462,large
+"Malmoe, Skane",Malmoe,Skane,362133,large
+"Uppsala, Uppsala",Uppsala,Uppsala,177074,large
+"Linkoeping, OEstergoetland",Linkoeping,OEstergoetland,166673,large
+"OErebro, OErebro",OErebro,OErebro,155989,large
+"Sollentuna, Stockholm",Sollentuna,Stockholm,139606,large
+"Umea, Vaesterbotten",Umea,Vaesterbotten,130224,large
+"Vaesteras, Vaestmanland",Vaesteras,Vaestmanland,127799,large
+"Soedermalm, Stockholm",Soedermalm,Stockholm,127323,large
+"Joenkoeping, Joenkoeping",Joenkoeping,Joenkoeping,112766,large
+"Helsingborg, Skane",Helsingborg,Skane,104250,large
+"Norrkoeping, OEstergoetland",Norrkoeping,OEstergoetland,93765,large
+"Huddinge, Stockholm",Huddinge,Stockholm,90182,large
+"Lund, Skane",Lund,Skane,87244,large
+"Lulea, Norrbotten",Lulea,Norrbotten,77832,large
+"Haninge, Stockholm",Haninge,Stockholm,74968,medium
+"Gaevle, Gaevleborg",Gaevle,Gaevleborg,74884,medium
+"Bromma, Stockholm",Bromma,Stockholm,72000,medium
+"Boras, Vaestra Goetaland",Boras,Vaestra Goetaland,71700,medium
+"Vaexjoe, Kronoberg",Vaexjoe,Kronoberg,71282,medium
+"Soedertaelje, Stockholm",Soedertaelje,Stockholm,70777,medium
+"Halmstad, Halland",Halmstad,Halland,70480,medium
+"Kungsholmen, Stockholm",Kungsholmen,Stockholm,69363,medium
+"Eskilstuna, Soedermanland",Eskilstuna,Soedermanland,67359,medium
+"Solna, Stockholm",Solna,Stockholm,66909,medium
+"Karlskrona, Blekinge",Karlskrona,Blekinge,66675,medium
+"Karlstad, Vaermland",Karlstad,Vaermland,61492,medium
+"Moelndal, Vaestra Goetaland",Moelndal,Vaestra Goetaland,59430,medium
+"Vasastaden, Stockholm",Vasastaden,Stockholm,58458,medium
+"Taby, Stockholm",Taby,Stockholm,58123,medium
+"Sundsvall, Vaesternorrland",Sundsvall,Vaesternorrland,57606,medium
+"OEstersund, Jaemtland",OEstersund,Jaemtland,49806,medium
+"Trollhaettan, Vaestra Goetaland",Trollhaettan,Vaestra Goetaland,48573,medium
+"Lidingoe, Stockholm",Lidingoe,Stockholm,42466,medium
+"Borlaenge, Dalarna",Borlaenge,Dalarna,41955,medium
+"Tumba, Stockholm",Tumba,Stockholm,40832,medium
+"Kristianstad, Skane",Kristianstad,Skane,39762,medium
+"Nykoeping, Soedermanland",Nykoeping,Soedermanland,38780,medium
+"Kalmar, Kalmar",Kalmar,Kalmar,38408,medium
+"Falun, Dalarna",Falun,Dalarna,37291,medium
+"Skoevde, Vaestra Goetaland",Skoevde,Vaestra Goetaland,36842,medium
+"Upplands Vaesby, Stockholm",Upplands Vaesby,Stockholm,36534,medium
+"OEstermalm, Stockholm",OEstermalm,Stockholm,36418,medium
+"Skelleftea, Vaesterbotten",Skelleftea,Vaesterbotten,35516,medium
+"Uddevalla, Vaestra Goetaland",Uddevalla,Vaestra Goetaland,34781,medium
+"Sundbyberg, Stockholm",Sundbyberg,Stockholm,34529,medium
+"Varberg, Halland",Varberg,Halland,34248,medium
+"Akersberga, Stockholm",Akersberga,Stockholm,32659,medium
+"OErnskoeldsvik, Vaesternorrland",OErnskoeldsvik,Vaesternorrland,32493,medium
+"Danderyd, Stockholm",Danderyd,Stockholm,32425,medium
+"Landskrona, Skane",Landskrona,Skane,32229,medium
+"Vallentuna, Stockholm",Vallentuna,Stockholm,31937,medium
+"Motala, OEstergoetland",Motala,OEstergoetland,30944,medium
+"Trelleborg, Skane",Trelleborg,Skane,29316,medium
+"Majorna, Vaestra Goetaland",Majorna,Vaestra Goetaland,29254,medium
+"Partille, Vaestra Goetaland",Partille,Vaestra Goetaland,28648,medium
+"Karlskoga, OErebro",Karlskoga,OErebro,27490,medium
+"Maersta, Stockholm",Maersta,Stockholm,27034,medium
+"Lerum, Vaestra Goetaland",Lerum,Vaestra Goetaland,26913,medium
+"Alingsas, Vaestra Goetaland",Alingsas,Vaestra Goetaland,26329,medium
+"Nacka, Stockholm",Nacka,Stockholm,25170,medium
+"Haernoesand, Vaesternorrland",Haernoesand,Vaesternorrland,25012,medium
+"Sandviken, Gaevleborg",Sandviken,Gaevleborg,24724,medium
+"Kungaelv, Vaestra Goetaland",Kungaelv,Vaestra Goetaland,24101,medium
+"Falkenberg, Halland",Falkenberg,Halland,24099,medium
+"Boo, Stockholm",Boo,Stockholm,24052,medium
+"Jakobsberg, Stockholm",Jakobsberg,Stockholm,24046,medium
+"Visby, Gotland",Visby,Gotland,23402,medium
+"Katrineholm, Soedermanland",Katrineholm,Soedermanland,23283,medium
+"AEngelholm, Skane",AEngelholm,Skane,23240,medium
+"Vaenersborg, Vaestra Goetaland",Vaenersborg,Vaestra Goetaland,23119,medium
+"Trangsund, Stockholm",Trangsund,Stockholm,23110,medium
+"Bjoerlanda, Vaestra Goetaland",Bjoerlanda,Vaestra Goetaland,23088,medium
+"Pitea, Norrbotten",Pitea,Norrbotten,23067,medium
+"Lidkoeping, Vaestra Goetaland",Lidkoeping,Vaestra Goetaland,22988,medium
+"Enkoeping, Uppsala",Enkoeping,Uppsala,22553,medium
+"Huskvarna, Joenkoeping",Huskvarna,Joenkoeping,21500,medium
+"Vaestervik, Kalmar",Vaestervik,Kalmar,21178,medium
+"Gustavsberg, Stockholm",Gustavsberg,Stockholm,20774,medium
+"Karlshamn, Blekinge",Karlshamn,Blekinge,20112,medium
+"Limhamn, Skane",Limhamn,Skane,20000,medium
+"Norrtaelje, Stockholm",Norrtaelje,Stockholm,19365,small
+"Rinkeby, Stockholm",Rinkeby,Stockholm,19349,small
+"Haessleholm, Skane",Haessleholm,Skane,19309,small
+"Vaernamo, Joenkoeping",Vaernamo,Joenkoeping,19061,small
+"Haesselby Villastad, Stockholm",Haesselby Villastad,Stockholm,19000,small
+"Ystad, Skane",Ystad,Skane,18806,small
+"Kungsbacka, Halland",Kungsbacka,Halland,18698,small
+"Esloev, Skane",Esloev,Skane,18592,small
+"Kristinehamn, Vaermland",Kristinehamn,Vaermland,18557,small
+"Koeping, Vaestmanland",Koeping,Vaestmanland,18355,small
+"Oskarshamn, Kalmar",Oskarshamn,Kalmar,18287,small
+"Gamla Uppsala, Uppsala",Gamla Uppsala,Uppsala,17973,small
+"Naessjoe, Joenkoeping",Naessjoe,Joenkoeping,17719,small
+"Moelnlycke, Vaestra Goetaland",Moelnlycke,Vaestra Goetaland,17579,small
+"Falkoeping, Vaestra Goetaland",Falkoeping,Vaestra Goetaland,17170,small
+"Tensta, Stockholm",Tensta,Stockholm,17083,small
+"Kiruna, Norrbotten",Kiruna,Norrbotten,17037,small
+"Rasunda, Stockholm",Rasunda,Stockholm,16877,small
+"Boden, Norrbotten",Boden,Norrbotten,16830,small
+"Arsta, Stockholm",Arsta,Stockholm,16807,small
+"Kumla, OErebro",Kumla,OErebro,16663,small
+"Mariestad, Vaestra Goetaland",Mariestad,Vaestra Goetaland,16122,small
+"Hudiksvall, Gaevleborg",Hudiksvall,Gaevleborg,16081,small
+"Tullinge, Stockholm",Tullinge,Stockholm,16000,small
+"Vaestra Froelunda, Vaestra Goetaland",Vaestra Froelunda,Vaestra Goetaland,15924,small
+"Ljungby, Kronoberg",Ljungby,Kronoberg,15785,small
+"Staffanstorp, Skane",Staffanstorp,Skane,15373,small
+"Ludvika, Dalarna",Ludvika,Dalarna,15245,small
+"Kinna, Vaestra Goetaland",Kinna,Vaestra Goetaland,15019,small
+"Hoellviken, Skane",Hoellviken,Skane,14889,small
+"Billdal, Vaestra Goetaland",Billdal,Vaestra Goetaland,14874,small
+"Hoeganaes, Skane",Hoeganaes,Skane,14778,small
+"Tranas, Joenkoeping",Tranas,Joenkoeping,14550,small
+"Nynaeshamn, Stockholm",Nynaeshamn,Stockholm,14532,small
+"Arvika, Vaermland",Arvika,Vaermland,13926,small
+"Bollnaes, Gaevleborg",Bollnaes,Gaevleborg,13716,small
+"Straengnaes, Soedermanland",Straengnaes,Soedermanland,13693,small
+"Skoghall, Vaermland",Skoghall,Vaermland,13605,small
+"Vetlanda, Joenkoeping",Vetlanda,Joenkoeping,13430,small
+"Balsta, Uppsala",Balsta,Uppsala,13138,small
+"Stenungsund, Vaestra Goetaland",Stenungsund,Vaestra Goetaland,13093,small
+"Sala, Vaestmanland",Sala,Vaestmanland,13087,small
+"Bunkeflostrand, Skane",Bunkeflostrand,Skane,13048,small
+"Nybro, Kalmar",Nybro,Kalmar,13039,small
+"Mjoelby, OEstergoetland",Mjoelby,OEstergoetland,12858,small
+"Finspang, OEstergoetland",Finspang,OEstergoetland,12807,small
+"Oxie, Skane",Oxie,Skane,12665,small
+"Ronneby, Blekinge",Ronneby,Blekinge,12612,small
+"Mora, Dalarna",Mora,Dalarna,12602,small
+"Lomma, Skane",Lomma,Skane,12368,small
+"Onsala, Halland",Onsala,Halland,12275,small
+"Soederhamn, Gaevleborg",Soederhamn,Gaevleborg,12259,small
+"Hoeoer, Skane",Hoeoer,Skane,12152,small
+"Avesta, Dalarna",Avesta,Dalarna,11949,small
+"Fagersta, Vaestmanland",Fagersta,Vaestmanland,11936,small
+"Svedala, Skane",Svedala,Skane,11796,small
+"Handen, Stockholm",Handen,Stockholm,11524,small
+"Ekeroe, Stockholm",Ekeroe,Stockholm,11505,small
+"Skara, Vaestra Goetaland",Skara,Vaestra Goetaland,11437,small
+"Alby, Stockholm",Alby,Stockholm,11400,small
+"Oxeloesund, Soedermanland",Oxeloesund,Soedermanland,11157,small
+"Lindome, Vaestra Goetaland",Lindome,Vaestra Goetaland,10942,small
+"Arboga, Vaestmanland",Arboga,Vaestmanland,10841,small
+"Hallstahammar, Vaestmanland",Hallstahammar,Vaestmanland,10787,small
+"Jordbro, Stockholm",Jordbro,Stockholm,10757,small
+"Ulricehamn, Vaestra Goetaland",Ulricehamn,Vaestra Goetaland,10629,small
+"Bjuv, Skane",Bjuv,Skane,10602,small
+"Segeltorp, Stockholm",Segeltorp,Stockholm,10536,small
+"Timra, Vaesternorrland",Timra,Vaesternorrland,10495,small
+"Gaellivare, Norrbotten",Gaellivare,Norrbotten,10362,small
+"Kista, Stockholm",Kista,Stockholm,10254,small
+"Gislaved, Joenkoeping",Gislaved,Joenkoeping,10180,small
+"Eksjoe, Joenkoeping",Eksjoe,Joenkoeping,10157,small
+"Kungsaengen, Stockholm",Kungsaengen,Stockholm,10151,small
+"Torslanda, Vaestra Goetaland",Torslanda,Vaestra Goetaland,10129,small
+"Varby, Stockholm",Varby,Stockholm,10115,small
+"Bjaerred, Skane",Bjaerred,Skane,9844,small
+"Ahus, Skane",Ahus,Skane,9840,small
+"Saevja, Uppsala",Saevja,Uppsala,9723,small
+"Lindesberg, OErebro",Lindesberg,OErebro,9571,small
+"AElmhult, Kronoberg",AElmhult,Kronoberg,9495,small
+"Saltsjoebaden, Stockholm",Saltsjoebaden,Stockholm,9477,small
+"Amal, Vaestra Goetaland",Amal,Vaestra Goetaland,9373,small
+"Kaevlinge, Skane",Kaevlinge,Skane,9320,small
+"Alta, Stockholm",Alta,Stockholm,9274,small
+"Astorp, Skane",Astorp,Skane,9215,small
+"Saeffle, Vaermland",Saeffle,Vaermland,9150,small
+"Arloev, Skane",Arloev,Skane,9108,small
+"Sigtuna, Stockholm",Sigtuna,Stockholm,9074,small
+"Soelvesborg, Blekinge",Soelvesborg,Blekinge,8972,small
+"Torshaella, Soedermanland",Torshaella,Soedermanland,8928,small
+"Djursholm, Stockholm",Djursholm,Stockholm,8856,small
+"Landvetter, Vaestra Goetaland",Landvetter,Vaestra Goetaland,8839,small
+"Kvissleby, Vaesternorrland",Kvissleby,Vaesternorrland,8785,small
+"Alvesta, Kronoberg",Alvesta,Kronoberg,8627,small
+"Lycksele, Vaesterbotten",Lycksele,Vaesterbotten,8545,small
+"Bankeryd, Joenkoeping",Bankeryd,Joenkoeping,8506,small
+"Klippan, Skane",Klippan,Skane,8411,small
+"Tibro, Vaestra Goetaland",Tibro,Vaestra Goetaland,8396,small
+"Bro, Stockholm",Bro,Stockholm,8266,small
+"Tidaholm, Vaestra Goetaland",Tidaholm,Vaestra Goetaland,8175,small
+"Akalla, Stockholm",Akalla,Stockholm,8153,small
+"Hallsberg, OErebro",Hallsberg,OErebro,8146,small
+"Fisksaetra, Stockholm",Fisksaetra,Stockholm,8117,small
+"Skurup, Skane",Skurup,Skane,8040,small
+"Vimmerby, Kalmar",Vimmerby,Kalmar,8037,small
+"Gardsten, Vaestra Goetaland",Gardsten,Vaestra Goetaland,8025,small
+"Brevik, Stockholm",Brevik,Stockholm,8024,small
+"Knivsta, Uppsala",Knivsta,Uppsala,7977,small
+"Hammarkullen, Vaestra Goetaland",Hammarkullen,Vaestra Goetaland,7914,small
+"Sjoebo, Skane",Sjoebo,Skane,7910,small
+"Bromoella, Skane",Bromoella,Skane,7854,small
+"Habo, Joenkoeping",Habo,Joenkoeping,7740,small
+"Lysekil, Vaestra Goetaland",Lysekil,Vaestra Goetaland,7734,small
+"Kil, Vaermland",Kil,Vaermland,7627,small
+"Osby, Skane",Osby,Skane,7554,small
+"Olofstroem, Blekinge",Olofstroem,Blekinge,7526,small
+"Fittja, Stockholm",Fittja,Stockholm,7500,small
+"Kalix, Norrbotten",Kalix,Norrbotten,7495,small
+"Mariastaden, Skane",Mariastaden,Skane,7487,small
+"Hoerby, Skane",Hoerby,Skane,7459,small
+"Soederkoeping, OEstergoetland",Soederkoeping,OEstergoetland,7418,small
+"Solleftea, Vaesternorrland",Solleftea,Vaesternorrland,7399,small
+"Hedemora, Dalarna",Hedemora,Dalarna,7371,small
+"Nykvarn, Stockholm",Nykvarn,Stockholm,7327,small
+"Bergshamra, Stockholm",Bergshamra,Stockholm,7300,small
+"Ljusdal, Gaevleborg",Ljusdal,Gaevleborg,7259,small
+"Degerfors, OErebro",Degerfors,OErebro,7190,small
+"Stroemstad, Vaestra Goetaland",Stroemstad,Vaestra Goetaland,7176,small
+"Valbo, Gaevleborg",Valbo,Gaevleborg,7147,small
+"Loevgaerdet, Vaestra Goetaland",Loevgaerdet,Vaestra Goetaland,7113,small
+"Flogsta, Uppsala",Flogsta,Uppsala,7095,small
+"Skanoer med Falsterbo, Skane",Skanoer med Falsterbo,Skane,7077,small
+"Atvidaberg, OEstergoetland",Atvidaberg,OEstergoetland,7014,small
+"Aby, OEstergoetland",Aby,OEstergoetland,6917,small
+"Tomelilla, Skane",Tomelilla,Skane,6826,small
+"Kallered, Vaestra Goetaland",Kallered,Vaestra Goetaland,6784,small
+"Simrishamn, Skane",Simrishamn,Skane,6779,small
+"Ljungsbro, OEstergoetland",Ljungsbro,OEstergoetland,6763,small
+"Haparanda, Norrbotten",Haparanda,Norrbotten,6679,small
+"Nora, OErebro",Nora,OErebro,6597,small
+"Flen, Soedermanland",Flen,Soedermanland,6594,small
+"Kramfors, Vaesternorrland",Kramfors,Vaesternorrland,6582,small
+"Or, Stockholm",Or,Stockholm,6550,small
+"Laholm, Halland",Laholm,Halland,6527,small
+"Vellinge, Skane",Vellinge,Skane,6496,small
+"Loeddekoepinge, Skane",Loeddekoepinge,Skane,6481,small
+"Forshaga, Vaermland",Forshaga,Vaermland,6361,small
+"Storvreta, Uppsala",Storvreta,Uppsala,6340,small
+"Soedra Sandby, Skane",Soedra Sandby,Skane,6306,small
+"Dalby, Skane",Dalby,Skane,6302,small
+"Skutskaer, Uppsala",Skutskaer,Uppsala,6279,small
+"Surahammar, Vaestmanland",Surahammar,Vaestmanland,6270,small
+"Hjo, Vaestra Goetaland",Hjo,Vaestra Goetaland,6203,small
+"Filipstad, Vaermland",Filipstad,Vaermland,6119,small
+"Leksand, Dalarna",Leksand,Dalarna,6107,small
+"Hofors, Gaevleborg",Hofors,Gaevleborg,6090,small
+"Asa, Halland",Asa,Halland,6084,small
+"Jaerna, Stockholm",Jaerna,Stockholm,6038,small
+"Grabo, Vaestra Goetaland",Grabo,Vaestra Goetaland,6021,small
+"Malmberget, Norrbotten",Malmberget,Norrbotten,6017,small
+"Surte, Vaestra Goetaland",Surte,Vaestra Goetaland,6003,small
+"Holmsund, Vaesterbotten",Holmsund,Vaesterbotten,5962,small
+"Akarp, Skane",Akarp,Skane,5959,small
+"Sodra Sandby, Kalmar",Sodra Sandby,Kalmar,5941,small
+"Rydebaeck, Skane",Rydebaeck,Skane,5904,small
+"Kungsoer, Vaestmanland",Kungsoer,Vaestmanland,5885,small
+"Perstorp, Skane",Perstorp,Skane,5847,small
+"Vi, Vaesternorrland",Vi,Vaesternorrland,5841,small
+"Trosa, Soedermanland",Trosa,Soedermanland,5836,small
+"Tierp, Uppsala",Tierp,Uppsala,5826,small
+"Gnesta, Soedermanland",Gnesta,Soedermanland,5772,small
+"Lindsdal, Kalmar",Lindsdal,Kalmar,5709,small
+"Vadstena, OEstergoetland",Vadstena,OEstergoetland,5674,small
+"Faerjestaden, Kalmar",Faerjestaden,Kalmar,5645,small
+"Viken, Skane",Viken,Skane,5610,small
+"Mullsjoe, Joenkoeping",Mullsjoe,Joenkoeping,5584,small
+"Hultsfred, Kalmar",Hultsfred,Kalmar,5510,small
+"Skare, Vaermland",Skare,Vaermland,5444,small
+"Fristad, Vaestra Goetaland",Fristad,Vaestra Goetaland,5409,small
+"Akarp, Vaestra Goetaland",Akarp,Vaestra Goetaland,5393,small
+"Vargarda, Vaestra Goetaland",Vargarda,Vaestra Goetaland,5384,small
+"Saevsjoe, Joenkoeping",Saevsjoe,Joenkoeping,5374,small
+"Orsa, Dalarna",Orsa,Dalarna,5349,small
+"Hoenoe, Vaestra Goetaland",Hoenoe,Vaestra Goetaland,5293,small
+"Smedjebacken, Dalarna",Smedjebacken,Dalarna,5258,small
+"OEdakra, Skane",OEdakra,Skane,5231,small
+"OErkelljunga, Skane",OErkelljunga,Skane,5193,small
+"Skare, Skane",Skare,Skane,5173,small
+"Raettvik, Dalarna",Raettvik,Dalarna,5160,small
+"Bastad, Skane",Bastad,Skane,5146,small
+"Vaggeryd, Joenkoeping",Vaggeryd,Joenkoeping,5122,small
+"Anderstorp, Joenkoeping",Anderstorp,Joenkoeping,5076,small
+"Malmslaett, OEstergoetland",Malmslaett,OEstergoetland,5074,small
+"Krokek, OEstergoetland",Krokek,OEstergoetland,5053,small
+"Grums, Vaermland",Grums,Vaermland,5040,small
+"Goetene, Vaestra Goetaland",Goetene,Vaestra Goetaland,5027,small
+"Sunne, Vaermland",Sunne,Vaermland,5026,small
+"Enebyberg, Stockholm",Enebyberg,Stockholm,5000,small

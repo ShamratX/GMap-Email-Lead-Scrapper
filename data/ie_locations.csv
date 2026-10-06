@@ -1,0 +1,153 @@
+location,city,state,population,tier
+"Dublin, Leinster",Dublin,Leinster,1024027,large
+"South Dublin, Leinster",South Dublin,Leinster,301075,large
+"Cork, Munster",Cork,Munster,224004,large
+"Limerick, Munster",Limerick,Munster,102287,large
+"Galway, Connacht",Galway,Connacht,85910,large
+"Tallaght, Leinster",Tallaght,Leinster,81022,large
+"Waterford, Munster",Waterford,Munster,60079,medium
+"Drogheda, Leinster",Drogheda,Leinster,44135,medium
+"Dundalk, Leinster",Dundalk,Leinster,43112,medium
+"Swords, Leinster",Swords,Leinster,40776,medium
+"Navan, Leinster",Navan,Leinster,33886,medium
+"Bray, Leinster",Bray,Leinster,33512,medium
+"Dun Laoghaire, Leinster",Dun Laoghaire,Leinster,31239,medium
+"Ennis, Munster",Ennis,Munster,27923,medium
+"Carlow, Leinster",Carlow,Leinster,27351,medium
+"Douglas, Munster",Douglas,Munster,26883,medium
+"Tralee, Munster",Tralee,Munster,26079,medium
+"Portlaoise, Leinster",Portlaoise,Leinster,23494,medium
+"Athlone, Leinster",Athlone,Leinster,22869,medium
+"Droichead Nua, Leinster",Droichead Nua,Leinster,22742,medium
+"An Muileann gCearr, Leinster",An Muileann gCearr,Leinster,22667,medium
+"Letterkenny, Ulster",Letterkenny,Ulster,22549,medium
+"Sandyford, Leinster",Sandyford,Leinster,22288,medium
+"Greystones, Leinster",Greystones,Leinster,22009,medium
+"Balbriggan, Leinster",Balbriggan,Leinster,21722,medium
+"Kilkenny, Leinster",Kilkenny,Leinster,21589,medium
+"Wexford, Leinster",Wexford,Leinster,21524,medium
+"Naas, Leinster",Naas,Leinster,20713,medium
+"Sligo, Connacht",Sligo,Connacht,20608,medium
+"Celbridge, Leinster",Celbridge,Leinster,20288,medium
+"Finglas, Leinster",Finglas,Leinster,19768,small
+"Ballincollig, Munster",Ballincollig,Munster,18621,small
+"Cluain Meala, Munster",Cluain Meala,Munster,18369,small
+"Carrigaline, Munster",Carrigaline,Munster,18239,small
+"Templeogue, Leinster",Templeogue,Leinster,18076,small
+"Rathfarnham, Leinster",Rathfarnham,Leinster,17333,small
+"Maynooth, Leinster",Maynooth,Leinster,17259,small
+"Malahide, Leinster",Malahide,Leinster,16550,small
+"Blanchardstown, Leinster",Blanchardstown,Leinster,16511,small
+"Tullamore, Leinster",Tullamore,Leinster,15598,small
+"Leixlip, Leinster",Leixlip,Leinster,15504,small
+"Donaghmede, Leinster",Donaghmede,Leinster,15299,small
+"Lucan, Leinster",Lucan,Leinster,15269,small
+"Kilquade, Leinster",Kilquade,Leinster,14886,small
+"Castletroy, Munster",Castletroy,Munster,14733,small
+"Knocklyon, Leinster",Knocklyon,Leinster,14628,small
+"Clondalkin, Leinster",Clondalkin,Leinster,14508,small
+"Killarney, Munster",Killarney,Munster,14504,small
+"Shankill, Leinster",Shankill,Leinster,14257,small
+"Cobh, Munster",Cobh,Munster,14148,small
+"Mallow, Munster",Mallow,Munster,13456,small
+"Arklow, Leinster",Arklow,Leinster,13399,small
+"Castlebar, Connacht",Castlebar,Connacht,13054,small
+"Wicklow, Leinster",Wicklow,Leinster,12957,small
+"Foxrock, Leinster",Foxrock,Leinster,12870,small
+"Ashbourne, Leinster",Ashbourne,Leinster,12679,small
+"Midleton, Munster",Midleton,Munster,12496,small
+"Dundrum, Leinster",Dundrum,Leinster,12152,small
+"Cavan, Ulster",Cavan,Ulster,11741,small
+"Crumlin, Leinster",Crumlin,Leinster,11294,small
+"Palmerstown, Leinster",Palmerstown,Leinster,11130,small
+"Rathmines, Leinster",Rathmines,Leinster,11044,small
+"Marino, Leinster",Marino,Leinster,11023,small
+"Longford, Leinster",Longford,Leinster,10952,small
+"Laytown, Leinster",Laytown,Leinster,10889,small
+"Jobstown, Leinster",Jobstown,Leinster,10825,small
+"Donnybrook, Leinster",Donnybrook,Leinster,10645,small
+"Ballina, Connacht",Ballina,Connacht,10556,small
+"Tra Mhor, Munster",Tra Mhor,Munster,10381,small
+"Shannon, Munster",Shannon,Munster,10256,small
+"Skerries, Leinster",Skerries,Leinster,10043,small
+"Cabinteely, Leinster",Cabinteely,Leinster,10038,small
+"Nenagh, Munster",Nenagh,Munster,9895,small
+"Gorey, Leinster",Gorey,Leinster,9822,small
+"Oldbawn, Leinster",Oldbawn,Leinster,9784,small
+"Enniscorthy, Leinster",Enniscorthy,Leinster,9709,small
+"Athy, Leinster",Athy,Leinster,9677,small
+"Tuam, Connacht",Tuam,Connacht,9647,small
+"Ballyboden, Leinster",Ballyboden,Leinster,9611,small
+"Trim, Leinster",Trim,Leinster,9563,small
+"Portmarnock, Leinster",Portmarnock,Leinster,9285,small
+"An Ros, Leinster",An Ros,Leinster,9231,small
+"Balally, Leinster",Balally,Leinster,9051,small
+"Ratoath, Leinster",Ratoath,Leinster,9043,small
+"Sandymount, Leinster",Sandymount,Leinster,8967,small
+"Glanmire, Munster",Glanmire,Munster,8924,small
+"Blackrock, Leinster",Blackrock,Leinster,8821,small
+"Kildare, Leinster",Kildare,Leinster,8634,small
+"Beaumont, Leinster",Beaumont,Leinster,8609,small
+"Ballyfermot, Leinster",Ballyfermot,Leinster,8558,small
+"Ballinteer, Leinster",Ballinteer,Leinster,8547,small
+"Rathgar, Leinster",Rathgar,Leinster,8394,small
+"Castleknock, Leinster",Castleknock,Leinster,8301,small
+"Howth, Leinster",Howth,Leinster,8277,small
+"Ringsend, Leinster",Ringsend,Leinster,8202,small
+"Baldoyle, Leinster",Baldoyle,Leinster,8043,small
+"New Ross, Leinster",New Ross,Leinster,8040,small
+"Little Bray, Leinster",Little Bray,Leinster,8015,small
+"Youghal, Munster",Youghal,Munster,7963,small
+"Thurles, Munster",Thurles,Munster,7940,small
+"Cherry Orchard, Leinster",Cherry Orchard,Leinster,7924,small
+"Monaghan, Ulster",Monaghan,Ulster,7894,small
+"Mount Merrion, Leinster",Mount Merrion,Leinster,7846,small
+"Portarlington, Leinster",Portarlington,Leinster,7788,small
+"Lusk, Leinster",Lusk,Leinster,7786,small
+"Terenure, Leinster",Terenure,Leinster,7674,small
+"Donnycarney, Leinster",Donnycarney,Leinster,7660,small
+"Dungarvan, Munster",Dungarvan,Munster,7551,small
+"Donabate, Leinster",Donabate,Leinster,7443,small
+"Edenderry, Leinster",Edenderry,Leinster,7359,small
+"Clane, Leinster",Clane,Leinster,7280,small
+"Dunboyne, Leinster",Dunboyne,Leinster,7272,small
+"Raheny, Leinster",Raheny,Leinster,7197,small
+"Booterstown, Leinster",Booterstown,Leinster,7142,small
+"Bandon, Munster",Bandon,Munster,6957,small
+"Sallynoggin, Leinster",Sallynoggin,Leinster,6916,small
+"Greenhills, Leinster",Greenhills,Leinster,6876,small
+"Firhouse, Leinster",Firhouse,Leinster,6859,small
+"Walkinstown, Leinster",Walkinstown,Leinster,6819,small
+"Buncrana, Ulster",Buncrana,Ulster,6785,small
+"Newtown Trim, Leinster",Newtown Trim,Leinster,6781,small
+"Nenagh Bridge, Munster",Nenagh Bridge,Munster,6672,small
+"Ballinasloe, Connacht",Ballinasloe,Connacht,6662,small
+"Dalkey, Leinster",Dalkey,Leinster,6622,small
+"Newcastle West, Munster",Newcastle West,Munster,6619,small
+"Fermoy, Munster",Fermoy,Munster,6585,small
+"Roscommon, Connacht",Roscommon,Connacht,6555,small
+"Cherryville, Leinster",Cherryville,Leinster,6380,small
+"Ballymun, Leinster",Ballymun,Leinster,6262,small
+"Westport, Connacht",Westport,Connacht,6198,small
+"Hartstown, Leinster",Hartstown,Leinster,5882,small
+"Passage West, Munster",Passage West,Munster,5843,small
+"Kinsealy-Drinan, Leinster",Kinsealy-Drinan,Leinster,5814,small
+"Carrick-on-Suir, Munster",Carrick-on-Suir,Munster,5771,small
+"Birr, Leinster",Birr,Leinster,5741,small
+"Sutton, Leinster",Sutton,Leinster,5680,small
+"Darndale, Leinster",Darndale,Leinster,5667,small
+"Loughrea, Connacht",Loughrea,Connacht,5556,small
+"Monkstown, Leinster",Monkstown,Leinster,5555,small
+"Kilcock, Leinster",Kilcock,Leinster,5533,small
+"Blessington, Leinster",Blessington,Leinster,5520,small
+"Roscrea, Munster",Roscrea,Munster,5446,small
+"Confey, Leinster",Confey,Leinster,5389,small
+"Eadestown, Leinster",Eadestown,Leinster,5346,small
+"Artane, Leinster",Artane,Leinster,5328,small
+"Chapelizod, Leinster",Chapelizod,Leinster,5296,small
+"Sallins, Leinster",Sallins,Leinster,5283,small
+"Kinsale, Munster",Kinsale,Munster,5281,small
+"Killester, Leinster",Killester,Leinster,5099,small
+"Carrigtwohill, Munster",Carrigtwohill,Munster,5080,small
+"Dollymount, Leinster",Dollymount,Leinster,5070,small
+"Carrickmacross, Ulster",Carrickmacross,Ulster,5032,small

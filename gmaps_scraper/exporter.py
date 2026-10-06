@@ -26,7 +26,7 @@ from gmaps_scraper.extractor import (
     extract_place_id,
     listing_dedupe_key,
 )
-from gmaps_scraper.config import OutputConfig
+from gmaps_scraper.config import SUPPORTED_COUNTRIES, OutputConfig
 
 logger = logging.getLogger("gmaps_scraper")
 
@@ -378,7 +378,7 @@ class LeadExporter:
         if force_empty or not self.base_csv_path.exists():
             return
         # Skip if any per-country file already exists.
-        for code in self.countries or ["US", "CA", "UK", "AU"]:
+        for code in self.countries or list(SUPPORTED_COUNTRIES):
             csv_path, _ = self.output_paths(code)
             if csv_path.exists():
                 return

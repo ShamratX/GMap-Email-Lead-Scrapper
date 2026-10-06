@@ -222,6 +222,13 @@ def _force_english_maps_url(url: str, country: str) -> str:
         "CA": "ca",
         "UK": "uk",
         "AU": "au",
+        "IE": "ie",
+        "NL": "nl",
+        "DK": "dk",
+        "SE": "se",
+        "BE": "be",
+        "FI": "fi",
+        "SG": "sg",
     }.get((country or "").upper())
     if gl:
         query["gl"] = gl

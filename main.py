@@ -45,7 +45,7 @@ def parse_args() -> argparse.Namespace:
         metavar="CODE",
         help=(
             "Run only this country without editing config.json "
-            "(US, CA, UK, AU). Repeatable or comma-separated: "
+            "(US, CA, UK, AU, IE, NL, DK, SE, BE, FI, SG). Repeatable or comma-separated: "
             "--country US  or  --country US,CA"
         ),
     )

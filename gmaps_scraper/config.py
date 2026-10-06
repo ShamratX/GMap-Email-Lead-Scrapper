@@ -10,13 +10,20 @@ from pathlib import Path
 from typing import Any
 
 
-SUPPORTED_COUNTRIES = ("US", "CA", "UK", "AU")
+SUPPORTED_COUNTRIES = ("US", "CA", "UK", "AU", "IE", "NL", "DK", "SE", "BE", "FI", "SG")
 
 MAPS_BASE_URLS = {
     "US": "https://www.google.com/maps",
     "CA": "https://www.google.ca/maps",
     "UK": "https://www.google.co.uk/maps",
     "AU": "https://www.google.com.au/maps",
+    "IE": "https://www.google.ie/maps",
+    "NL": "https://www.google.nl/maps",
+    "DK": "https://www.google.dk/maps",
+    "SE": "https://www.google.se/maps",
+    "BE": "https://www.google.be/maps",
+    "FI": "https://www.google.fi/maps",
+    "SG": "https://www.google.com.sg/maps",
 }
 
 

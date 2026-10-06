@@ -2,7 +2,7 @@
 
 Collect Google Maps business leads that have **no website + a phone number** and save them into separate CSV/Excel files for each country.
 
-**Supported countries:** US · CA · UK · AU
+**Supported countries:** US · CA · UK · AU · IE · NL · DK · SE · BE · FI · SG
 
 ---
 
@@ -83,6 +83,7 @@ Resume: 40 listings already checked in this search — skipping them, continuing
 | `python main.py`                                                                | Run all countries in config and resume progress              |
 | `python main.py --country AU`                                                   | Run Australia only                                           |
 | `python main.py --country US,UK`                                                | Run US + UK only                                             |
+| `python main.py --country SG`                                                   | Run Singapore only (same for IE, NL, DK, SE, BE, FI)         |
 | `python main.py --country AU --start-from "Cairns, QLD"`                        | Start at that city                                           |
 | `python main.py --country AU --stop-at "Townsville, QLD"`                       | Stop after that city                                         |
 | `python main.py --country AU --start-from "Cairns, QLD" --stop-at "Darwin, NT"` | Run a city window                                            |
@@ -109,6 +110,13 @@ Output base names are configured in `config.json` → `output`.
 | CA      | `google_maps_leads_CA.csv` | `google_maps_leads_CA.xlsx` |
 | UK      | `google_maps_leads_UK.csv` | `google_maps_leads_UK.xlsx` |
 | AU      | `google_maps_leads_AU.csv` | `google_maps_leads_AU.xlsx` |
+| IE      | `google_maps_leads_IE.csv` | `google_maps_leads_IE.xlsx` |
+| NL      | `google_maps_leads_NL.csv` | `google_maps_leads_NL.xlsx` |
+| DK      | `google_maps_leads_DK.csv` | `google_maps_leads_DK.xlsx` |
+| SE      | `google_maps_leads_SE.csv` | `google_maps_leads_SE.xlsx` |
+| BE      | `google_maps_leads_BE.csv` | `google_maps_leads_BE.xlsx` |
+| FI      | `google_maps_leads_FI.csv` | `google_maps_leads_FI.xlsx` |
+| SG      | `google_maps_leads_SG.csv` | `google_maps_leads_SG.xlsx` |
 
 Each country has its own independent files.
 
@@ -129,7 +137,7 @@ Configuration is managed through `config.json`.
 ### Active Countries
 
 ```json
-"countries": ["US", "CA", "UK", "AU"]
+"countries": ["US", "CA", "UK", "AU", "IE", "NL", "DK", "SE", "BE", "FI", "SG"]
 ```
 
 These are the available markets.
@@ -270,7 +278,7 @@ Large cities first and small towns are skipped.
 ### 1. Keep all countries configured
 
 ```json
-"countries": ["US", "CA", "UK", "AU"]
+"countries": ["US", "CA", "UK", "AU", "IE", "NL", "DK", "SE", "BE", "FI", "SG"]
 ```
 
 ### 2. Run one market at a time
@@ -331,6 +339,34 @@ python main.py --country UK
 python main.py --country AU
 ```
 
+```bash
+python main.py --country IE
+```
+
+```bash
+python main.py --country NL
+```
+
+```bash
+python main.py --country DK
+```
+
+```bash
+python main.py --country SE
+```
+
+```bash
+python main.py --country BE
+```
+
+```bash
+python main.py --country FI
+```
+
+```bash
+python main.py --country SG
+```
+
 Run multiple countries:
 
 ```bash
@@ -367,6 +403,34 @@ python main.py --country UK --reset-progress
 python main.py --country AU --reset-progress
 ```
 
+```bash
+python main.py --country IE --reset-progress
+```
+
+```bash
+python main.py --country NL --reset-progress
+```
+
+```bash
+python main.py --country DK --reset-progress
+```
+
+```bash
+python main.py --country SE --reset-progress
+```
+
+```bash
+python main.py --country BE --reset-progress
+```
+
+```bash
+python main.py --country FI --reset-progress
+```
+
+```bash
+python main.py --country SG --reset-progress
+```
+
 ---
 
 ### Clean Start for a Country
@@ -387,6 +451,34 @@ python main.py --country UK --clean-start
 
 ```bash
 python main.py --country AU --clean-start
+```
+
+```bash
+python main.py --country IE --clean-start
+```
+
+```bash
+python main.py --country NL --clean-start
+```
+
+```bash
+python main.py --country DK --clean-start
+```
+
+```bash
+python main.py --country SE --clean-start
+```
+
+```bash
+python main.py --country BE --clean-start
+```
+
+```bash
+python main.py --country FI --clean-start
+```
+
+```bash
+python main.py --country SG --clean-start
 ```
 
 ---
