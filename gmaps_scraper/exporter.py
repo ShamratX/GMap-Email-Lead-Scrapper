@@ -45,7 +45,6 @@ FIELDNAMES = [
     "maps_url",
     "business_status",
     "email_template",
-    "email_template_2",
 ]
 
 
@@ -88,7 +87,6 @@ def sanitize_export_row(row: dict[str, str]) -> dict[str, str]:
     out = {field: (row.get(field) or "") for field in FIELDNAMES}
     out["search_location"] = clean_place_label(out.get("search_location") or "")
     out["email_template"] = sheet_safe_email_text(out.get("email_template") or "")
-    out["email_template_2"] = sheet_safe_email_text(out.get("email_template_2") or "")
     out["country"] = (out.get("country") or "").strip().upper()
     phone = _phone_from_csv(out.get("phone") or "")
     if phone:
@@ -326,10 +324,6 @@ class LeadExporter:
                         normalized["email_template"] = fill_email_template(
                             OutputConfig.email_template, normalized
                         )
-                    if not (normalized.get("email_template_2") or "").strip():
-                        normalized["email_template_2"] = fill_email_template(
-                            OutputConfig.email_template_2, normalized
-                        )
                     # Rewrite when Excel stripped + or dropped the ="..." protect wrap.
                     expected_phone_csv = _phone_for_csv(normalized.get("phone") or "")
                     if (raw_phone or "").strip() != expected_phone_csv:
@@ -555,20 +549,16 @@ class LeadExporter:
             "maps_url": 28,
             "business_status": 14,
             "email_template": 60,
-            "email_template_2": 60,
         }
 
         for row_index, row in enumerate(rows, start=2):
             clean = sanitize_export_row(row)
-            email_lines = max(
-                (clean.get("email_template") or "").count("\n") + 1,
-                (clean.get("email_template_2") or "").count("\n") + 1,
-            )
+            email_lines = (clean.get("email_template") or "").count("\n") + 1
             sheet.row_dimensions[row_index].height = max(18, min(120, email_lines * 15))
             for col, name in enumerate(FIELDNAMES, start=1):
                 value = clean.get(name, "")
                 cell = sheet.cell(row=row_index, column=col, value=value)
-                if name in ("email_template", "email_template_2"):
+                if name == "email_template":
                     cell.alignment = Alignment(vertical="top", wrap_text=True)
                 else:
                     cell.alignment = Alignment(vertical="center", wrap_text=False)

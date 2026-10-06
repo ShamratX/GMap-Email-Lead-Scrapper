@@ -211,7 +211,7 @@ UK.filters
 The shared configuration includes:
 
 * `scraper` → workers, delays, headless mode, retries
-* `output` → base file names and email templates (`email_template`, `email_template_2`)
+* `output` → base file names and email templates (`email_template`)
 
 Both templates are filled per lead and written as separate sheet columns.
 

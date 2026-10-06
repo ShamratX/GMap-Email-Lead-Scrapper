@@ -242,7 +242,6 @@ def _to_export_row(
     lead: dict[str, Any],
     job: SearchJob,
     email_template: str = "",
-    email_template_2: str = "",
 ) -> dict[str, str]:
     rating = lead.get("star_rating")
     reviews = lead.get("review_count")
@@ -272,7 +271,6 @@ def _to_export_row(
         "business_status": lead.get("business_status") or "",
     }
     row["email_template"] = fill_email_template(email_template, row)
-    row["email_template_2"] = fill_email_template(email_template_2, row)
     return row
 
 
@@ -495,7 +493,6 @@ def _scrape_job(
             extracted,
             job,
             config.output.email_template,
-            config.output.email_template_2,
         )
         if exporter.append(row):
             stats["qualified"] += 1
