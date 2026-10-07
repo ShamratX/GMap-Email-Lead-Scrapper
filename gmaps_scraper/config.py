@@ -350,6 +350,8 @@ def _load_output(raw: dict[str, Any]) -> OutputConfig:
 
 
 KEYWORDS_FILENAME = "keywords.json"
+# These countries never search the English keywords; each keyword must have a local translation.
+LOCAL_KEYWORD_COUNTRIES = ("NL", "DK", "SE", "FI", "BE")
 
 
 def _load_keywords_file(base_dir: Path) -> list[str]:
@@ -376,6 +378,39 @@ def _load_keywords_file(base_dir: Path) -> list[str]:
     return keywords
 
 
+def _load_local_keywords(
+    base_dir: Path, keywords: list[str], countries: list[str]
+) -> dict[str, list[str]]:
+    """Local-language keywords for LOCAL_KEYWORD_COUNTRIES (English is never used there).
+
+    keywords.<CC>.json is a JSON list in the same order as keywords.json.
+    """
+    result: dict[str, list[str]] = {}
+    for country in countries:
+        if country not in LOCAL_KEYWORD_COUNTRIES:
+            continue
+        path = base_dir / f"keywords.{country}.json"
+        if not path.exists():
+            raise ConfigError(f"Local keywords file not found: {path}")
+        try:
+            data = json.loads(path.read_text(encoding="utf-8-sig"))
+        except json.JSONDecodeError as exc:
+            raise ConfigError(f"Invalid JSON in {path}: {exc}") from exc
+        if not isinstance(data, list):
+            raise ConfigError(f"{path} must be a JSON list of strings.")
+        local = [str(item).strip() for item in data]
+        if len(local) != len(keywords) or not all(local):
+            raise ConfigError(
+                f"{path.name} has {len(local)} entries but {KEYWORDS_FILENAME} has "
+                f"{len(keywords)}. Keep one translation per keyword, in the same order."
+            )
+        seen: set[str] = set()
+        result[country] = [
+            word for word in local if not (word.casefold() in seen or seen.add(word.casefold()))
+        ]
+    return result
+
+
 def load_config(path: str | Path) -> AppConfig:
     config_path = Path(path).expanduser().resolve()
     if not config_path.exists():
@@ -398,6 +433,7 @@ def load_config(path: str | Path) -> AppConfig:
 
     keywords = _load_keywords_file(config_path.parent)
     country_keywords = {country: list(keywords) for country in countries}
+    country_keywords.update(_load_local_keywords(config_path.parent, keywords, countries))
 
     location_tiers = _load_location_tiers(raw, countries, config_path.parent)
     location_tier_orders = _load_tier_orders(raw, countries)

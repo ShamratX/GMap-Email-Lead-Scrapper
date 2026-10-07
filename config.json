@@ -26,8 +26,8 @@
         "large": "100000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,
@@ -51,8 +51,8 @@
         "large": "100000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,
@@ -76,8 +76,8 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,
@@ -101,8 +101,8 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,
@@ -126,8 +126,8 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,
@@ -151,8 +151,8 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,
@@ -176,8 +176,8 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,
@@ -201,8 +201,8 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,
@@ -226,8 +226,8 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,
@@ -251,8 +251,8 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,
@@ -276,8 +276,8 @@
         "large": "75000+"
       },
       "filters": {
-        "min_reviews": 20,
-        "max_reviews": 300,
+        "min_reviews": 10,
+        "max_reviews": 200,
         "min_rating": 2.5,
         "max_rating": 4,
         "require_website": true,

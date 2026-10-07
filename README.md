@@ -152,6 +152,13 @@ This does **not** require editing `config.json`.
 
 ---
 
+### Keywords
+
+`keywords.json` holds the English keywords used for US, CA, UK, AU, IE and SG.
+
+NL, DK, SE, FI and BE never search English: each has its own list, `keywords.NL.json`, `keywords.DK.json`, `keywords.SE.json`, `keywords.FI.json` and `keywords.BE.json` (BE uses Dutch). Every file is the `keywords.json` list translated, in the same order. When you add a keyword to `keywords.json`, add its translation at the same position in all five files, otherwise the run stops with an error.
+
+
 ### Per-Country Settings
 
 Each country can have its own settings:
